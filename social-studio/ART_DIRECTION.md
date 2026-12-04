@@ -22,6 +22,9 @@ No image reaches Matan's panel unless all three have passed it.
 7. **The product is the hero:** BIG (35–60% of frame height), sharp, lit like a jewel, label facing camera and readable, golden oil visible when the dropper is out. It must look physically there (correct shadow, reflection, perspective, hands touching it naturally).
 8. **Typography:** Fredoka headline that *finishes the picture's joke or promise* (the headline and image say one thing together), 2–6 words, ink or ivory, top area. Logo **top** (top-left when the headline is top-right). Nothing else on the image unless the idea needs it.
 
+## ISRAELI CONTEXT (every concept is rooted in what Israel is talking about this week)
+Take the day's trend brief (`trends/<date>`) and put the idea inside a moment Israelis recognise right now: holidays and their rituals (Hanukkah lights, candles in windows, trendy sufganiyot; Pesach cleaning; summer at the beach), the weather (first rain, heatwave, cold nights), local places and textures (Jerusalem stone, Tel Aviv balconies and rooftops, the Kinneret, the desert, the shuk), viral Israeli memes, shows, songs and nostalgia trends, school holidays and Festigal season. The trend is the hook; Rafena's look and the real product make it ours. Keep it light and inclusive — no politics, war, tragedy or religious mockery.
+
 ## PRODUCTION (how images are made)
 - Concept from the reference library (`creative_dna.json`, Matan's Social Images folder, his Pinterest board/search) → adapted to Rafena, tied to CBD / the product / the lifestyle around it.
 - Generate in ChatGPT with **two attachments**: (1) the concept reference image, (2) the real product photo from `products/` (bottle or pack on white). Prompt = concept + this look + exact product description + "reproduce the product exactly, do not change the label". Higgsfield `gpt_image_2_6` (with the same references) is the second engine.
