@@ -28,7 +28,7 @@ Choose today's videos (default **2 a day** until the budget allows more), each f
 Platform rules: TikTok & YouTube → brand trust only, **no product, no CBD/oil/המפ words**. Instagram & Facebook → product allowed (real Nature-Pharm only).
 
 ## 3. Copywriter — script
-- Same hook mechanics and beat timings as the trend (±20%), our own words, natural spoken Hebrew, gender-neutral plural, 15–30 s.
+- **Length: every Rafena video is 15–25 seconds (hard rule, set by Matan).** Keep the trend's hook mechanics and beat order; if the trend is longer, compress its beats proportionally to fit 15–25 s (the hook stays in the first 1–3 s). Our own words, natural spoken Hebrew, gender-neutral plural.
 - Deliver: beat table (sec, voice line, on-screen text, visual), on-screen captions, post caption + hashtags.
 - **Pronunciation script:** a second copy of every spoken line with full niqqud on any word that could be misread, and phonetic respelling for brand/foreign words (ראפנא = "ra-FE-na", CBD = "סי-בי-די", Nature-Pharm = "נייצ׳ר פארם"). This copy is what the voice engine reads.
 - Content rules: המפ not קנאביס; no medical or therapeutic promises; approved facts only; never imply MoH approval; "המידע אינו ייעוץ רפואי" in the post caption when health is touched.
@@ -43,7 +43,7 @@ Per beat: shot description, framing, camera move, duration, light and colour (AR
 - **Voice:** Higgsfield `elevenlabs_v4` (Hebrew), reading the pronunciation script; calm, warm, natural pace. If a word is mispronounced, fix the niqqud/respelling and regenerate that line only.
 - **Captions:** `.ass` file rendered with the FFmpeg `subtitles` filter (libass + fribidi, RTL correct) — never `drawtext` for Hebrew. Fredoka/Rubik, Rafena colours, word-by-word or line timing matching the trend's style.
 - **Music:** no copyrighted trend audio inside the file. Use original music (ElevenLabs Music, instrumental) in the trend's mood; note the trend sound's name in the post so Matan can add it in the app when posting.
-- Assemble per Editor Brain WORKFLOW (recipe folder `edits/<date>-<slug>/`, build.sh with full ffmpeg path and -nostdin, export to `exports/<date>-<slug>.mp4`, 1080×1920, H.264 -preset veryfast, AAC, ≤ 60 MB). Check: duration, sync, no black frames, captions readable, logo top, ending CTA.
+- Assemble per Editor Brain WORKFLOW (recipe folder `edits/<date>-<slug>/`, build.sh with full ffmpeg path and -nostdin, export to `exports/<date>-<slug>.mp4`, 1080×1920, H.264 -preset veryfast, AAC, ≤ 60 MB). Check: duration is 15–25 s (outside that = fail, re-cut), sync, no black frames, captions readable, logo top, ending CTA.
 
 ### 5b. Editor tool, budget, voice gate (added 4 Dec 2026)
 - **Render with `video-studio/vstudio.py`** (`python3 video-studio/vstudio.py spec.json OUT`; spec format in the file header): stills animated with smooth push/pan, video clips trimmed, Hebrew text styles `hook`/`line`/`big`/`cta`/`cap` (libass + fribidi, Rafena fonts), logo top-left, voice + music mixed to -14 LUFS, and it writes `<id>.mp4`, `<id>-cover.jpg`, `<id>-sheet.jpg` (one frame per second) and `<id>-report.json`. Put the spec and the command in the recipe folder's `build.sh`, so the rerun rule of the Editor Brain still holds. Product stills for the video: `studio.py` with `"platform":"story","logo":false` and the real packshots.
