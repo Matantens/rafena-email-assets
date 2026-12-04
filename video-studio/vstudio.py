@@ -78,7 +78,11 @@ def ts(t):
 
 
 def ass_text(s):
-    return str(s).replace("\\", "").replace("{", "(").replace("}", ")").replace("\n", "\\N")
+    # libass lays every line out with a left-to-right base direction, so Hebrew lines that contain
+    # Latin words (CBD) or end in punctuation come out scrambled. Wrap each line in RLE..PDF so the
+    # whole line is right-to-left, with any English kept in its correct place inside it.
+    lines = str(s).replace("\\", "").replace("{", "(").replace("}", ")").split("\n")
+    return "\\N".join("\u202b" + ln + "\u202c" for ln in lines)
 
 
 # ASS colours are &HAABBGGRR

@@ -1,0 +1,50 @@
+{
+ "id": "2026-12-04-vid-pilot-v3",
+ "shots": [
+  {
+   "src": "s1.jpg",
+   "seconds": 3.5,
+   "motion": "in",
+   "text": "לא כל שמן CBD\nהוא אותו הדבר",
+   "style": "hook",
+   "pos": "top"
+  },
+  {
+   "src": "s2.jpg",
+   "seconds": 3.5,
+   "motion": "out",
+   "text": "גם אנחנו חשבנו שכן.\nואז בדקנו מעבדות.",
+   "style": "line",
+   "pos": "top"
+  },
+  {
+   "src": "s3.jpg",
+   "seconds": 2.0,
+   "motion": "in",
+   "text": "מעבדה",
+   "style": "big",
+   "pos": "top"
+  },
+  {
+   "src": "s3.jpg",
+   "seconds": 2.5,
+   "motion": "none",
+   "text": "לכל אצווה של ראפנא\nיש תעודת מעבדה",
+   "style": "line",
+   "pos": "top"
+  },
+  {
+   "src": "s4.jpg",
+   "seconds": 4.0,
+   "motion": "in",
+   "text": "למדריך האישי,\nלחצו בביו",
+   "style": "cta",
+   "pos": "top"
+  }
+ ],
+ "captions": [],
+ "voice": null,
+ "music": null,
+ "logo": "ivory",
+ "label": ""
+}
