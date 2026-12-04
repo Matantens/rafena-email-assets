@@ -1,5 +1,7 @@
 # Rafena Social Studio — how every post image is made
 
+**Read ART_DIRECTION.md first. It is the brand's art direction and it overrides anything below when they differ (energy, product size, logo on top, reference-based generation, three sign-offs).**
+
 The daily content run (06:40 Israel, on Matan's computer) follows this file for every image.
 It applies Matan's "RAFENA 3.0 — AI Creative Director & Social Media Image Studio" brief.
 
