@@ -1,0 +1,296 @@
+{
+ "note": "Authentic Nature-Pharm packshots only. Never redraw, recolor, relabel or AI-generate a product. Composite these files as-is (scale, light, shadow only).",
+ "missing": [
+  "30% for pets — no transparent packshot in the folder yet"
+ ],
+ "products": [
+  {
+   "id": "cbd-10",
+   "name": "CBD 10%",
+   "full_name": "Full Spectrum CBD 10%",
+   "brand": "Nature-Pharm",
+   "audience": "humans",
+   "volume": "10 ml",
+   "cbd_total": "1000mg",
+   "files": {
+    "bottle": "products/cbd-10-bottle.png",
+    "box": "products/cbd-10-box.png",
+    "pack": "products/cbd-10-pack.png"
+   },
+   "bottle_px": [
+    281,
+    988
+   ],
+   "box_px": [
+    417,
+    1084
+   ],
+   "source": "Documents\\Rafena\\02 Products, Suppliers & Packaging\\Product images Matan\\10% humans cbd\\1010-1.png",
+   "gap_px": 95
+  },
+  {
+   "id": "pawsitive-10",
+   "name": "PAWSITIVE 10%",
+   "full_name": "Full Spectrum CBD 10% for pets",
+   "brand": "Nature-Pharm",
+   "audience": "pets",
+   "volume": "10 ml",
+   "cbd_total": "1000mg",
+   "files": {
+    "bottle": "products/pawsitive-10-bottle.png",
+    "box": "products/pawsitive-10-box.png",
+    "pack": "products/pawsitive-10-pack.png"
+   },
+   "bottle_px": [
+    283,
+    996
+   ],
+   "box_px": [
+    420,
+    1095
+   ],
+   "source": "Documents\\Rafena\\02 Products, Suppliers & Packaging\\Product images Matan\\10% pets cbd\\1010pets.png",
+   "gap_px": 97
+  },
+  {
+   "id": "dream-10-8cbn",
+   "name": "DREAM 10%+8% CBN",
+   "full_name": "Full Spectrum CBD 10% + 8% CBN",
+   "brand": "Nature-Pharm",
+   "audience": "humans",
+   "volume": "10 ml",
+   "cbd_total": "1800mg",
+   "files": {
+    "bottle": "products/dream-10-8cbn-bottle.png",
+    "box": "products/dream-10-8cbn-box.png",
+    "pack": "products/dream-10-8cbn-pack.png"
+   },
+   "bottle_px": [
+    282,
+    987
+   ],
+   "box_px": [
+    425,
+    1099
+   ],
+   "source": "Documents\\Rafena\\02 Products, Suppliers & Packaging\\Product images Matan\\10+8% Humans\\10סי8N10מל-1.png",
+   "gap_px": 89
+  },
+  {
+   "id": "guard-14-6cbg",
+   "name": "GUARD 14%+6% CBG",
+   "full_name": "Full Spectrum CBD 14% + 6% CBG",
+   "brand": "Nature-Pharm",
+   "audience": "humans",
+   "volume": "10 ml",
+   "cbd_total": "2000mg",
+   "files": {
+    "bottle": "products/guard-14-6cbg-bottle.png",
+    "box": "products/guard-14-6cbg-box.png",
+    "pack": "products/guard-14-6cbg-pack.png"
+   },
+   "bottle_px": [
+    281,
+    988
+   ],
+   "box_px": [
+    425,
+    1103
+   ],
+   "source": "Documents\\Rafena\\02 Products, Suppliers & Packaging\\Product images Matan\\14+6% humans\\14610.png",
+   "gap_px": 89
+  },
+  {
+   "id": "happy-tails-15",
+   "name": "HAPPY TAILS 15%",
+   "full_name": "Full Spectrum CBD 15% for pets",
+   "brand": "Nature-Pharm",
+   "audience": "pets",
+   "volume": "10 ml",
+   "cbd_total": "1500mg",
+   "files": {
+    "bottle": "products/happy-tails-15-bottle.png",
+    "box": "products/happy-tails-15-box.png",
+    "pack": "products/happy-tails-15-pack.png"
+   },
+   "bottle_px": [
+    276,
+    970
+   ],
+   "box_px": [
+    409,
+    1064
+   ],
+   "source": "Documents\\Rafena\\02 Products, Suppliers & Packaging\\Product images Matan\\15% pets\\חמש-עשרה-אחוז-חיות-10-מל-1.png",
+   "gap_px": 96
+  },
+  {
+   "id": "seniorspirit-18-3cbga",
+   "name": "SENIORSPIRIT 18%+3% CBGa",
+   "full_name": "Full Spectrum CBD 18% + 3% CBGa for pets",
+   "brand": "Nature-Pharm",
+   "audience": "pets",
+   "volume": "10 ml",
+   "cbd_total": "2100mg",
+   "files": {
+    "bottle": "products/seniorspirit-18-3cbga-bottle.png",
+    "box": "products/seniorspirit-18-3cbga-box.png",
+    "pack": "products/seniorspirit-18-3cbga-pack.png"
+   },
+   "bottle_px": [
+    285,
+    1005
+   ],
+   "box_px": [
+    423,
+    1104
+   ],
+   "source": "Documents\\Rafena\\02 Products, Suppliers & Packaging\\Product images Matan\\18+3% Pets\\183pets.png",
+   "gap_px": 98
+  },
+  {
+   "id": "clarity-18-6cbga",
+   "name": "CLARITY 18%+6% CBGa",
+   "full_name": "Full Spectrum CBD 18% + 6% CBGa",
+   "brand": "Nature-Pharm",
+   "audience": "humans",
+   "volume": "10 ml",
+   "cbd_total": "2400mg",
+   "files": {
+    "bottle": "products/clarity-18-6cbga-bottle.png",
+    "box": "products/clarity-18-6cbga-box.png",
+    "pack": "products/clarity-18-6cbga-pack.png"
+   },
+   "bottle_px": [
+    281,
+    988
+   ],
+   "box_px": [
+    428,
+    1097
+   ],
+   "source": "Documents\\Rafena\\02 Products, Suppliers & Packaging\\Product images Matan\\18+6% Humans\\18610.png",
+   "gap_px": 86
+  },
+  {
+   "id": "cbd-20",
+   "name": "CBD 20%",
+   "full_name": "Full Spectrum CBD 20%",
+   "brand": "Nature-Pharm",
+   "audience": "humans",
+   "volume": "10 ml",
+   "cbd_total": "2000mg",
+   "files": {
+    "bottle": "products/cbd-20-bottle.png",
+    "box": "products/cbd-20-box.png",
+    "pack": "products/cbd-20-pack.png"
+   },
+   "bottle_px": [
+    276,
+    970
+   ],
+   "box_px": [
+    410,
+    1066
+   ],
+   "source": "Documents\\Rafena\\02 Products, Suppliers & Packaging\\Product images Matan\\20% humans\\עשרים-אחוז-עשר-מל.png",
+   "gap_px": 95
+  },
+  {
+   "id": "soothepup-20-5cbg",
+   "name": "SOOTHEPUP 20%+5% CBG",
+   "full_name": "Full Spectrum CBD 20% + 5% CBG for pets",
+   "brand": "Nature-Pharm",
+   "audience": "pets",
+   "volume": "10 ml",
+   "cbd_total": "2500mg",
+   "files": {
+    "bottle": "products/soothepup-20-5cbg-bottle.png",
+    "box": "products/soothepup-20-5cbg-box.png",
+    "pack": "products/soothepup-20-5cbg-pack.png"
+   },
+   "bottle_px": [
+    285,
+    1004
+   ],
+   "box_px": [
+    424,
+    1103
+   ],
+   "source": "Documents\\Rafena\\02 Products, Suppliers & Packaging\\Product images Matan\\20+5% pets\\20510pets.png",
+   "gap_px": 98
+  },
+  {
+   "id": "relief-24-3cbc",
+   "name": "RELIEF 24%+3% CBC",
+   "full_name": "Full Spectrum CBD 24% + 3% CBC",
+   "brand": "Nature-Pharm",
+   "audience": "humans",
+   "volume": "10 ml",
+   "cbd_total": "2700mg",
+   "files": {
+    "bottle": "products/relief-24-3cbc-bottle.png",
+    "box": "products/relief-24-3cbc-box.png",
+    "pack": "products/relief-24-3cbc-pack.png"
+   },
+   "bottle_px": [
+    282,
+    988
+   ],
+   "box_px": [
+    430,
+    1103
+   ],
+   "source": "Documents\\Rafena\\02 Products, Suppliers & Packaging\\Product images Matan\\24+3% Humans\\24310.png",
+   "gap_px": 87
+  },
+  {
+   "id": "cbd-30",
+   "name": "CBD 30%",
+   "full_name": "Full Spectrum CBD 30%",
+   "brand": "Nature-Pharm",
+   "audience": "humans",
+   "volume": "10 ml",
+   "cbd_total": "3000mg",
+   "files": {
+    "bottle": "products/cbd-30-bottle.png",
+    "box": "products/cbd-30-box.png",
+    "pack": "products/cbd-30-pack.png"
+   },
+   "bottle_px": [
+    240,
+    842
+   ],
+   "box_px": [
+    356,
+    930
+   ],
+   "source": "Documents\\Rafena\\02 Products, Suppliers & Packaging\\Product images Matan\\30% humans\\נייצר-פארם-10-מל-30-אחוז.png",
+   "gap_px": 81
+  },
+  {
+   "id": "edge-30-8cbg",
+   "name": "EDGE 30%+8% CBG",
+   "full_name": "Full Spectrum CBD 30% + 8% CBG",
+   "brand": "Nature-Pharm",
+   "audience": "humans",
+   "volume": "10 ml",
+   "cbd_total": "3800mg",
+   "files": {
+    "bottle": "products/edge-30-8cbg-bottle.png",
+    "box": "products/edge-30-8cbg-box.png",
+    "pack": "products/edge-30-8cbg-pack.png"
+   },
+   "bottle_px": [
+    276,
+    969
+   ],
+   "box_px": [
+    419,
+    1082
+   ],
+   "source": "Documents\\Rafena\\02 Products, Suppliers & Packaging\\Product images Matan\\30+8% Humans\\שלושים-פלוס-8-עשר-1.png",
+   "gap_px": 86
+  }
+ ]
+}

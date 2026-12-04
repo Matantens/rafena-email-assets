@@ -1,0 +1,37 @@
+# Rafena Social Studio — how every post image is made
+
+The daily content run (06:40 Israel, on Matan's computer) follows this file for every image.
+It applies Matan's "RAFENA 3.0 — AI Creative Director & Social Media Image Studio" brief.
+
+## Sources
+- Brand: Rafena 3.0 (staging2.rafena.com + `RAFENA_BRAND_IDENTITY_MASTER.md`). Colours: ink #24223C, ivory #FFF8F0, lavender #E9E2F6 / #CDBFEA, citrus #DDF29A, coral #FF684F (surface/accent only), plum #3B2F66. Fonts: Fredoka (headlines), Rubik (text).
+- Products: `products.json` + `products/<id>-bottle|box|pack.png` — authentic Nature-Pharm packshots only. Never generate, redraw, recolour or relabel a product. Use them as-is (scale, light, shadow only). If a needed product is missing (30% for pets), pick another or make an image without a product.
+- References: Matan's folder `C:\Users\Admin\Desktop\Social Images` (other brands' ads + Rafena's own). `creative_dna.json` holds the analysis. At the start of every run, list the folder; any image whose file name is not in `creative_dna.json` → stage it, look at it, add an entry (file, families, one-line idea; new family if needed) and commit. Learn principles, never copy an execution, never put a reference image in a post.
+
+## Daily flow
+1. **One daily concept** for all five posts (a central idea that suits today's topics). Each platform gets its own execution of it: different composition, focal point and creative family. Do not use the same family two days in a row on the same platform (read the last 7 days' `posts.studio`).
+2. **Per image, decide:** creative family (from `creative_dna.json`), layout, platform size, product (or none), and the scene.
+3. **Scene generation (ChatGPT, Matan's Chrome):** open chatgpt.com in your own new tab, start a NEW chat per image, send a prompt that:
+   - says "Create an image", gives the exact ratio (4:5 for ig/fb/li, 2:3 for pin, 9:16 for tt),
+   - describes a premium real-looking commercial photograph (natural skin, real materials, correct hands, physically correct light, 35–85mm lens),
+   - uses the Rafena colour world for backgrounds/props,
+   - leaves an EMPTY, evenly lit spot where the real product will be composited (say where, in % of the frame) and states the light direction,
+   - keeps the headline area calm (top ~25% for hero-top; none for clean),
+   - ends with: "No text, no letters, no logos, no products, no bottles anywhere in the image."
+   Wait for the image (up to 3 min). Download it with the page's image (fetch the blob, save with an `a download` link as `rafena-<date>-<net>.png`). It lands in `C:\Users\Admin\Downloads`; stage it from there.
+   If ChatGPT refuses, rate-limits, or the result shows text/products/bad hands/AI look → try ONE new prompt; if still bad, use a scene-free layout (`bgColor` + `word-behind`/`callouts`) for that post.
+   Never generate cannabis leaves or flowers. Never generate people presented as real customers or named advisers.
+4. **Render** with `python3 studio.py specs.json OUT` (see the header of `studio.py` for the spec). Place the product exactly on the empty spot you asked for; scale it so it reads at phone size (bottle 35–60% of the frame height unless the idea needs giant/tiny scale). Layouts:
+   - `hero-top` — scene + headline top-right (default for ig/fb)
+   - `band-bottom` — full scene + ivory/ink band with headline + CTA (good for fb/li)
+   - `word-behind` — one giant Hebrew word behind the real bottle (pin/ig, no scene needed)
+   - `split` — scene left, ink/ivory text panel right (li)
+   - `callouts` — product with thin call-out lines to approved facts (transparency)
+   - `tt-cover` — 9:16 with TikTok safe zones; NEVER a product, never CBD/oil/המפ words
+   - `clean` — no text, logo only (when the picture says it all)
+   Hebrew is always typeset by the renderer — never inside the generated photo.
+5. **Review board (look at every rendered JPEG):** score 0–100 — creativity 35, execution 20, brand 15, scroll-stop 15, message 10, type/layout 5. Pass = ≥ 90 overall and creativity ≥ 9/10, plus mandatory: real product untouched and correctly scaled/lit, no AI artefacts, Hebrew correct, compliance (no health claims, המפ not קנאביס, no MoH approval, no invented people/testimonials, no cannabis leaves). Fix and re-render once if it fails; if it still fails, mark the post's `checks.brand=false` and say why in `why`.
+6. **Save:** commit the JPEGs to `social/<date>/<post id>-v<version>.jpg` in this repo, push, wait for the raw URL to answer 200, and store on the post: `imageUrl`, and `studio` = {family, layout, concept, scenePrompt, product, score:{total,creativity}, ref: [reference files used]}.
+
+## Sizes and safe zones (px)
+ig/fb/li 1080×1350 · pin 1000×1500 · tt 1080×1920 (keep text out of top 170, right 150, bottom 430) · story 1080×1920 · sq 1080×1080.

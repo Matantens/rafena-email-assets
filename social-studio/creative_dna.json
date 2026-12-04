@@ -1,0 +1,88 @@
+{
+ "about": "Creative DNA library for the Rafena social studio. Built from Matan's reference folder (C:\\Users\\Admin\\Desktop\\Social Images). These are other brands' ads: learn the principle, never copy the execution, never reuse their images. New files in the folder must be analysed and appended to 'references' at the start of each daily run.",
+ "families": {
+  "giant-product": {
+   "label": "Giant product in a real world",
+   "principle": "The product is blown up to impossible scale inside a believable real scene, so the scene itself becomes the headline. Scale = importance.",
+   "how_for_rafena": "Real Rafena bottle composited huge: leaning on a Tel Aviv building, used as a lighthouse on the Haifa coast, people resting in its shade. Generate the scene empty, composite the real packshot with matching light and contact shadow.",
+   "watch_out": "Perspective and shadow must match exactly or it looks fake."
+  },
+  "product-as-object": {
+   "label": "The product becomes something else",
+   "principle": "The packshot replaces a familiar object or is caught by a familiar mechanism (claw machine, snow angel, gift ribbon, slot machine). A tiny visual joke that needs no explanation.",
+   "how_for_rafena": "Bottle hanging from ribbons like holiday ornaments (Hanukkah), bottle in a claw machine ('the right one is not luck'), bottle leaving a 'snow angel' print in sand, bottle as the 'needle' on a dial from stressed to calm.",
+   "watch_out": "One idea per image. If it needs a caption to be understood, it is too complex."
+  },
+  "hand-in-frame": {
+   "label": "Hand reaching into the frame / through the screen",
+   "principle": "A human hand or a person breaking the frame (out of a phone, from above, from the side) toward the product. Depth, motion and an invitation to reach.",
+   "how_for_rafena": "Adviser reaching out of a phone screen offering the bottle ('ליווי שמגיע אליכם'), a hand from above lifting the bottle off a lavender floor, forced-perspective arm in the foreground.",
+   "watch_out": "Hands must be anatomically perfect; reject any warped fingers."
+  },
+  "bold-colour-world": {
+   "label": "One bold colour world",
+   "principle": "A single saturated background colour, the product and one human, styled to match. Strong graphic block, instantly recognisable in the feed.",
+   "how_for_rafena": "Use Rafena palette worlds only: lavender #E9E2F6 / #CDBFEA, citrus #DDF29A, coral #FF684F (surface only), ink #24223C, ivory #FFF8F0. Person wears a matching or complementary outfit; bottle held or placed with intent.",
+   "watch_out": "Do not repeat the same colour world two days in a row."
+  },
+  "ingredient-burst": {
+   "label": "Ingredient / nature burst",
+   "principle": "The product surrounded by or bursting through a mass of one natural material (peaches, lemons, citrus slices behind torn paper). Abundance and freshness without a word.",
+   "how_for_rafena": "Bottle through torn citrus-green paper revealing hemp seeds or golden oil drops; bottle floating in a sky of lavender sprigs. Never cannabis leaves or flowers.",
+   "watch_out": "No cannabis leaves. Hemp seeds, oil, light, botanicals only."
+  },
+  "typographic-poster": {
+   "label": "Huge typography behind the product",
+   "principle": "One giant word sits behind the product and the product overlaps it. Poster energy, works even at thumbnail size.",
+   "how_for_rafena": "A giant Hebrew word in Fredoka (שקט, שינה, ביחד, אמון) behind a real bottle; built as a type layer, never generated inside the photo.",
+   "watch_out": "Hebrew must be typeset by the renderer, never AI-generated."
+  },
+  "series-grid": {
+   "label": "Series: one idea, many executions",
+   "principle": "A 'MORE ___' system: the same structure repeated with a new twist each time, building a recognisable campaign across days.",
+   "how_for_rafena": "A weekly series such as 'עוד רגע של שקט' / 'עוד לילה טוב' / 'עוד שיחה עם יועץ' with the same layout and a new scene each day.",
+   "watch_out": "Keep structure fixed, change the visual idea every time."
+  },
+  "feed-frame-play": {
+   "label": "Playing with the Instagram frame itself",
+   "principle": "People climbing out of or into a fake post frame, passing the product between two posts. Breaks the fourth wall of the feed.",
+   "how_for_rafena": "One person in a 'morning' post hands the bottle to another person in an 'evening' post (routine), or an adviser hands it down from the post above.",
+   "watch_out": "Do not fake real like counts or real usernames."
+  },
+  "explained-anatomy": {
+   "label": "Product anatomy / transparency call-outs",
+   "principle": "The product shown with thin call-out lines to what is inside. Transparency as a visual style.",
+   "how_for_rafena": "Real bottle with call-outs to: lab certificate per batch, MCT carrier, full-spectrum hemp extract, <0.2% THC. Facts only from the approved list.",
+   "watch_out": "No health claims in call-outs."
+  },
+  "human-editorial": {
+   "label": "Warm human editorial",
+   "principle": "A real-looking person, natural light, holding or reaching for the product, with direct eye contact. Trust through a face.",
+   "how_for_rafena": "People aged 19–70, Israeli look, natural skin, lavender or ivory studio, holding the bottle near the face or the dropper. Never presented as a real customer or a named adviser.",
+   "watch_out": "No plastic skin, no perfect AI faces; mark as illustration if a customer story is implied."
+  }
+ },
+ "references": [
+  {"file":"091290c9252a6e0a1592874d7b394138.jpg","families":["feed-frame-play","giant-product"],"idea":"Woman pours a giant can from one post into another person's mouth below the feed frame."},
+  {"file":"2999bdb8681a8bd08f161ee984f0c08c.jpg","families":["ingredient-burst"],"idea":"Can buried among real peaches; product as one of the fruit."},
+  {"file":"333caf0f21726d45e2e5db9fb0e8bc11.jpg","families":["human-editorial"],"idea":"Close-up face, serum held to camera, warm natural light."},
+  {"file":"335915c86efd338201429e9ff58484b8.jpg","families":["feed-frame-play","bold-colour-world"],"idea":"Two stacked pink posts, product handed between them."},
+  {"file":"4032985f244cef0151f86dfd3a8411d3.jpg","families":["product-as-object","bold-colour-world"],"idea":"Claw machine picking the product; yellow world."},
+  {"file":"6652f06c81c905aa0b73d048b8155904.jpg","families":["product-as-object"],"idea":"Can makes a snow angel; seasonal and playful."},
+  {"file":"6bc2657cba1cfddd60137b241704da27.jpg","families":["giant-product"],"idea":"Giant chocolate bar taped to a skyscraper; crowd photographs it."},
+  {"file":"80fa303e818688c8318454677bc8585a.jpg","families":["feed-frame-play","bold-colour-world"],"idea":"Person climbing between two posts holding the product."},
+  {"file":"8275e2f98dc788e47753b0f8ef3e54cd.jpg","families":["ingredient-burst"],"idea":"Can bursting through torn coral paper revealing orange slices."},
+  {"file":"8fe80d3dc187a2c608eeb2b461ac59b3.jpg","families":["hand-in-frame","bold-colour-world"],"idea":"Forced-perspective hand reaching for a giant serum bottle; pink room."},
+  {"file":"a25c81fe93b2db61772ee66d259dbcd6.jpg","families":["giant-product","ingredient-burst"],"idea":"Person floating on a giant jar among flying lemons above clouds."},
+  {"file":"a75bdf1968d3d2774a34f6bbeb970f66.jpg","families":["explained-anatomy"],"idea":"Bottle with ingredient call-outs on a warm beige wall with plant shadow."},
+  {"file":"c06bf6ca1686971f8ea1747c3375b6e6.jpg","families":["product-as-object"],"idea":"Products hanging on red ribbons as holiday ornaments; one-line seasonal type."},
+  {"file":"ce28af2da9b97201679feee407e7f805.jpg","families":["series-grid","bold-colour-world"],"idea":"'MORE ___' grid: pink and green, same structure, new visual joke each tile."},
+  {"file":"d3195f8e4b26cb8f54995add0633727c.jpg","families":["hand-in-frame"],"idea":"Woman reaches out of a phone to touch the product. Headline 'Care you can reach'."},
+  {"file":"eb9d26de1b778b921a5498f744989c12.jpg","families":["typographic-poster"],"idea":"Giant word FRESH behind the tube, limes and water drops."},
+  {"file":"f07b2153e0e803ee33eff9a951dff68d.jpg","families":["typographic-poster","ingredient-burst"],"idea":"Huge stacked words behind the bar, ingredients scattered, facts at the bottom."},
+  {"file":"f4e73364aa76f5821f07ac78a2a4e583.jpg","families":["giant-product","bold-colour-world","human-editorial"],"idea":"Woman beside a giant bottle on pink; top-down camera."},
+  {"file":"fddf81c11446f601e30957a935e974b8.jpg","families":["product-as-object","bold-colour-world"],"idea":"Bottle as the needle of a sugar dial inside a pink locker."},
+  {"file":"rafena-social-001-scene.jpg","families":["human-editorial","bold-colour-world"],"idea":"Rafena's own: smiling woman leaning in on lavender, empty space left for the product.", "rafena_own":true},
+  {"file":"New image created/rafena-social-001.jpg","families":["human-editorial","bold-colour-world"],"idea":"Rafena's own finished post: scene + real bottle composite + Hebrew headline 'כל בקבוק מגיע עם בן אדם.' + logo.", "rafena_own":true}
+ ]
+}
