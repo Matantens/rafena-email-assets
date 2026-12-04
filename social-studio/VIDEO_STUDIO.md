@@ -1,5 +1,7 @@
 # Rafena Video Studio — trend remakes (daily)
 
+**One video team, one playbook.** This file is the only video playbook; the daily task "Rafena trend video studio (08:13 Israel)" follows it. The editor tool is `video-studio/vstudio.py` (see step 5). `video-studio/STORYTELLING_PRINCIPLES.md` is a copy of the Editor Brain principles for runs that can't reach Matan's computer.
+
 Goal: find videos that are trending right now, keep their **hook and flow**, and remake them with Rafena's content and products. Every video passes a team vote (≥ 70% yes) before it reaches Matan's panel. Read ART_DIRECTION.md (look, Israeli context, product truth) and the Editor Brain files first:
 `C:\Users\Admin\Documents\Rafena\04 Marketing & Campaigns\Video\Editor Brain\` — `taste-book-setup.json`, `STORYTELLING_PRINCIPLES.md`, `WORKFLOW.md` (and `TASTEBOOK.md` once it exists).
 
@@ -12,6 +14,9 @@ Goal: find videos that are trending right now, keep their **hook and flow**, and
 | Director | shot list, camera, timing per beat, casting/wardrobe/set per ART_DIRECTION, product shots |
 | Video Editor (Editor Brain) | produces the video: shots, voice, captions, music/sfx, FFmpeg assembly per WORKFLOW.md |
 | Brand, Compliance & Hebrew reviewer | product truth, claims, platform rules, Hebrew spelling and pronunciation |
+
+## 0. Fixes first (before any new video)
+Videos with status `fix_requested` in Rafena Control (`posts` where isVideo == true, any date): apply the newest entry in `fixes` exactly. `types` names the part (הוק / פתיחה, חיתוך וקצב, כתוביות, קול / הקראה, אווטאר, מוזיקה, אורך, סוף וקריאה לפעולה, טענה בעייתית), `where` the time range, `text` what Matan wants. Re-render only what's needed from the same recipe/spec, keep the old version by appending {v, title, caption, hashtags, videoUrl, imageUrl, video} to `versions`, increase `version`, upload as `-v<version>`, mark that fix {"status":"done","result":"<one short Hebrew line>"} and set status `fixed`. A fixed video goes through the team vote again.
 
 ## 1. Trend scout (Matan's Chrome, read only)
 Look at what is trending this week for Israeli and global audiences: TikTok (Discover, Creative Center trending videos/hashtags/sounds — IL), Instagram Reels (Explore, Reels tab, trending audio), YouTube Shorts (trending), Facebook Reels. Pick 6–10 candidates with high views/shares relative to account size, posted in the last 14 days, whose format can carry a wellness/CBD/brand-trust message.
@@ -40,6 +45,14 @@ Per beat: shot description, framing, camera move, duration, light and colour (AR
 - **Music:** no copyrighted trend audio inside the file. Use original music (ElevenLabs Music, instrumental) in the trend's mood; note the trend sound's name in the post so Matan can add it in the app when posting.
 - Assemble per Editor Brain WORKFLOW (recipe folder `edits/<date>-<slug>/`, build.sh with full ffmpeg path and -nostdin, export to `exports/<date>-<slug>.mp4`, 1080×1920, H.264 -preset veryfast, AAC, ≤ 60 MB). Check: duration, sync, no black frames, captions readable, logo top, ending CTA.
 
+### 5b. Editor tool, budget, voice gate (added 4 Dec 2026)
+- **Render with `video-studio/vstudio.py`** (`python3 video-studio/vstudio.py spec.json OUT`; spec format in the file header): stills animated with smooth push/pan, video clips trimmed, Hebrew text styles `hook`/`line`/`big`/`cta`/`cap` (libass + fribidi, Rafena fonts), logo top-left, voice + music mixed to -14 LUFS, and it writes `<id>.mp4`, `<id>-cover.jpg`, `<id>-sheet.jpg` (one frame per second) and `<id>-report.json`. Put the spec and the command in the recipe folder's `build.sh`, so the rerun rule of the Editor Brain still holds. Product stills for the video: `studio.py` with `"platform":"story","logo":false` and the real packshots.
+- **Budget (Higgsfield credits):** check `balance` first. Daily cap 80 credits across both videos (one `seedance_2_5` 720p clip ≈ 35; `minimax_hailuo` 6 s 1080 ≈ 10 is the cheaper motion option; music ≈ 4.5 per 30 s; voice a few credits). Below 150 credits: no AI clips or voice, stills + captions only, and say so in the summary. The step-5 "max 2 clips per video / 8 a day" is an upper limit, never a target.
+- **Voice gate:** use the AI voice only while `video-studio/video_learning.json` → `voice.approved` is true (Matan approves a voice after hearing it). Until then: captions-only videos with music. When approved, mix voice modes across the week (captions-only, AI voice, and Matan's avatar once `avatar` exists there); never invent a presenter or show anyone as a real customer or named adviser.
+- **AI disclosure:** add the small on-screen label "נוצר בעזרת AI" (`label` in the spec) when a video uses AI footage, an AI voice or the avatar.
+- **Higgsfield downloads:** results come from `d8j0ntlcm91z4.cloudfront.net`. Fetch them with curl in the workspace. If the network refuses (403 from the proxy), do not work around it: drop that asset, make the video from stills + captions, and write "חסום: הורדת קבצים מ־Higgsfield" in the post's `why` and the summary.
+- **Limits:** 1080×1920, 12–30 s, file under 50 MB; text inside the safe zone (y 230–1440).
+
 ## 6. Team vote (≥ 70% to pass)
 Five voters: Creative Director, Director, Copywriter, Social Media Director, Brand/Compliance & Hebrew. Each watches the export (frames + audio check) and votes yes/no with one line. Hebrew reviewer must confirm every spoken word against the script; if transcription is available, transcribe the export and diff it with the script (any wrong word = no).
 - ≥ 4 of 5 yes (80%) → passes (70% rule; with 5 voters that means 4).
@@ -49,4 +62,4 @@ Five voters: Creative Director, Director, Copywriter, Social Media Director, Bra
 ## 7. To Matan's panel
 Upload the MP4 and a cover JPEG to the repo `social/<date>/video-<slug>.mp4|.jpg`, push, wait for 200, then db_write `posts/<date>-vid-<n>`:
 `{date, order: 10+n, net, kind:"ריל", isVideo:true, videoUrl, imageUrl (cover), title, caption, hashtags, link, slot, goal, why, video:{hook, visual, length, trend, trendUrl, sound}, review:{votes:[{role, vote:"yes"|"no", note}], pct, rounds}, studio:{concept, credits}, status:"pending", version:1, versions:[], fixes:[], checks:{claims, policy, brand, link}, createdAt}`.
-Matan approves, asks for a fix, or rejects there.
+Rafena Control plays `videoUrl` in the preview (cover = `imageUrl`). Use the template `design: {template:"video", headline:<hook text>}` and `video.voice` ("captions" | "ai-voice" | "avatar"). Matan approves, asks for a fix, or rejects there.

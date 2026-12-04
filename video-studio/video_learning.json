@@ -1,7 +1,20 @@
 {
- "voice": {"model": "elevenlabs_v4", "voice_type": "preset", "voice_id": "05bd642c-3e9d-55a1-aa26-43fea30a3e94", "name": "Talia", "approved": false, "note": "Test sample made 4 Dec 2026 (Higgsfield job 3f411c10). Waiting for Matan to hear it and approve, or pick another voice."},
+ "voice": {
+  "model": "elevenlabs_v4",
+  "voice_type": "preset",
+  "voice_id": "05bd642c-3e9d-55a1-aa26-43fea30a3e94",
+  "name": "Talia",
+  "approved": false,
+  "note": "Test sample made 4 Dec 2026 (Higgsfield job 3f411c10). Waiting for Matan to hear it and approve, or pick another voice."
+ },
  "avatar": null,
- "music": {"model": "elevenlabs_music_v2_5", "note": "Test bed made 4 Dec 2026 (job 3246c8e2), bright upbeat instrumental, about 4.4 credits for 30 s"},
- "credits": {"daily_cap": 60, "monthly_cap": 900, "min_balance": 150},
+ "music": {
+  "model": "elevenlabs_music_v2_5",
+  "note": "Test bed made 4 Dec 2026 (job 3246c8e2), bright upbeat instrumental, about 4.4 credits for 30 s"
+ },
+ "credits": {
+  "daily_cap": 80,
+  "min_balance": 150
+ },
  "log": []
 }
