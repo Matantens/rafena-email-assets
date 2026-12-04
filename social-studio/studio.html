@@ -41,6 +41,7 @@ function product(cv,W,H,p){
   if(p.shadow!=='none'){const sh=el('div','cshadow',{width:(pw*(p.shadow==='float'?0.9:1.25))+'px',height:(pw*0.22)+'px',left:(cx-pw*(p.shadow==='float'?0.45:0.625))+'px',top:(bottom-pw*0.11+(p.shadow==='float'?ph*0.08:0))+'px',opacity:p.shadow==='float'?0.45:0.9});cv.appendChild(sh);}
   const d=el('div','prod',{width:pw+'px',height:ph+'px',left:(cx-pw/2)+'px',top:(bottom-ph)+'px',transform:`rotate(${p.rotate||0}deg)`,filter:`brightness(${p.light||1}) drop-shadow(${p.dropX||0}px ${p.dropY||18}px ${p.dropBlur||26}px rgba(20,16,30,${p.dropA??.28}))`});
   d.appendChild(el('img',null,null)).src=p.src; cv.appendChild(d);
+  if(p.reflect){const r=el('div','prod',{width:pw+'px',height:ph+'px',left:(cx-pw/2)+'px',top:(bottom)+'px',transform:'scaleY(-1)',transformOrigin:'50% 0',opacity:p.reflect,filter:`brightness(${p.light||1}) blur(1.5px)`,WebkitMaskImage:'linear-gradient(to top, rgba(0,0,0,.9), rgba(0,0,0,0) 45%)',maskImage:'linear-gradient(to top, rgba(0,0,0,.9), rgba(0,0,0,0) 45%)'});r.appendChild(el('img',null,null)).src=p.src;cv.insertBefore(r,d);}
 }
 function logo(cv,W,H,s,o){
   const dark=o.textTone==='ivory'; const hgt=o.logoH||Math.round(W*0.06);
@@ -71,7 +72,7 @@ window.renderStudio=(o)=>{
   const innerW=W-pad*2-s[1]-s[3]+120;
   if(L==='hero-top'||L==='word-behind'){
     const {b,h}=textBlock(W,o,tone,Math.min(innerW,W*(o.textW||0.78)),0,o.align);
-    Object.assign(b.style,{position:'absolute',top:(s[0]+pad*0.6)+'px',right:(s[1]+pad*0.4)+'px'});cv.appendChild(b);
+    Object.assign(b.style,{position:'absolute',top:(s[0]+pad*0.6)+(o.textTop||0)*H+'px'});if(o.textPos==='left'){b.style.left=(s[3]+pad*0.4)+'px';}else{b.style.right=(s[1]+pad*0.4)+'px';}cv.appendChild(b);
     fit(h,Math.min(innerW,W*(o.textW||0.78)),H*(o.headMaxH||0.22),Math.round(W*(o.headSize||0.105)),Math.round(W*0.05));
   } else if(L==='band-bottom'){
     const bandH=H*(o.bandH||0.27); const band=el('div','band',{height:bandH+'px',background:C(o.bandColor||'ivory'),borderTop:'3px solid '+C('ink')});cv.appendChild(band);

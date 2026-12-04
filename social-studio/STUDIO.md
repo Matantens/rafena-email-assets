@@ -8,7 +8,28 @@ It applies Matan's "RAFENA 3.0 — AI Creative Director & Social Media Image Stu
 - Products: `products.json` + `products/<id>-bottle|box|pack.png` — authentic Nature-Pharm packshots only. Never generate, redraw, recolour or relabel a product. Use them as-is (scale, light, shadow only). If a needed product is missing (30% for pets), pick another or make an image without a product.
 - References: Matan's folder `C:\Users\Admin\Desktop\Social Images` (other brands' ads + Rafena's own). `creative_dna.json` holds the analysis. At the start of every run, list the folder; any image whose file name is not in `creative_dna.json` → stage it, look at it, add an entry (file, families, one-line idea; new family if needed) and commit. Learn principles, never copy an execution, never put a reference image in a post.
 
+## Rafena signature — every image must be recognisable as Rafena
+When two Rafena images sit side by side, people must see they come from the same brand. Every image carries ALL of these:
+1. **Colour world:** vivid, saturated sets built only from the Rafena palette — lavender, citrus-lime, coral, ink, ivory (pushed rich, never washed-out pastel). One dominant colour + one contrast colour per image.
+2. **Rafena light:** warm, hard, sunny key light from the upper right with crisp long shadows to the lower left. Glossy or tactile real materials (ceramic, velvet, glass, water drops, fruit, linen). Realistic photography, never flat or CGI.
+3. **The petal mark:** the coral petals from the Rafena logo appear in every image as a physical object or its shadow — sculptural ceramic petals, a petal-shaped shadow, petal cut-out paper, petals of light. Size and role change; it is always there.
+4. **Hero = the real bottle** (except TikTok): low camera, product sharp and clean, glossy contact reflection where the floor allows.
+5. **One playful surprise** (from `creative_dna.json`): scale, a hand breaking the frame, an object behaving unexpectedly. Never a plain packshot on a plain background.
+6. **Same type system:** Fredoka headline in ink or ivory, top-right, max 3 short lines; the logo bottom corner; no other fonts.
+Inspiration: search Pinterest (Matan's Chrome, read only) for trending product photography (set design, surreal product, bold colour still life) and add any strong principle to `creative_dna.json` — never copy an image.
+
+## Concept range
+Any concept is allowed as long as it connects clearly to CBD / המפ, Rafena's products, or the lifestyle and wellness around them (sleep, calm evenings, morning routines, movement, seasons and holidays, pets' good years, self-care, trust and transparency). Product posts, lifestyle posts and pure brand-world posts should all look like the same brand.
+Scene prompts must say where the headline goes and keep that area free of faces and important objects; place the product where the scene left an empty, lit spot. Render options: `reflect` (0–0.4) on glossy floors, `textPos: "left"` when the right side is busy, `headSize`/`textW` to keep text off faces.
+
+## Trends first
+Images are made only AFTER the trend brief exists for the day (collection `trends`, document `<date>` in Rafena Control): the Social Media Director lists what is trending today on each platform (formats, hooks, sounds, memes, hashtags, visual styles) and the SEO team lists rising Israeli searches (Google Trends IL, People Also Ask) in Rafena's world. Each post's concept must "ride" one named trend from that brief, in Rafena's signature style, and store which trend in `studio.trend`.
+
+## Success = engagement
+Every post is judged by views, likes, comments, shares and saves (PART C of the publisher writes them on the post). Before choosing today's concept, read the last 14 days' published posts with metrics: repeat the principles (family, trend type, colour world, hook) of the top performers and drop what got the least engagement. Write one line about this in `studio.learning`.
+
 ## Daily flow
+0. **Trend brief** (see "Trends first").
 1. **One daily concept** for all five posts (a central idea that suits today's topics). Each platform gets its own execution of it: different composition, focal point and creative family. Do not use the same family two days in a row on the same platform (read the last 7 days' `posts.studio`).
 2. **Per image, decide:** creative family (from `creative_dna.json`), layout, platform size, product (or none), and the scene.
 3. **Scene generation (ChatGPT, Matan's Chrome):** open chatgpt.com in your own new tab, start a NEW chat per image, send a prompt that:
@@ -18,7 +39,8 @@ It applies Matan's "RAFENA 3.0 — AI Creative Director & Social Media Image Stu
    - leaves an EMPTY, evenly lit spot where the real product will be composited (say where, in % of the frame) and states the light direction,
    - keeps the headline area calm (top ~25% for hero-top; none for clean),
    - ends with: "No text, no letters, no logos, no products, no bottles anywhere in the image."
-   Wait for the image (up to 3 min). Download it with the page's image (fetch the blob, save with an `a download` link as `rafena-<date>-<net>.png`). It lands in `C:\Users\Admin\Downloads`; stage it from there.
+   Wait for the image (up to 3 min). Download it with ChatGPT's own Download button (open the image, click "Download") or by fetching the image blob and clicking an `a download` link named `rafena-<date>-<net>.png`. Chrome saves it to `C:\Users\Admin\Desktop\Social Images\New image created`; stage it from there. If the file does not appear within 30 s, Chrome is probably showing a "Save As" window — stop and tell Matan to turn off "Ask where to save each file".
+   Higgsfield (`gpt_image_2_6`, quality high, resolution 2k, aspect 4:5 / 2:3 / 9:16) is the second option for a scene; open its result URL in your Chrome tab and download it the same way.
    If ChatGPT refuses, rate-limits, or the result shows text/products/bad hands/AI look → try ONE new prompt; if still bad, use a scene-free layout (`bgColor` + `word-behind`/`callouts`) for that post.
    Never generate cannabis leaves or flowers. Never generate people presented as real customers or named advisers.
 4. **Render** with `python3 studio.py specs.json OUT` (see the header of `studio.py` for the spec). Place the product exactly on the empty spot you asked for; scale it so it reads at phone size (bottle 35–60% of the frame height unless the idea needs giant/tiny scale). Layouts:
