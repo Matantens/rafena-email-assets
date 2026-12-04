@@ -51,7 +51,7 @@ Per beat: shot description, framing, camera move, duration, light and colour (AR
 - **Voice gate:** use the AI voice only while `video-studio/video_learning.json` → `voice.approved` is true (Matan approves a voice after hearing it). Until then: captions-only videos with music. When approved, mix voice modes across the week (captions-only, AI voice, and Matan's avatar once `avatar` exists there); never invent a presenter or show anyone as a real customer or named adviser.
 - **AI disclosure:** add the small on-screen label "נוצר בעזרת AI" (`label` in the spec) when a video uses AI footage, an AI voice or the avatar.
 - **Higgsfield downloads:** results come from `d8j0ntlcm91z4.cloudfront.net`. Fetch them with curl in the workspace. If the network refuses (403 from the proxy), do not work around it: drop that asset, make the video from stills + captions, and write "חסום: הורדת קבצים מ־Higgsfield" in the post's `why` and the summary.
-- **Limits:** 1080×1920, 12–30 s, file under 50 MB; text inside the safe zone (y 230–1440).
+- **Limits:** 1080×1920, **15–25 s**, file under 50 MB; text inside the safe zone (y 230–1440).
 
 ## 6. Team vote (≥ 70% to pass)
 Five voters: Creative Director, Director, Copywriter, Social Media Director, Brand/Compliance & Hebrew. Each watches the export (frames + audio check) and votes yes/no with one line. Hebrew reviewer must confirm every spoken word against the script; if transcription is available, transcribe the export and diff it with the script (any wrong word = no).
