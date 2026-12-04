@@ -62,5 +62,15 @@ Five voters: Creative Director, Director, Copywriter, Social Media Director, Bra
 
 ## 7. To Matan's panel
 Upload the MP4 and a cover JPEG to the repo `social/<date>/video-<slug>.mp4|.jpg`, push, wait for 200, then db_write `posts/<date>-vid-<n>`:
-`{date, order: 10+n, net, kind:"ריל", isVideo:true, videoUrl, imageUrl (cover), title, caption, hashtags, link, slot, goal, why, video:{hook, visual, length, trend, trendUrl, sound}, review:{votes:[{role, vote:"yes"|"no", note}], pct, rounds}, studio:{concept, credits}, status:"pending", version:1, versions:[], fixes:[], checks:{claims, policy, brand, link}, createdAt}`.
+`{date, order: 10+n, net, kind:"ריל", isVideo:true, videoUrl, imageUrl (cover), title, caption, hashtags, link, slot, goal, why, video:{hook, visual, length, trend, trendUrl, sound, recipe:"edits/<date>-<slug>/" (Editor Brain folder, so a fix can rebuild it), script, pronunciation}, review:{votes:[{role, vote:"yes"|"no", note}], pct, rounds}, studio:{concept, credits}, status:"pending", version:1, versions:[], fixes:[], checks:{claims, policy, brand, link}, createdAt}`.
 Then upload the same MP4 and cover to the app with the claude-artifacts `upload_asset` tool (slug 4fdc8654-4bc6-407d-9334-5d68cd0347c0, names `<post id>-v<version>.mp4|.jpg`) and store the returned opaque ids on the post as `videoAsset` and `coverAsset` — the app can only play its own assets (remote video URLs are blocked inside the app); `videoUrl` (raw GitHub) stays for the publisher. Rafena Control plays `videoAsset` (else `videoUrl`) in the preview (cover = `imageUrl`). Use the template `design: {template:"video", headline:<hook text>}` and `video.voice` ("captions" | "ai-voice" | "avatar"). Matan approves, asks for a fix, or rejects there.
+
+
+## 8. Fix requests (handled by the video-fix task, as fast as possible)
+When Matan asks for a fix in Rafena Control the post gets status "fix_requested" and a new entry in "fixes" ({types, note, status:"requested"}). The video-fix task picks it up within minutes:
+1. Set status "fixing" and the entry's status "fixing" (so the panel shows it is being worked on).
+2. Open the post's recipe folder (video.recipe). Copy it to a NEW folder `<recipe>-v<n+1>/` — never overwrite the old one.
+3. Apply exactly what Matan asked for, nothing else (text, caption, voice line, cut, music, shot, length). Keep 15–25 s, logo on top, safe zones, Hebrew pronunciation copy for any new spoken line.
+4. Rebuild and export `exports/<date>-<slug>-v<n+1>.mp4`; quick check by the Hebrew/compliance reviewer and the Director (both must say yes; no full 5-vote round needed for a fix Matan asked for).
+5. Push the new MP4 + cover as `social/<date>/video-<slug>-v<n+1>.mp4/.jpg`, wait for 200, then update the post: push the old {v, caption, hashtags, videoUrl, imageUrl} to "versions", new videoUrl/imageUrl/caption, version+1, fix entry {status:"done", result:"<one short Hebrew line of what changed>"}, status "fixed" (it returns to Matan's queue).
+6. If the fix cannot be done (missing recipe, tool failure), set the entry {status:"requested", result:"<why, in Hebrew>"} and status "fix_requested" so it is retried, and say why in the summary.
