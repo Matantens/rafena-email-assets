@@ -11,7 +11,8 @@ spec = {
      "start": 0.0,                         # video clips: where to start in the source
      "text": "שורה על המסך",               # optional on-screen line (Hebrew, \n allowed)
      "style": "hook|line|big|cta|note",    # look of the on-screen text (default line)
-     "pos": "top|middle|lower"}            # where it sits inside the safe zone (default by style)
+     "pos": "top|middle|lower",            # where it sits inside the safe zone (default by style)
+     "size": 84}                           # optional font size override for this shot's text
   ],
   "captions": [{"start": 0.2, "end": 1.9, "text": "..."}],   # optional, synced to the voice
   "voice": "vo.mp3" | null,  "music": "music.mp3" | null,
@@ -117,6 +118,8 @@ def build_ass(spec, starts, path):
         y = POS_Y.get(shot.get("pos") or STYLES[st][7], 1300)
         t0, t1 = starts[i], starts[i] + shot["seconds"]
         pop = r"\fscx70\fscy70\t(0,140,\fscx106\fscy106)\t(140,230,\fscx100\fscy100)" if st in ("hook", "big", "cta") else r"\fad(120,0)"
+        if shot.get("size"):  # optional per-shot font size override
+            pop = f"\\fs{int(shot['size'])}" + pop
         ev.append(f"Dialogue: 1,{ts(t0 + 0.04)},{ts(t1 - 0.02)},{st},,0,0,0,,{{\\an5\\pos({W//2 - 30},{y}){pop}}}{ass_text(shot['text'])}")
     for c in spec.get("captions") or []:
         ev.append(f"Dialogue: 2,{ts(c['start'])},{ts(c['end'])},cap,,0,0,0,,{{\\an5\\pos({W//2 - 30},1360)}}{ass_text(c['text'])}")

@@ -1,0 +1,60 @@
+{
+ "id": "2026-12-05-vid-1",
+ "shots": [
+  {
+   "src": "s1.jpg",
+   "seconds": 2.2,
+   "motion": "in",
+   "text": "שאלה בוואטסאפ.\nטוען תשובה…",
+   "style": "hook",
+   "pos": "top"
+  },
+  {
+   "src": "s2.jpg",
+   "seconds": 2.8,
+   "motion": "in",
+   "text": "יועצי ראפנא עוברים\nיותר מ־90 שעות הכשרה",
+   "style": "line",
+   "pos": "top",
+   "size": 84
+  },
+  {
+   "src": "s3.jpg",
+   "seconds": 2.8,
+   "motion": "out",
+   "text": "לקוחות חדשים מקבלים\n45 ימי ליווי",
+   "style": "line",
+   "pos": "top",
+   "size": 84
+  },
+  {
+   "src": "s4.jpg",
+   "seconds": 2.6,
+   "motion": "in",
+   "text": "ובוואטסאפ?\nלא בוט.",
+   "style": "hook",
+   "pos": "top"
+  },
+  {
+   "src": "s5.jpg",
+   "seconds": 3.2,
+   "motion": "in",
+   "text": "עונה לכם\nבן אדם.",
+   "style": "hook",
+   "pos": "top"
+  },
+  {
+   "src": "s6.jpg",
+   "seconds": 3.0,
+   "motion": "out",
+   "text": "יש לכם שאלה?\nלחצו בביו",
+   "style": "cta",
+   "pos": "middle"
+  }
+ ],
+ "captions": [],
+ "voice": null,
+ "music": null,
+ "logo": "ink",
+ "label": ""
+}

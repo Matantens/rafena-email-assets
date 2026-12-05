@@ -1,0 +1,60 @@
+{
+ "id": "2026-12-05-vid-2",
+ "shots": [
+  {
+   "src": "s1.jpg",
+   "seconds": 2.6,
+   "motion": "in",
+   "text": "ביקשתי מהיקום\nסימן.",
+   "style": "hook",
+   "pos": "top"
+  },
+  {
+   "src": "s2.jpg",
+   "seconds": 2.4,
+   "motion": "out",
+   "text": "לנסות סוף סוף\nשמן CBD, או לא?",
+   "style": "line",
+   "pos": "top",
+   "size": 84
+  },
+  {
+   "src": "s3.jpg",
+   "seconds": 1.8,
+   "motion": "in",
+   "text": "ואז, בנר השני…",
+   "style": "big",
+   "pos": "middle"
+  },
+  {
+   "src": "s4.jpg",
+   "seconds": 3.0,
+   "motion": "in",
+   "text": "הסימן הגיע.",
+   "style": "hook",
+   "pos": "top"
+  },
+  {
+   "src": "s5.jpg",
+   "seconds": 3.2,
+   "motion": "left",
+   "text": "פול ספקטרום.\nתעודת מעבדה לכל אצווה.",
+   "style": "line",
+   "pos": "top",
+   "size": 84
+  },
+  {
+   "src": "s6.jpg",
+   "seconds": 3.4,
+   "motion": "in",
+   "text": "למדריך האישי,\nלחצו בביו",
+   "style": "cta",
+   "pos": "top"
+  }
+ ],
+ "captions": [],
+ "voice": null,
+ "music": null,
+ "logo": "ink",
+ "label": ""
+}
