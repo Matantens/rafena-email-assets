@@ -20,6 +20,8 @@ Matan rejected the videos made 5–8 Dec: silent, "look like the 90s", and the c
 
 **F. Fewer, better.** One excellent video a day beats two weak ones. Zero is acceptable; a weak one is not.
 
+**G. Research first — no production before the right video is chosen (Matan, 8 Dec 2026).** Nothing is scripted, generated or edited until the research brief exists: the top 5 with URL, views, date and beat map; which ONE was chosen and why it is the right video for Rafena today; and the side-by-side plan (original | ours). Save it with db_write op "set" to "videoResearch/<date>" before any production step, and put the chosen original's link and views in the post. No brief = no video.
+
 ## The team (each is a separate pass with its own checklist)
 | Role | Owns |
 |---|---|
