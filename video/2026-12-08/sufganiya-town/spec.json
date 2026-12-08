@@ -1,0 +1,18 @@
+{
+ "id": "2026-12-08-vid-2",
+ "shots": [
+  {"src": "s1.jpg", "seconds": 2.6, "motion": "in",  "text": "בעיר הזאת, בחנוכה,\nכולם מקבלים סופגנייה.", "style": "hook", "pos": "top", "size": 88},
+  {"src": "s2.jpg", "seconds": 1.2, "motion": "in",  "text": "ריבה.", "style": "big", "pos": "top"},
+  {"src": "s3.jpg", "seconds": 1.2, "motion": "in",  "text": "פיסטוק.", "style": "big", "pos": "top"},
+  {"src": "s4.jpg", "seconds": 1.2, "motion": "in",  "text": "דולסה.", "style": "big", "pos": "top"},
+  {"src": "s5.jpg", "seconds": 2.0, "motion": "in",  "text": "ואצלנו?", "style": "hook", "pos": "middle"},
+  {"src": "s6.jpg", "seconds": 3.0, "motion": "in",  "text": "לקוחות חדשים\nמקבלים יועץ אישי.", "style": "line", "pos": "top", "size": 84},
+  {"src": "s7.jpg", "seconds": 3.0, "motion": "out", "text": "לקוחות כבר קיבלו ליווי\nמהיועצים שלנו.", "style": "line", "pos": "lower", "size": 84},
+  {"src": "s8.jpg", "seconds": 3.2, "motion": "in",  "text": "ריבה, פיסטוק או דולסה?\nכתבו בתגובות", "style": "cta", "pos": "top", "size": 76}
+ ],
+ "captions": [],
+ "voice": null,
+ "music": null,
+ "logo": "ink",
+ "label": ""
+}

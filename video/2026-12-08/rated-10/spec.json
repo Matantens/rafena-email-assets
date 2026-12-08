@@ -1,0 +1,17 @@
+{
+ "id": "2026-12-08-vid-1",
+ "shots": [
+  {"src": "s1.jpg", "seconds": 2.0, "motion": "in",  "text": "זה כאן?", "style": "hook", "pos": "top"},
+  {"src": "s2.jpg", "seconds": 1.8, "motion": "in",  "text": "עשר מעשר.", "style": "hook", "pos": "top"},
+  {"src": "s3.jpg", "seconds": 2.8, "motion": "out", "text": "תעודת מעבדה\nלכל אצווה.", "style": "line", "pos": "top", "size": 84},
+  {"src": "s4.jpg", "seconds": 2.8, "motion": "in",  "text": "פול ספקטרום,\n1,000 מ״ג בבקבוק.", "style": "line", "pos": "top", "size": 84},
+  {"src": "s5.jpg", "seconds": 2.8, "motion": "in",  "text": "יועץ אישי\nשמלווה אתכם.", "style": "line", "pos": "top", "size": 84},
+  {"src": "s6.jpg", "seconds": 2.8, "motion": "out", "text": "וגם לחיות שלכם\nיש שמן משלהן.", "style": "line", "pos": "top", "size": 84},
+  {"src": "s7.jpg", "seconds": 3.2, "motion": "in",  "text": "למדריך האישי,\nלחצו בביו", "style": "cta", "pos": "top"}
+ ],
+ "captions": [],
+ "voice": null,
+ "music": null,
+ "logo": "ink",
+ "label": ""
+}
