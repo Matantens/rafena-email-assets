@@ -16,5 +16,11 @@
     "daily_cap": 80,
     "min_balance": 150
   },
-  "log": []
+  "log": [
+    {
+      "date": "2026-12-08",
+      "from": "Matan",
+      "lesson": "Videos of 5-8 Dec rejected: silent, slideshow look ('90s'), weak copy. Cause: Higgsfield subscription cancelled 4 Dec (0 credits) and no Chrome, so runs fell back to stills + captions. New QUALITY BAR in VIDEO_STUDIO.md: no sound = no video; real footage; top-5 viral remakes shot for shot; copy mirrors the original; vote must be able to fail."
+    }
+  ]
 }

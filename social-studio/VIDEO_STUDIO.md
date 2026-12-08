@@ -5,6 +5,21 @@
 Goal: find videos that are trending right now, keep their **hook and flow**, and remake them with Rafena's content and products. Every video passes a team vote (≥ 70% yes) before it reaches Matan's panel. Read ART_DIRECTION.md (look, Israeli context, product truth) and the Editor Brain files first:
 `C:\Users\Admin\Documents\Rafena\04 Marketing & Campaigns\Video\Editor Brain\` — `taste-book-setup.json`, `STORYTELLING_PRINCIPLES.md`, `WORKFLOW.md` (and `TASTEBOOK.md` once it exists).
 
+## QUALITY BAR — Matan's verdict of 8 Dec 2026 (overrides anything below that conflicts)
+Matan rejected the videos made 5–8 Dec: silent, "look like the 90s", and the copy "cannot get any worse". Those videos were a packshot on a flat colour sunburst with fact labels and no sound. That format is banned. Rules:
+
+**A. No sound = no video.** Every video has music at minimum, and a voice when the trend has one. If no audio can be produced or downloaded in this run, make NO video, write nothing to the panel, and say why in the summary. Never submit a silent video with "add the sound in the app".
+
+**B. Real footage, not slides.** At least 70% of the running time is moving footage: people, hands, places, the product being used — AI video clips, licensed free stock footage (Pexels / Pixabay, downloaded through Matan's Chrome, licence checked, no recognisable brands), or footage Matan supplies. A still product image may appear for one beat (the product reveal / end card) and no more. Banned: flat colour or sunburst backgrounds as the main picture, drawn icons, chat-bubble graphics, sticker badges, confetti, a text label on every shot. If the footage can't be had in this run, make NO video.
+
+**C. Top 5 only, and close to the original.** The Trend Scout works in Matan's Chrome on the platforms themselves (TikTok, Instagram Reels) — web articles about trends are not research. Rank candidates by views in the last 14 days and keep only the top 5. The remake follows the chosen video shot for shot: same hook mechanic, same number of beats, same pacing, same kind of shots, same text style and placement, same audio mood. Change only what must change to make it Rafena (subject, words, product) — "change them a bit", not a new idea loosely inspired by it. Save for each video: the original's URL, views, and a beat-by-beat side-by-side (original | ours). If Chrome can't be reached, make NO video.
+
+**D. Copy.** The words follow the original's lines one for one: same number of lines, same length, same rhythm, same joke or tension. One idea per video. Spoken everyday Hebrew, the way a person talks to a friend. Banned: lists of company facts (90+ hours, 3,200+ customers, lab certificate, 45 days) stacked as the body of a video — at most ONE proof point, only where the original has a payoff line; brochure words; explaining the joke. The on-screen text carries the hook in 3–6 words. The CTA is one short line, or none when the original has none.
+
+**E. The team vote must be able to say no.** The 5–8 Dec videos all passed 5 of 5; the vote failed. Every voter now answers three questions before voting, and any "no" is a vote of no: (1) Put next to the original, is ours as good to watch? (2) Would I stop scrolling for this with the sound on? (3) Does it look like 2026 social video, not a slideshow? The separate reviewer gets the original's link and frames alongside ours.
+
+**F. Fewer, better.** One excellent video a day beats two weak ones. Zero is acceptable; a weak one is not.
+
 ## The team (each is a separate pass with its own checklist)
 | Role | Owns |
 |---|---|
