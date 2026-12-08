@@ -22,6 +22,12 @@ Matan rejected the videos made 5–8 Dec: silent, "look like the 90s", and the c
 
 **G. Research first — no production before the right video is chosen (Matan, 8 Dec 2026).** Nothing is scripted, generated or edited until the research brief exists: the top 5 with URL, views, date and beat map; which ONE was chosen and why it is the right video for Rafena today; and the side-by-side plan (original | ours). Save it with db_write op "set" to "videoResearch/<date>" before any production step, and put the chosen original's link and views in the post. No brief = no video.
 
+**H. Video Editor — new position, and the production route (Matan, 8 Dec 2026).** Higgsfield was renewed on 8 Dec 2026 (Plus plan); production runs there, through the direct connection.
+- Order of work: Research (gate G) → Copywriter + Director (script and shot plan matched to the original) → Producer (generates the shots on Higgsfield: choose the model per shot from `models_explore`; product shots start from the real packshot as start image / image reference; quote the cost before each generation and keep one video under 250 credits unless Matan says otherwise) → **Video Editor** → team review → Matan.
+- The Video Editor owns the finished video and may send any shot back to the Producer. Editor's pass, in this order: (1) cut and pacing against the original's beat map, no dead frames, hook lands inside the first 2 seconds; (2) every frame that shows the product: label, logo and proportions match the real packshot — a warped or invented label rejects the shot; the product close-up is always the real photo; (3) colour and light consistent across shots and on-brand (ART_DIRECTION); (4) sound: music always, voice where the original has one (the approved Hebrew voice, laid over the picture), levels balanced, no silence; (5) Hebrew captions and the logo are added in our own editor (`vstudio.py`: libass + fribidi), never generated inside the footage — reject footage with garbled Hebrew or any generated text; (6) export 1080×1920, 15–25 s, then watch the contact sheet and listen to the audio track before passing it on.
+- The Editor scores the result 1–10 on: hook, footage quality, product truth, sound, captions, overall "would I stop scrolling". Anything under 9 on any line goes back for another pass (max 2 passes); still under 9 → no video today, and the summary says which line failed.
+- Other people's videos are studied for structure only. Do not upload a third party's video file to any generator (including Ad Multiplier Recreate) unless Matan has approved that for the specific video; work from the written beat map and our own reference images.
+
 ## The team (each is a separate pass with its own checklist)
 | Role | Owns |
 |---|---|
@@ -30,6 +36,7 @@ Matan rejected the videos made 5–8 Dec: silent, "look like the 90s", and the c
 | Copywriter | Hebrew script that keeps the original hook + beat flow; captions; caption text for the post |
 | Director | shot list, camera, timing per beat, casting/wardrobe/set per ART_DIRECTION, product shots |
 | Video Editor | produces the video with `vstudio.py`: shots, voice, captions, music, following the Editor Brain taste rules |
+| Video Editor (final cut — see rule H) | owns the finished video: cut, product truth, colour, sound, captions; can send shots back |
 | Brand, Compliance & Hebrew reviewer | product truth, claims, platform rules, Hebrew spelling and pronunciation |
 
 ## 0. Fix requests (one procedure — used by the hourly video-fix task and, as a safety net, at the start of the daily run)
