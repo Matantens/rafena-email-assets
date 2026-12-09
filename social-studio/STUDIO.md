@@ -5,6 +5,14 @@
 The daily content run (06:40 Israel, on Matan's computer) follows this file for every image.
 It applies Matan's "RAFENA 3.0 — AI Creative Director & Social Media Image Studio" brief.
 
+## DESIGN QA GATE — nothing reaches Matan before this passes (Matan, 9 Dec 2026)
+Matan rejected the same Pinterest post three times because text overlapped the graph and the "fix" only shortened words without anyone looking at the result. From now on:
+1. Every post gets a finished image before it is saved to the panel — studio image or the template renderer (`social-tools/render.py`). No post is saved without an `imageUrl`.
+2. `render.py` runs an automatic design check on every image (text outside the canvas, text on text, text on graphics, no bottom margin). A failed check writes no image and exits with code 2. Never save or publish a post whose image failed.
+3. The automatic check is not enough. The Designer then opens every image at full size and checks: nothing overlaps or touches, nothing is cut off, Hebrew reads right to left with numbers and Latin in the right place, the headline is the biggest thing, generous margins, on-brand colours, the logo on top. For studio images also: the product label is true to the real packshot.
+4. A design fix request is redone and re-checked the same way (automatic check + looking at the new image), and the fix result line says what was checked. Shortening text without re-rendering and looking at the result is not a fix.
+5. A post that can't pass is not saved; the summary says which post failed and why.
+
 ## Sources
 - Brand: Rafena 3.0 (staging2.rafena.com + `RAFENA_BRAND_IDENTITY_MASTER.md`). Colours: ink #24223C, ivory #FFF8F0, lavender #E9E2F6 / #CDBFEA, citrus #DDF29A, coral #FF684F (surface/accent only), plum #3B2F66. Fonts: Fredoka (headlines), Rubik (text).
 - Products: `products.json` + `products/<id>-bottle|box|pack.png` — authentic Nature-Pharm packshots only. Never generate, redraw, recolour or relabel a product. Use them as-is (scale, light, shadow only). If a needed product is missing (30% for pets), pick another or make an image without a product.
