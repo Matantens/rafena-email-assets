@@ -47,14 +47,41 @@ function art(d) {
   }
   if (t === 'pin') {
     const fills = [C.lav, C.citrus, C.soft, C.coral];
-    return `<div style="${base}background:${C.ivory};color:${C.ink};padding:80px 84px">${logoSvg(C.ink, 170)}<div style="margin-top:70px">${kick('#5B5569')}${h1(108, C.ink)}</div>
-      <div style="margin-top:64px;height:420px;display:flex;align-items:flex-end;gap:26px;direction:ltr">${items.map((x, i) => `<div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:14px"><span style="font-family:Fredoka,Rubik,sans-serif;font-weight:700;font-size:54px"><bdi dir="ltr">${esc(x)}</bdi></span><div style="width:100%;height:${80 + i * 90}px;background:${fills[i % 4]};border:3px solid ${C.ink};border-radius:28px 28px 10px 10px"></div></div>`).join('')}</div>
-      ${sub(C.ink, 52)}<div style="margin-top:auto">${cta(C.ink, C.ivory, 'border-color:' + C.ink)}</div></div>`;
+    const short = items.length > 0 && items.every((x) => String(x).length <= 5);
+    const dense = items.length > 4;
+    const body = short
+      ? `<div style="margin-top:56px;display:flex;align-items:flex-end;gap:26px;direction:ltr">${items.map((x, i) => `<div style="flex:1;min-width:0;display:flex;flex-direction:column;align-items:center;gap:14px"><span style="font-family:Fredoka,Rubik,sans-serif;font-weight:700;font-size:48px;white-space:nowrap"><bdi dir="ltr">${esc(x)}</bdi></span><div style="width:100%;height:${80 + i * 70}px;background:${fills[i % 4]};border:3px solid ${C.ink};border-radius:28px 28px 10px 10px"></div></div>`).join('')}</div>`
+      : `<div style="margin-top:${dense ? 40 : 52}px;display:flex;flex-direction:column;gap:${dense ? 12 : 16}px">${items.map((x, i) => `<div style="display:flex;align-items:center;gap:20px;background:${fills[i % 4]};border:3px solid ${C.ink};border-radius:24px;padding:${dense ? '14px 24px' : '20px 26px'}"><span style="flex:0 0 ${dense ? 48 : 56}px;height:${dense ? 48 : 56}px;border-radius:50%;background:${C.ink};color:${C.ivory};display:flex;align-items:center;justify-content:center;font-family:Fredoka,Rubik,sans-serif;font-weight:700;font-size:${dense ? 26 : 30}px">${i + 1}</span><p style="margin:0;font-size:${dense ? 32 : 36}px;line-height:1.2;font-weight:500">${esc(x)}</p></div>`).join('')}</div>`;
+    return `<div style="${base}background:${C.ivory};color:${C.ink};padding:80px 84px">${logoSvg(C.ink, 170)}<div style="margin-top:${dense ? 48 : 64}px">${kick('#5B5569')}${h1(dense ? 92 : 100, C.ink)}</div>
+      ${body}${sub(C.ink, dense ? 32 : 44)}<div style="margin-top:auto;padding-top:28px">${cta(C.ink, C.ivory, 'border-color:' + C.ink)}</div></div>`;
   }
   return `<div style="${base}background:${C.lav};color:${C.ink};padding:80px 84px">${logoSvg(C.ink, 190)}
     <div style="margin-top:150px">${kick(C.plum)}${h1(124, C.ink)}</div>${sub(C.ink, 44)}
     <div style="margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:20px">${cta(C.citrus, C.ink, 'box-shadow:8px 8px 0 ' + C.ink)}<span style="font-size:30px;font-weight:500;direction:ltr">${esc(d.handle || '')}</span></div></div>`;
 }
+
+
+// Design QA: every text box must sit inside the canvas and must not touch another text box or a shape.
+window.qaPost = () => {
+  const root = document.querySelector('#out > div'); if (!root) return ['אין תמונה'];
+  const R = root.getBoundingClientRect(); const issues = [];
+  const all = [...root.querySelectorAll('*')];
+  const isText = (e) => /^(H1|P|SPAN|BDI)$/.test(e.tagName) && e.textContent.trim();
+  const texts = all.filter(isText).filter((e) => !all.some((o) => o !== e && isText(o) && e.contains(o)));
+  const shapes = all.filter((e) => e.tagName === 'DIV' && !e.textContent.trim() && getComputedStyle(e).backgroundColor !== 'rgba(0, 0, 0, 0)');
+  const box = (e) => { const r = e.getBoundingClientRect(); return { l: r.left, r: r.right, t: r.top, b: r.bottom }; };
+  const hit = (a, b) => Math.min(a.r, b.r) - Math.max(a.l, b.l) > 2 && Math.min(a.b, b.b) - Math.max(a.t, b.t) > 2;
+  const name = (e) => e.textContent.trim().replace(/\s+/g, ' ').slice(0, 28);
+  const T = texts.map((e) => ({ e, b: box(e) }));
+  for (const x of T) {
+    if (x.b.l < R.left - 1 || x.b.r > R.right + 1 || x.b.t < R.top - 1 || x.b.b > R.bottom + 1) issues.push(`טקסט יוצא מהתמונה: "${name(x.e)}"`);
+    if (x.e.scrollWidth > x.e.clientWidth + 2 && x.e.clientWidth > 0 && getComputedStyle(x.e).whiteSpace === 'nowrap') issues.push(`טקסט חתוך: "${name(x.e)}"`);
+  }
+  for (let i = 0; i < T.length; i++) for (let j = i + 1; j < T.length; j++) if (hit(T[i].b, T[j].b)) issues.push(`טקסט עולה על טקסט: "${name(T[i].e)}" / "${name(T[j].e)}"`);
+  for (const x of T) for (const s of shapes) if (!s.contains(x.e) && hit(x.b, box(s))) issues.push(`טקסט עולה על גרפיקה: "${name(x.e)}"`);
+  const last = T.reduce((m, x) => Math.max(m, x.b.b), 0); if (R.bottom - last < 40) issues.push('אין שוליים בתחתית התמונה');
+  return [...new Set(issues)];
+};
 
 window.renderPost = (d) => { const o=document.getElementById('out'); o.innerHTML = art(d); return SIZES[SIZES[d?.template]?d.template:'ig']; };
 window.fontsOk = async () => { await Promise.all(['500 20px Fredoka','700 20px Fredoka','400 20px Rubik','500 20px Rubik'].map(f=>document.fonts.load(f,'אבג abc'))); return ['700 20px Fredoka','500 20px Rubik'].every(f=>document.fonts.check(f,'אבג')); };
