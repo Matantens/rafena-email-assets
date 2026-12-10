@@ -12,7 +12,8 @@ spec = {
      "text": "שורה על המסך",               # optional on-screen line (Hebrew, \n allowed)
      "style": "hook|line|big|cta|note",    # look of the on-screen text (default line)
      "pos": "top|middle|lower",            # where it sits inside the safe zone (default by style)
-     "size": 84}                           # optional font size override for this shot's text
+     "size": 84,                           # optional font size override for this shot's text
+     "y": 300}                             # optional exact vertical centre of the text (overrides pos)
   ],
   "captions": [{"start": 0.2, "end": 1.9, "text": "..."}],   # optional, synced to the voice
   "voice": "vo.mp3" | null,  "music": "music.mp3" | null,
@@ -115,7 +116,7 @@ def build_ass(spec, starts, path):
         if not shot.get("text"):
             continue
         st = shot.get("style", "line") if shot.get("style", "line") in STYLES else "line"
-        y = POS_Y.get(shot.get("pos") or STYLES[st][7], 1300)
+        y = int(shot["y"]) if shot.get("y") else POS_Y.get(shot.get("pos") or STYLES[st][7], 1300)  # "y": exact centre line (230..1440)
         t0, t1 = starts[i], starts[i] + shot["seconds"]
         pop = r"\fscx70\fscy70\t(0,140,\fscx106\fscy106)\t(140,230,\fscx100\fscy100)" if st in ("hook", "big", "cta") else r"\fad(120,0)"
         if shot.get("size"):  # optional per-shot font size override
@@ -125,7 +126,8 @@ def build_ass(spec, starts, path):
         ev.append(f"Dialogue: 2,{ts(c['start'])},{ts(c['end'])},cap,,0,0,0,,{{\\an5\\pos({W//2 - 30},1360)}}{ass_text(c['text'])}")
     if spec.get("label"):
         total = starts[-1] + spec["shots"][-1]["seconds"]
-        ev.append(f"Dialogue: 0,{ts(0)},{ts(total)},note,,0,0,0,,{{\\an5\\pos({W//2 - 30},1455)\\alpha&H40&\\fs30}}{ass_text(spec['label'])}")
+        # bottom-right corner of the safe zone, so the disclosure never sits on the product label
+        ev.append(f"Dialogue: 0,{ts(0)},{ts(total)},note,,0,0,0,,{{\\an3\\pos(925,1440)\\alpha&H40&\\fs28}}{ass_text(spec['label'])}")
     pathlib.Path(path).write_text("\n".join(head + ev) + "\n", encoding="utf-8")
 
 

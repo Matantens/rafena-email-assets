@@ -13,14 +13,21 @@
     "note": "Test bed made 4 Dec 2026 (job 3246c8e2), bright upbeat instrumental, about 4.4 credits for 30 s"
   },
   "credits": {
-    "daily_cap": 80,
-    "min_balance": 150
+    "tier": null,
+    "per_video": 150,
+    "min_balance_extra": 50,
+    "note": "Tier pending Matan's choice of the 10 Dec samples: A all 1080p (~240 per 15 s), B hero 1080p + rest 720p (~150), C all 720p (~105). Until set, use B. Old daily_cap 80 retired 10 Dec 2026."
   },
   "log": [
     {
       "date": "2026-12-08",
       "from": "Matan",
       "lesson": "Videos of 5-8 Dec rejected: silent, slideshow look ('90s'), weak copy. Cause: Higgsfield subscription cancelled 4 Dec (0 credits) and no Chrome, so runs fell back to stills + captions. New QUALITY BAR in VIDEO_STUDIO.md: no sound = no video; real footage; top-5 viral remakes shot for shot; copy mirrors the original; vote must be able to fail."
+    },
+    {
+      "date": "2026-12-10",
+      "from": "Matan",
+      "lesson": "Videos are not at Rafena's standard: must look like high-production ads for Rafena products, not low-grade animated images. Chose 'product ad first'. New AD STANDARD in VIDEO_STUDIO.md: all-footage Higgsfield seedance_2_5 omni_reference with real packshots, hook macro / lifestyle / hero shot recipe, Talia VO + music, edit in the Higgsfield sandbox. Three tier samples (A/B/C) sent for him to choose the budget."
     }
   ]
 }
