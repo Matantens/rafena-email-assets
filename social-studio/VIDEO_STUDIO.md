@@ -39,6 +39,17 @@ Matan rejected the videos made 5–8 Dec: silent, "look like the 90s", and the c
 - The Editor scores the result 1–10 on: hook, footage quality, product truth, sound, captions, overall "would I stop scrolling". Anything under 9 on any line goes back for another pass (max 2 passes); still under 9 → no video today, and the summary says which line failed.
 - Other people's videos are studied for structure only. Do not upload a third party's video file to any generator (including Ad Multiplier Recreate) unless Matan has approved that for the specific video; work from the written beat map and our own reference images.
 
+**I. TikTok build rules (education from Matan, 10 Dec 2026, source: fotyra.com/blogs/tiktok-ads-best-practices-2026).** Apply to every TikTok video, on top of rules A–H; where a rule here conflicts with a Rafena rule (15–25 s, no product/CBD on TikTok, safe zones), the Rafena rule wins.
+- **Hook first, inside 3 s** — the biggest lever on watch time. The Copywriter writes the hook line before anything else and builds the video around it. Use one hook pattern: a bold specific claim, a question that opens a gap, an unexpected visual or sound, or a direct callout to the viewer ("אם גם אתם..."). It must sound like a person talking, never a read-out script.
+- **Four beats when the trend has no stronger structure of its own:** Hook → Problem (a frustration the viewer already has) → Solution (shown in someone's hands / in use — on TikTok that is the adviser service, the person, the moment, never the product) → CTA said out loud in words, not only on screen.
+- **Length:** TikTok's best practice is 9–15 s; Rafena's floor is 15 s, so TikTok cuts aim for 15–18 s unless the trend needs more.
+- **Native, not a commercial:** it must look like a normal TikTok post — real-looking people, natural light, handheld feel, a wide range of emotion (TikTok reports 3.3× better results vs flat delivery). Polished studio-ad looks get skipped.
+- **Sound on:** voice, music or natural sound always (rule A), plus burned-in captions for sound-off viewers.
+- **Text placement:** nothing in the bottom 15% of the frame or under the right-side buttons (our safe zone y 230–1440, right 150 px already covers this). Captions and the CTA sit in the centre safe area.
+- **Never reuse** a Meta/Instagram cut unchanged on TikTok — re-cut it natively. The CTA's promise must match the page it points to.
+- **Keep testing:** different angles across the week (variations, not repeats), and refresh a format that has run 2–3 weeks — creatives tire fast.
+- Each TikTok voter adds a fourth question to rule E: "Does the first 3 s hook, and does it look native, not like an ad?" A no is a no.
+
 ## The team (each is a separate pass with its own checklist)
 | Role | Owns |
 |---|---|
