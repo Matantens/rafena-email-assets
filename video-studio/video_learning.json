@@ -13,10 +13,11 @@
     "note": "Test bed made 4 Dec 2026 (job 3246c8e2), bright upbeat instrumental, about 4.4 credits for 30 s"
   },
   "credits": {
-    "tier": null,
+    "tier": "C",
+    "resolution": "720p",
     "per_video": 150,
     "min_balance_extra": 50,
-    "note": "Tier pending Matan's choice of the 10 Dec samples: A all 1080p (~240 per 15 s), B hero 1080p + rest 720p (~150), C all 720p (~105). Until set, use B. Old daily_cap 80 retired 10 Dec 2026."
+    "note": "Matan chose tier C on 10 Dec 2026 after seeing A/B/C: all shots seedance_2_5 at 720p (35 cr per 5 s, ~105 per 15 s, ~140 per 20 s). The 1080p tiers looked the same to him on a phone; spend savings on more/better shots, not resolution."
   },
   "log": [
     {
@@ -28,6 +29,11 @@
       "date": "2026-12-10",
       "from": "Matan",
       "lesson": "Videos are not at Rafena's standard: must look like high-production ads for Rafena products, not low-grade animated images. Chose 'product ad first'. New AD STANDARD in VIDEO_STUDIO.md: all-footage Higgsfield seedance_2_5 omni_reference with real packshots, hook macro / lifestyle / hero shot recipe, Talia VO + music, edit in the Higgsfield sandbox. Three tier samples (A/B/C) sent for him to choose the budget."
+    },
+    {
+      "date": "2026-12-10",
+      "from": "Matan",
+      "lesson": "Chose tier C (all 720p): A/B/C looked the same to him; vstudio exports 1080x1920 anyway. Default every video to 720p footage."
     }
   ]
 }
