@@ -1,0 +1,52 @@
+{
+ "id": "2026-12-10-golden-drop",
+ "shots": [
+  {
+   "src": "s1.mp4",
+   "seconds": 5.0,
+   "start": 0,
+   "text": "טיפה של זהב?",
+   "style": "hook",
+   "y": 330
+  },
+  {
+   "src": "s2b.mp4",
+   "seconds": 2.6,
+   "start": 0,
+   "text": "בחנוכה כולם מדברים על שמן",
+   "style": "line",
+   "y": 1360
+  },
+  {
+   "src": "s3.mp4",
+   "seconds": 5.0,
+   "start": 0,
+   "text": "שמן סיבידי,\nעם תעודת מעבדה",
+   "style": "line",
+   "y": 330
+  },
+  {
+   "src": "s4.mp4",
+   "seconds": 2.4,
+   "start": 0,
+   "text": "ראפנא.\nחג אורים שמח",
+   "style": "big",
+   "y": 300
+  },
+  {
+   "src": "s4.mp4",
+   "seconds": 2.6,
+   "start": 2.4,
+   "text": "למדריך האישי,\nלחצו בביו",
+   "style": "cta",
+   "y": 350
+  }
+ ],
+ "captions": [],
+ "voice": "vo.mp3",
+ "music": "music.mp3",
+ "musicVolume": 0.25,
+ "logo": "ivory",
+ "label": "נוצר בעזרת AI",
+ "labelPos": "top"
+}

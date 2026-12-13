@@ -19,7 +19,8 @@ spec = {
   "voice": "vo.mp3" | null,  "music": "music.mp3" | null,
   "musicVolume": 0.22,                     # music level under a voice (alone it plays at 0.8)
   "logo": "ivory|ink|none",                # small Rafena logo, top-left (default ivory)
-  "label": "נוצר בעזרת AI" | ""            # tiny disclosure line at the bottom of the safe zone
+  "label": "נוצר בעזרת AI" | "",           # tiny disclosure line at the bottom of the safe zone
+  "labelPos": "bottom" | "top"             # optional: "top" = top-right corner, clear of products at the bottom
 }
 All text is typeset here (libass + fribidi, Rafena fonts), never inside generated footage.
 Safe zone for Reels/TikTok UI: text stays between y=230 and y=1440 and x 90..930.
@@ -127,7 +128,9 @@ def build_ass(spec, starts, path):
     if spec.get("label"):
         total = starts[-1] + spec["shots"][-1]["seconds"]
         # bottom-right corner of the safe zone, so the disclosure never sits on the product label
-        ev.append(f"Dialogue: 0,{ts(0)},{ts(total)},note,,0,0,0,,{{\\an3\\pos(925,1440)\\alpha&H40&\\fs28}}{ass_text(spec['label'])}")
+        # "labelPos": "top" puts it top-right instead (use when the product sits at the bottom of the frame)
+        lp = "\\an9\\pos(925,240)" if spec.get("labelPos") == "top" else "\\an3\\pos(925,1440)"
+        ev.append(f"Dialogue: 0,{ts(0)},{ts(total)},note,,0,0,0,,{{{lp}\\alpha&H40&\\fs28}}{ass_text(spec['label'])}")
     pathlib.Path(path).write_text("\n".join(head + ev) + "\n", encoding="utf-8")
 
 
