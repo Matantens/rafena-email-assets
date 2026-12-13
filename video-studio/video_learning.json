@@ -1,39 +1,44 @@
 {
-  "voice": {
-    "model": "elevenlabs_v4",
-    "voice_type": "preset",
-    "voice_id": "05bd642c-3e9d-55a1-aa26-43fea30a3e94",
-    "name": "Talia",
-    "approved": true,
-    "note": "Approved by Matan 4 Dec 2026 after hearing the Talia sample (job 3f411c10): 'it wasn't bad'. Use it; replace if he asks for another voice."
+ "voice": {
+  "model": "elevenlabs_v4",
+  "voice_type": "preset",
+  "voice_id": "05bd642c-3e9d-55a1-aa26-43fea30a3e94",
+  "name": "Talia",
+  "approved": true,
+  "note": "Approved by Matan 4 Dec 2026 after hearing the Talia sample (job 3f411c10): 'it wasn't bad'. Use it; replace if he asks for another voice."
+ },
+ "avatar": null,
+ "music": {
+  "model": "elevenlabs_music_v2_5",
+  "note": "Test bed made 4 Dec 2026 (job 3246c8e2), bright upbeat instrumental, about 4.4 credits for 30 s"
+ },
+ "credits": {
+  "tier": "C",
+  "resolution": "720p",
+  "per_video": 150,
+  "min_balance_extra": 50,
+  "note": "Matan chose tier C on 10 Dec 2026 after seeing A/B/C: all shots seedance_2_5 at 720p (35 cr per 5 s, ~105 per 15 s, ~140 per 20 s). The 1080p tiers looked the same to him on a phone; spend savings on more/better shots, not resolution."
+ },
+ "log": [
+  {
+   "date": "2026-12-08",
+   "from": "Matan",
+   "lesson": "Videos of 5-8 Dec rejected: silent, slideshow look ('90s'), weak copy. Cause: Higgsfield subscription cancelled 4 Dec (0 credits) and no Chrome, so runs fell back to stills + captions. New QUALITY BAR in VIDEO_STUDIO.md: no sound = no video; real footage; top-5 viral remakes shot for shot; copy mirrors the original; vote must be able to fail."
   },
-  "avatar": null,
-  "music": {
-    "model": "elevenlabs_music_v2_5",
-    "note": "Test bed made 4 Dec 2026 (job 3246c8e2), bright upbeat instrumental, about 4.4 credits for 30 s"
+  {
+   "date": "2026-12-10",
+   "from": "Matan",
+   "lesson": "Videos are not at Rafena's standard: must look like high-production ads for Rafena products, not low-grade animated images. Chose 'product ad first'. New AD STANDARD in VIDEO_STUDIO.md: all-footage Higgsfield seedance_2_5 omni_reference with real packshots, hook macro / lifestyle / hero shot recipe, Talia VO + music, edit in the Higgsfield sandbox. Three tier samples (A/B/C) sent for him to choose the budget."
   },
-  "credits": {
-    "tier": "C",
-    "resolution": "720p",
-    "per_video": 150,
-    "min_balance_extra": 50,
-    "note": "Matan chose tier C on 10 Dec 2026 after seeing A/B/C: all shots seedance_2_5 at 720p (35 cr per 5 s, ~105 per 15 s, ~140 per 20 s). The 1080p tiers looked the same to him on a phone; spend savings on more/better shots, not resolution."
+  {
+   "date": "2026-12-10",
+   "from": "Matan",
+   "lesson": "Chose tier C (all 720p): A/B/C looked the same to him; vstudio exports 1080x1920 anyway. Default every video to 720p footage."
   },
-  "log": [
-    {
-      "date": "2026-12-08",
-      "from": "Matan",
-      "lesson": "Videos of 5-8 Dec rejected: silent, slideshow look ('90s'), weak copy. Cause: Higgsfield subscription cancelled 4 Dec (0 credits) and no Chrome, so runs fell back to stills + captions. New QUALITY BAR in VIDEO_STUDIO.md: no sound = no video; real footage; top-5 viral remakes shot for shot; copy mirrors the original; vote must be able to fail."
-    },
-    {
-      "date": "2026-12-10",
-      "from": "Matan",
-      "lesson": "Videos are not at Rafena's standard: must look like high-production ads for Rafena products, not low-grade animated images. Chose 'product ad first'. New AD STANDARD in VIDEO_STUDIO.md: all-footage Higgsfield seedance_2_5 omni_reference with real packshots, hook macro / lifestyle / hero shot recipe, Talia VO + music, edit in the Higgsfield sandbox. Three tier samples (A/B/C) sent for him to choose the budget."
-    },
-    {
-      "date": "2026-12-10",
-      "from": "Matan",
-      "lesson": "Chose tier C (all 720p): A/B/C looked the same to him; vstudio exports 1080x1920 anyway. Default every video to 720p footage."
-    }
-  ]
+  {
+   "date": "2026-12-10",
+   "from": "team",
+   "lesson": "golden-drop: seedance omni_reference got the macro and hero packshots right, but invented the label on a bottle held by a person at mid-distance (lifestyle shot). Fix was a top-anchored crop of the part before the bottle comes up. Next time: in lifestyle shots keep the product small/angled or out of frame and let the macro/hero shots carry the label. Chrome saves Higgsfield downloads to C:\\Users\\Admin\\Downloads (connected 13 Dec)."
+  }
+ ]
 }
