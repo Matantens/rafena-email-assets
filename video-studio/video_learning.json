@@ -49,6 +49,11 @@
    "date": "2026-12-13",
    "from": "team",
    "lesson": "Higgsfield host: Chrome blocks repeated script downloads from d8j0ntlcm91z4.cloudfront.net. Working route: on google.com add a click-button that window.open()s a cloudfront file (the popup joins the MCP tab group), in the popup fetch all results, pack them into one tar and postMessage the ArrayBuffer to window.opener, which saves it as one download. ChatGPT image downloads via blob links work directly. faster-whisper models cannot be downloaded here (huggingface.co blocked)."
+  },
+  {
+   "date": "2026-12-13",
+   "from": "Matan",
+   "lesson": "Black-humour v1 rejected: text box over the opening, no tension, no mystery, a separate dropper section and a separate studio packshot. Rules for this format: no on-screen text until the last scene; build tension and mystery (hear and feel the threat before seeing it, then reveal, escalate, cut the sound); story footage only; the product appears ONLY in the last scene, inside the same world and light, as part of the story (never a separate studio set). Seedance still invents small label text on in-scene bottles: composite the real packshot per frame (keyframed size, scene grade, rim light, contact shadow, snow/ground over the base)."
   }
  ]
 }
