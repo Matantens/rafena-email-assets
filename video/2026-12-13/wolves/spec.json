@@ -1,0 +1,91 @@
+{
+ "id": "2026-12-13-wolves",
+ "shots": [
+  {
+   "src": "s1.mp4",
+   "seconds": 3.7,
+   "start": 0,
+   "text": "תכירו את דני.\nבינתיים.",
+   "style": "hook",
+   "y": 400
+  },
+  {
+   "src": "s2crop.mp4",
+   "seconds": 2.9,
+   "start": 0.8,
+   "text": "דני לקח איתו\nשמן CBD",
+   "style": "line",
+   "y": 1300,
+   "size": 78
+  },
+  {
+   "src": "s3slow.mp4",
+   "seconds": 3.15,
+   "start": 0,
+   "text": "לצערנו, דני\nלא השאיר ביקורת",
+   "style": "line",
+   "y": 1330,
+   "size": 78
+  },
+  {
+   "src": "s3slow.mp4",
+   "seconds": 2.0,
+   "start": 3.15,
+   "text": "שמן ה-CBD של ראפנא\nלא יציל אתכם מזאבים",
+   "style": "line",
+   "y": 1330,
+   "size": 78
+  },
+  {
+   "src": "s4slow.mp4",
+   "seconds": 2.0,
+   "start": 0,
+   "text": "שמן ה-CBD של ראפנא\nלא יציל אתכם מזאבים",
+   "style": "line",
+   "y": 430,
+   "size": 78
+  },
+  {
+   "src": "s4slow.mp4",
+   "seconds": 4.15,
+   "start": 2.0,
+   "text": "אבל להרגיע אתכם\nבחיי היום־יום?\nבטח.",
+   "style": "line",
+   "y": 430,
+   "size": 90
+  },
+  {
+   "src": "s3slow.mp4",
+   "seconds": 1.5,
+   "start": 3.6,
+   "text": "ראפנא. רגועים יותר,\nגם תוך כדי בריחה\nמלהקת זאבים",
+   "style": "line",
+   "size": 82,
+   "y": 1250
+  },
+  {
+   "src": "s4slow.mp4",
+   "seconds": 3.25,
+   "start": 7.65,
+   "text": "ראפנא. רגועים יותר,\nגם תוך כדי בריחה\nמלהקת זאבים",
+   "style": "line",
+   "size": 82,
+   "y": 430
+  },
+  {
+   "src": "s4slow.mp4",
+   "seconds": 1.6,
+   "start": 10.9,
+   "text": "למדריך האישי,\nלחצו בביו",
+   "style": "cta",
+   "y": 350
+  }
+ ],
+ "captions": [],
+ "voice": "vo.mp3",
+ "music": "music.mp3",
+ "musicVolume": 0.3,
+ "logo": "ivory",
+ "label": "נוצר בעזרת AI",
+ "labelPos": "top"
+}
