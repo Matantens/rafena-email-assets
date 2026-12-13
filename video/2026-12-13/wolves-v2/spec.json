@@ -1,0 +1,49 @@
+{
+ "id": "2026-12-13-wolves-v2",
+ "shots": [
+  {
+   "src": "s1.mp4",
+   "seconds": 4.0,
+   "start": 0
+  },
+  {
+   "src": "s2.mp4",
+   "seconds": 5.0,
+   "start": 0
+  },
+  {
+   "src": "s3.mp4",
+   "seconds": 5.0,
+   "start": 0
+  },
+  {
+   "src": "s4slow.mp4",
+   "seconds": 4.6,
+   "start": 0
+  },
+  {
+   "src": "s4slow.mp4",
+   "seconds": 4.0,
+   "start": 4.6,
+   "text": "ראפנא –\nקצת יותר רוגע ביום־יום.",
+   "style": "line",
+   "size": 80,
+   "y": 420
+  },
+  {
+   "src": "s4slow.mp4",
+   "seconds": 1.9,
+   "start": 8.6,
+   "text": "למדריך האישי,\nלחצו בביו",
+   "style": "cta",
+   "y": 420
+  }
+ ],
+ "captions": [],
+ "voice": "vo.mp3",
+ "music": "music.mp3",
+ "musicVolume": 0.75,
+ "logo": "ivory",
+ "label": "נוצר בעזרת AI",
+ "labelPos": "top"
+}
