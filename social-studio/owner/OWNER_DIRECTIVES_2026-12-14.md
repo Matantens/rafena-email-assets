@@ -87,7 +87,7 @@ Matan supplied two documents: "Rafena Creative Constitution v4.0" and "Rafena AI
 
 ## Open decisions (asked 14 Dec, not yet answered)
 1. ~~Duration~~ — decided 14 Dec: maximum 40 s (range 15–40 s).
-2. **Claims:** the flow says "no unsupported medical claims", while on 13 Dec Matan allowed "יכול להרגיע" in humour videos. Until answered, the newer written rule applies (no effect claims), and any exception is shown to Matan at Gate A.
+2. ~~Claims~~ (decided 14 Dec: Matan allows effect claims, such as calming, in any video; see below). Was: **Claims:** the flow says "no unsupported medical claims", while on 13 Dec Matan allowed "יכול להרגיע" in humour videos. Until answered, the newer written rule applies (no effect claims), and any exception is shown to Matan at Gate A.
 3. **Budget:** set per ad at Gate B (proposed default ceiling 250 credits including the animatic).
 
 ## Production Cost Optimization Directive (Matan, 14 Dec)
@@ -102,3 +102,6 @@ Highest quality at the lowest justified cost:
 
 ## Technology stack proposal (Matan, 14 Dec)
 Evaluated in `social-studio/TECH_STACK.md`: Higgsfield as the hub, fal.ai as backup only, no n8n, Supabase or Resolve automation for now; model tests during the pilot.
+
+## Claims decision (Matan, 14 Dec 2026)
+"No problem with giving an effect claim on any of the videos." Effect claims (calming, relaxation, everyday stress) are allowed in all videos. The team still notes the platform risk (Meta/TikTok may restrict CBD posts with health claims, especially paid) in the post's `why`, so Matan can choose organic or paid, and the TikTok/YouTube rule (no product, no CBD words) is unchanged.

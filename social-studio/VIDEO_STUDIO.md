@@ -110,7 +110,7 @@ Aim for the highest ad quality at the lowest justified cost. Never trade away or
 - No invented testimonials and no real people.
 - "המידע אינו ייעוץ רפואי" in the post caption when health is touched.
 - The AI label "נוצר בעזרת AI" goes on every video that uses AI.
-- **Claims:** the newest written rule applies, **no unsupported medical or effect claims** (pending Matan's decision on humour exceptions, see owner directives). Prefer "honest limitations": the joke is what the oil can't do, and the payoff is a true fact (lab certificate per batch, full-spectrum, personal guide, 45 days of support, advisers with 90+ hours of training, 3,200+ customers guided).
+- **Claims (Matan, 14 Dec 2026):** effect claims (e.g. calming, relaxation, everyday stress) are **allowed in any video**. Note the platform risk (Meta/TikTok restrictions on CBD health claims, especially in paid ads) in the post's `why`. "Honest limitations" stays a strong creative route, and a true fact (lab certificate per batch, full-spectrum, personal guide, 45 days of support, advisers with 90+ hours of training, 3,200+ customers guided) still makes the best payoff.
 - **TikTok and YouTube:** brand-trust content only. No product, no CBD/oil/המפ words.
 
 ## §6 Technical routes (validated)
