@@ -1,0 +1,8 @@
+{"ad":"2026-12-13-wolves-v1","shot":"s1","attempt":1,"model":"seedance_2_5","settings":"omni_reference 720p 4s start+end frames","credits":28,"outcome":"accepted","job":"738ae341"}
+{"ad":"2026-12-13-wolves-v1","shot":"s2","attempt":1,"model":"seedance_2_5","settings":"omni_reference 720p 4s bottle ref","credits":28,"outcome":"accepted_with_post_fix","failure":"invented label (30 mL)","fix":"top crop","job":"d575f538"}
+{"ad":"2026-12-13-wolves-v1","shot":"s3","attempt":1,"model":"seedance_2_5","settings":"omni_reference 720p 4s start+end frames","credits":28,"outcome":"accepted","job":"ec519416"}
+{"ad":"2026-12-13-wolves-v1","shot":"s4","attempt":1,"model":"seedance_2_5","settings":"omni_reference 720p 8s bottle+pack refs, studio set","credits":56,"outcome":"accepted","job":"fa7b29ca"}
+{"ad":"2026-12-13-wolves-v2","shot":"s1","attempt":1,"model":"seedance_2_5","settings":"omni_reference 720p 4s start+end frames","credits":28,"outcome":"accepted","job":"2b8a6230"}
+{"ad":"2026-12-13-wolves-v2","shot":"s2","attempt":1,"model":"seedance_2_5","settings":"omni_reference 720p 5s start frame","credits":35,"outcome":"accepted","job":"4d63bdc2"}
+{"ad":"2026-12-13-wolves-v2","shot":"s3","attempt":1,"model":"seedance_2_5","settings":"omni_reference 720p 5s start+end frames","credits":35,"outcome":"accepted","job":"80c60b1d"}
+{"ad":"2026-12-13-wolves-v2","shot":"s4","attempt":1,"model":"seedance_2_5","settings":"omni_reference 720p 7s location ref + bottle ref","credits":49,"outcome":"accepted_with_post_fix","failure":"garbled small label text","fix":"real packshot composited per frame","job":"03a73d31"}

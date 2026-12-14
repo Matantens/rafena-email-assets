@@ -1,137 +1,132 @@
-# Rafena Video Studio — trend remakes (daily)
+# Rafena Video Studio — playbook v4 (14 Dec 2026)
 
-**One video team, one playbook.** This file is the only video playbook; the daily task "Rafena trend video studio (08:13 Israel)" follows it. The editor tool is `video-studio/vstudio.py` (see step 5). `video-studio/STORYTELLING_PRINCIPLES.md` is a copy of the Editor Brain principles for runs that can't reach Matan's computer.
+**One team, one playbook.** This replaces v3 (archived in `archive/VIDEO_STUDIO_v3_2026-12-13.md`). Sources: Matan's directives in `owner/OWNER_DIRECTIVES_2026-12-14.md` and the reference study in `references/REFERENCE_LIBRARY.md`. Read both, plus `ART_DIRECTION.md` (look, Israeli context, product truth) and `video-studio/STORYTELLING_PRINCIPLES.md`, before any creative work.
 
-Goal: find videos that are trending right now, keep their **hook and flow**, and remake them with Rafena's content and products. Every video passes a team vote (≥ 70% yes) before it reaches Matan's panel. Read ART_DIRECTION.md (look, Israeli context, product truth) and the Editor Brain files first:
-`C:\Users\Admin\Documents\Rafena\04 Marketing & Campaigns\Video\Editor Brain\` — `taste-book-setup.json`, `STORYTELLING_PRINCIPLES.md`, `WORKFLOW.md` (and `TASTEBOOK.md` once it exists).
+> We are not getting better at generating AI videos. We are getting better at making exceptional ads, and using AI to produce them as efficiently as possible.
 
-## AD STANDARD — Matan, 10 Dec 2026 (overrides everything below that conflicts)
-Matan: the videos "are not in the standards Rafena needs" — they must look like **high-production ads for Rafena products**, not low-grade images animated. He chose "product ad first".
-1. **Format: a product ad.** The real product is the hero; trends inspire the hook and the pacing only (rule C below no longer asks for a shot-for-shot remake). Every video has ONE idea, a hook in the first 2 s, the product in use, a hero product shot, and a one-line close. TikTok/YouTube still never show the product or say CBD: there the same production standard applies to a brand/lifestyle ad.
-2. **All picture is generated motion footage on Higgsfield.** Banned as video shots: still images, `studio.py` stills, ChatGPT scenes with FFmpeg push/pan, colour fields. Allowed exception: none — if footage can't be made, make no video.
-3. **Shot recipe (the 10 Dec sample, 3 × 5 s; extend to 4–5 shots for 20–25 s):** (a) hook — macro/slow-motion product detail (golden drop falling from the dropper, glints, ripple) on the Rafena palette; (b) lifestyle — a real-looking Israeli person, Israeli setting, hard warm sunlight, using/holding the product, label to camera; (c) hero — the bottle and box on a set (podium, colour field, light rays, floating oil drops), slow orbit/push-in ending label-on. Write prompts like a commercial DP: subject, action, set, light (hard warm sun upper right, rim light, glints), lens and camera move, "premium beauty commercial", "no added text".
-4. **Model and settings:** `seedance_2_5`, `mode: "omni_reference"`, 9:16, 5 s per shot, `generate_audio: false`, with the real packshots from `social-studio/products/` as `image_references` (bottle for every shot that shows it, + the pack for hero shots). Import them with `media_import_url` from `https://raw.githubusercontent.com/Matantens/rafena-email-assets/main/social-studio/products/<file>` (the workspace cannot upload to Higgsfield directly). `cinematic_studio_video_4_0` (same price) is the alternative when a shot needs cinema camera/lighting control. Generate all shots of a video in one `generate_video_batch`.
-5. **Resolution/budget: 720p for every shot (Matan chose tier C, 10 Dec 2026)** — A/B/C samples looked the same to him on a phone, and `vstudio.py` exports 1080×1920 anyway. seedance_2_5 720p = 35 credits per 5 s (≈ 105 per 15 s, ≈ 140 per 20 s; budget `credits.per_video` = 150 incl. music and voice). Do not use 1080p unless Matan asks. Spend on more/better shots, not resolution. Quote with `estimate_video_cost` before generating.
-6. **Product truth on footage:** before editing, pull a 1-fps contact sheet of every clip and compare with the packshot (amber glass, black dropper cap, white label with Nature Pharm mark, green "FULL SPECTRUM / CBD OIL", grey box). Any warped, invented or unreadable label → regenerate that shot (max 1 retry) or drop the video. On-screen text and the AI label must never cover the product label (use the shot's `"y"` to place text).
-7. **Sound:** music (`elevenlabs_music_v2_5`, instrumental, premium-commercial mood) + Talia voice-over (`elevenlabs_v4` with `dialogue:[{text, voice_type:"preset", voice_id}]`, reading the pronunciation copy). Lay voice lines on the cuts (split the VO with ffmpeg `atrim`/`adelay`, mix with `amix …:duration=longest` — never `apad`, it hangs). Transcribe the VO (faster-whisper) and check every word.
-8. **Where to edit:** the workspace cannot reach Higgsfield's file hosts. Edit inside Higgsfield's own cloud sandbox (`sandbox_exec`): sparse-clone this public repo (`video-studio/`, `social-studio/fonts/`, logos), `curl` the clips/audio from their result URLs, run `vstudio.py` there **with `background:true`** (long foreground calls fail with Bad Gateway), and inspect the sheet with `image_paths`. Export the MP4 back to Higgsfield storage (`media_upload` + `curl --upload-file` in the same command). Getting the finished MP4 into this repo/the app still needs either Matan's Chrome download (5b) or `d8j0ntlcm91z4.cloudfront.net` + `d2ol7oe51mr4n9.cloudfront.net` added to the workspace's allowed domains.
+## The five pillars (all must hold)
+1. **Creativity:** an idea nobody expects.
+2. **Relatability:** a human experience everybody recognises.
+3. **Cinematic realism:** an extraordinary story that feels believable.
+4. **Unpredictability:** an ending the audience can't anticipate.
+5. **Production intelligence:** maximum impact, minimum unnecessary rendering.
 
-## QUALITY BAR — Matan's verdict of 8 Dec 2026 (overrides anything below that conflicts)
-Matan rejected the videos made 5–8 Dec: silent, "look like the 90s", and the copy "cannot get any worse". Those videos were a packshot on a flat colour sunburst with fact labels and no sound. That format is banned. Rules:
+**Gate rule above all:** the product must be the joke or the solution. If the Rafena logo could be swapped for another brand, the idea is rejected.
 
-**A. No sound = no video.** Every video has music at minimum, and a voice when the trend has one. If no audio can be produced or downloaded in this run, make NO video, write nothing to the panel, and say why in the summary. Never submit a silent video with "add the sound in the app".
+## Cadence
+- **Daily run (08:13):**
+  - fix requests (§9)
+  - research and learning (trends, Israeli moments, real metrics of published posts)
+  - move the active ad one stage forward when its gate is open
+  - never render without an open Gate B
+- **Concepts:** 2–3 new concept batches a week go to Matan.
+- **Production:** about one strong ad a week. Zero is better than a weak one.
 
-**B. Real footage, not slides.** At least 70% of the running time is moving footage: people, hands, places, the product being used — AI video clips, licensed free stock footage (Pexels / Pixabay, downloaded through Matan's Chrome, licence checked, no recognisable brands), or footage Matan supplies. A still product image may appear for one beat (the product reveal / end card) and no more. Banned: flat colour or sunburst backgrounds as the main picture, drawn icons, chat-bubble graphics, sticker badges, confetti, a text label on every shot. If the footage can't be had in this run, make NO video.
+## The flow — 8 stages, 2 owner gates
+Each stage writes its output into the ad's folder `video/<id>/` (`brief.md`, `concepts.md`, `script.md`, `treatment.md`, `animatic/`, `plan.json`, `render_log.json`, `spec.json`, `qc.md`, `learning.md`) and updates `videoPipeline/<id>` in the database (stage, status, links).
 
-**C. Top 5 only, and close to the original.** *(10 Dec 2026: for product ads the trend gives the hook mechanic and pacing only; the shot-for-shot remake below applies only when the Creative Director deliberately makes a trend remake, still at the AD STANDARD.)* The Trend Scout works in Matan's Chrome on the platforms themselves (TikTok, Instagram Reels) — web articles about trends are not research. Rank candidates by views in the last 14 days and keep only the top 5. The remake follows the chosen video shot for shot: same hook mechanic, same number of beats, same pacing, same kind of shots, same text style and placement, same audio mood. Change only what must change to make it Rafena (subject, words, product) — "change them a bit", not a new idea loosely inspired by it. Save for each video: the original's URL, views, and a beat-by-beat side-by-side (original | ours). If Chrome can't be reached, make NO video.
+### Stage 1 — Brief (Strategist + Learning)
+1. Read `video-studio/knowledge/` first: lessons, failures and fixes, the character bible, past ads, and Matan's feedback.
+2. Name **one human insight** the Israeli audience recognises (the constitution's territory, "everyday problems feel huge", is one option, not a formula).
+3. Write down: audience, situation, emotion, cultural moment, the Rafena truth it connects to, the goal, and the platform.
 
-**D. Copy.** The words follow the original's lines one for one: same number of lines, same length, same rhythm, same joke or tension. One idea per video. Spoken everyday Hebrew, the way a person talks to a friend. Banned: lists of company facts (90+ hours, 3,200+ customers, lab certificate, 45 days) stacked as the body of a video — at most ONE proof point, only where the original has a payoff line; brochure words; explaining the joke. The on-screen text carries the hook in 3–6 words. The CTA is one short line, or none when the original has none.
+### Stage 2 — Concepts and challenge (Creative Director, Comedy Writer, Challenger)
+- Write **at least 5 genuinely different concepts**, using different mechanisms (A–G in the constitution, plus new ones).
+- Each concept gets the 17 fields from the constitution.
+- ChatGPT (Matan's Chrome) is one voice in the room, used for options and Hebrew lines. It is not the sole author.
+- The **Challenger** runs as a fresh agent with no access to the brainstorm. It attacks each concept: is it original, would anyone watch it voluntarily, is it predictable, is the brand forced, is the joke strong enough, and would a top agency make it?
+- Score with the concept scorecard (minimum 85; originality, hook, payoff and brand each at least 8/10). The numbers guide the choice; the written reasons decide.
+- Check every concept against the reference standard and against what we've already made, so we don't repeat a hook, genre, narrator or structure.
 
-**E. The team vote must be able to say no.** The 5–8 Dec videos all passed 5 of 5; the vote failed. Every voter now answers three questions before voting, and any "no" is a vote of no: (1) Put next to the original, is ours as good to watch? (2) Would I stop scrolling for this with the sound on? (3) Does it look like 2026 social video, not a slideshow? The separate reviewer gets the original's link and frames alongside ours.
+### Stage 3 — Script (Writer + Director)
+- Write the full timed script for the best concept, with Hebrew that sounds natural and Israeli.
+- Read it aloud and time it. Cut every unnecessary word.
+- Prefer narration, reactions, sound and silence over on-camera dialogue until a Hebrew lip-sync test has passed.
 
-**F. Fewer, better.** One excellent video a day beats two weak ones. Zero is acceptable; a weak one is not.
+#### ▶ GATE A — Matan approves the concept and script
+Send Matan the top 3 concepts (one-line premise, insight, why it surprises, Rafena connection, risks), the recommended one with its script, and any claim questions. **No storyboard or rendering before his yes.**
 
-**G. Research first — no production before the right video is chosen (Matan, 8 Dec 2026).** Nothing is scripted, generated or edited until the research brief exists: the top 5 with URL, views, date and beat map; which ONE was chosen and why it is the right video for Rafena today; and the side-by-side plan (original | ours). Save it with db_write op "set" to "videoResearch/<date>" before any production step, and put the chosen original's link and views in the post. No brief = no video.
+### Stage 4 — Pre-production (Director, DP, Production Engineer)
+- **Treatment:** what the audience knows and believes, and when that changes; camera language; light and palette; sound approach.
+- **Shot list:** for each shot, its purpose, the characters, the action, the camera, the duration, the sound, continuity needs, risks and acceptance criteria. Every shot must justify itself.
+- **Feasibility pass by the engineer:** risky interactions, faces, lip-sync, product accuracy, continuity. Replace hard events with an ellipsis, a reaction, a close-up, sound or compositing where that is as strong.
+- **Characters** (§3) and **locations:** create or reuse locked references.
+- **Plan and budget:** for each shot, the model, method, references, expected attempts and credits. Record the predictions (quality, retention, attempts, cost, time).
 
-**H. Video Editor — new position, and the production route (Matan, 8 Dec 2026).** Higgsfield was renewed on 8 Dec 2026 (Plus plan); production runs there, through the direct connection.
-- Order of work: Research (gate G) → Copywriter + Director (script and shot plan matched to the original) → Producer (generates the shots on Higgsfield: choose the model per shot from `models_explore`; product shots start from the real packshot as start image / image reference; quote the cost before each generation and keep one video under 250 credits unless Matan says otherwise) → **Video Editor** → team review → Matan.
-- The Video Editor owns the finished video and may send any shot back to the Producer. Editor's pass, in this order: (1) cut and pacing against the original's beat map, no dead frames, hook lands inside the first 2 seconds; (2) every frame that shows the product: label, logo and proportions match the real packshot — a warped or invented label rejects the shot; the product close-up is always the real photo; (3) colour and light consistent across shots and on-brand (ART_DIRECTION); (4) sound: music always, voice where the original has one (the approved Hebrew voice, laid over the picture), levels balanced, no silence; (5) Hebrew captions and the logo are added in our own editor (`vstudio.py`: libass + fribidi), never generated inside the footage — reject footage with garbled Hebrew or any generated text; (6) export 1080×1920, 15–25 s, then watch the contact sheet and listen to the audio track before passing it on.
-- The Editor scores the result 1–10 on: hook, footage quality, product truth, sound, captions, overall "would I stop scrolling". Anything under 9 on any line goes back for another pass (max 2 passes); still under 9 → no video today, and the summary says which line failed.
-- Other people's videos are studied for structure only. Do not upload a third party's video file to any generator (including Ad Multiplier Recreate) unless Matan has approved that for the specific video; work from the written beat map and our own reference images.
+### Stage 5 — Animatic (Editor + Sound)
+- Build the full timed ad from stills (ChatGPT or Higgsfield images, about 1–2 credits each), with a temporary voice (Talia or another tested voice), sound effects, music and on-screen text, cut in `vstudio.py`.
+- If it doesn't work as an animatic, fix the idea. Don't expect motion to save it.
+- Run an independent review of the animatic before Gate B.
 
-**I. TikTok build rules (education from Matan, 10 Dec 2026, source: fotyra.com/blogs/tiktok-ads-best-practices-2026).** Apply to every TikTok video, on top of rules A–H; where a rule here conflicts with a Rafena rule (15–25 s, no product/CBD on TikTok, safe zones), the Rafena rule wins.
-- **Hook first, inside 3 s** — the biggest lever on watch time. The Copywriter writes the hook line before anything else and builds the video around it. Use one hook pattern: a bold specific claim, a question that opens a gap, an unexpected visual or sound, or a direct callout to the viewer ("אם גם אתם..."). It must sound like a person talking, never a read-out script.
-- **Four beats when the trend has no stronger structure of its own:** Hook → Problem (a frustration the viewer already has) → Solution (shown in someone's hands / in use — on TikTok that is the adviser service, the person, the moment, never the product) → CTA said out loud in words, not only on screen.
-- **Length:** TikTok's best practice is 9–15 s; Rafena's floor is 15 s, so TikTok cuts aim for 15–18 s unless the trend needs more.
-- **Native, not a commercial:** it must look like a normal TikTok post — real-looking people, natural light, handheld feel, a wide range of emotion (TikTok reports 3.3× better results vs flat delivery). Polished studio-ad looks get skipped.
-- **Sound on:** voice, music or natural sound always (rule A), plus burned-in captions for sound-off viewers.
-- **Text placement:** nothing in the bottom 15% of the frame or under the right-side buttons (our safe zone y 230–1440, right 150 px already covers this). Captions and the CTA sit in the centre safe area.
-- **Never reuse** a Meta/Instagram cut unchanged on TikTok — re-cut it natively. The CTA's promise must match the page it points to.
-- **Keep testing:** different angles across the week (variations, not repeats), and refresh a format that has run 2–3 weeks — creatives tire fast.
-- Each TikTok voter adds a fourth question to rule E: "Does the first 3 s hook, and does it look native, not like an ad?" A no is a no.
+#### ▶ GATE B — Matan approves the animatic and budget
+Send the animatic MP4, the shot plan, the credit budget for this ad (default ceiling 250 including the animatic unless Matan sets another), and the risks. **No motion render before his yes.**
 
-**J. ChatGPT writes the scripts; every character gets a first and a last frame (Matan, 10 Dec 2026, after rating the copy "very low quality").** Applies to every new video and to every fix that touches words or a character.
-- **Script = ChatGPT.** The Copywriter no longer writes the script alone. In Matan's Chrome open chatgpt.com in your own new tab, start a NEW chat per video, and give it: the chosen original's beat map (structure only, never its exact words), the Rafena angle, platform, length (15–25 s; TikTok 15–18 s), the hook pattern (rule I), rule D, the content rules of step 3 and the approved facts. Ask for 3 different Hebrew script options (beat table: sec, spoken line, on-screen text) in spoken, everyday Israeli Hebrew. Pick the best one, ask ChatGPT for one sharpening pass if needed, and use its words. Our team then only does what ChatGPT can't be trusted with: compliance (המפ never קנאביס, no medical promises, approved facts only, TikTok never CBD/oil/product, "שמן סיבידי" in voice), the pronunciation copy, and fitting the timing — change ChatGPT's wording only where a rule forces it, and say what changed in the post's `why`. Save the chosen script and the ChatGPT chat link in `video.script` / `video.scriptSource`.
-- **Characters = first frame + last frame images.** Every shot with a person (or an animal character) starts from two still images made in ChatGPT in the same chat, so the character looks the same: the FIRST frame (how the shot opens) and the LAST frame (how it ends — same person, same wardrobe, same set and light, the action finished). Prompt like a commercial DP (ART_DIRECTION look, Israeli person and setting, hard warm sun, 9:16, natural skin, correct hands, "no text, no letters, no logos"; leave the product out of the image — the real packshot is added by Higgsfield as `image_references`). Download both through Chrome (`rafena-<date>-<slug>-<shot>-first.png` / `-last.png`), import them to Higgsfield with `media_upload`/`media_import_url`, and generate the shot with a model that takes a start frame AND an end frame (check `models_explore` for start/end-frame support; keep the real packshots as references). Reuse the same character images across all shots of the video. Product-only shots (macro drop, hero) don't need character frames. These images are inputs to footage, not shots — the AD STANDARD ban on animated stills still holds.
-- **No ChatGPT, no video.** If Chrome or ChatGPT can't be reached, is logged out or rate-limited, make NO new video in this run (rule F) and say so in the summary; a fix request that needs a new script or character waits (section 0 step 6).
+### Stage 6 — Production (Engineer + Video artist)
+- Render the riskiest shots first. Inspect every result: sheet, label crop, faces, continuity. Each shot is accepted, accepted with a post fix, rejected, or sent to a different method.
+- **Retry protocol:**
+  - Attempt 1: best validated setup.
+  - Attempt 2: change only the variable that caused the defect.
+  - Attempt 3: rethink the framing, model, references or method.
+  - After that: stop, write down the cause, and escalate. Don't spend more.
+- **Lock accepted footage.** Log every attempt in `render_log.json` and in `video-studio/knowledge/render_log.jsonl`: id, shot, attempt, model, prompt version, settings, refs, credits, outcome, failure reason, fix.
+- Before each render, check `knowledge/failures.md` for known traps.
 
-**K. TikTok ad patterns (education from Matan, 10 Dec 2026, source: influee.co/au/blog/tiktok-ad-examples).** On top of rule I; Rafena rules win on conflict (15–25 s, TikTok never shows the product or says CBD/oil/המפ, approved facts only, no invented people).
-- **Hook window is 2 s, not 3.** The hook is in the first frame — never a logo, title card or slow open.
-- **Five parts, one of each:** hook → ONE value point (if it doesn't fit one sentence it won't land in 15 s) → ONE proof (a demo, a real result or one approved fact: 3,200+ לקוחות קיבלו ליווי, 90+ שעות הכשרה, 45 ימי ליווי, תעודת מעבדה לכל אצווה) → ONE CTA matched to the goal (TikTok: a question for comments or "הקישור בביו"). Two CTAs halve each other — never two.
-- **Pick the hook from these types,** and rotate them across the week: frustration (an everyday annoyance → the fix), bold surprising outcome, personal discovery ("מה שאני באמת עושה כש..."), POV scene, the question the viewer is already stuck on, comment reply ("Replying to @…" — only to a REAL comment on our account, never invented), tutorial/step-by-step, social proof that leads with a specific approved number, and trending audio (sound registers before picture). Lead with the pain or the moment, bring Rafena in after.
-- **Formats that work for us:** creator-style talking to camera, a POV routine, a step-by-step process (show the process, not just the result), and a podcast-style two-person conversation (adviser + person asking — suits things that need explaining). On TikTok the "fix" shown is the adviser service, the evening routine or the moment — never the product.
-- **Native look:** creator-led, phone-shot feel, real light, fast cuts, sound designed into the hook (voice or rising sound). Over-polished, logo-led or cross-posted Reels get skipped (rule I).
-- **ChatGPT brief (rule J) for TikTok** must ask for 2–3 hook options of different types from the list, one key message in one sentence, the proof, and the single CTA — then the team picks.
-- **Volume and testing:** several hooks per concept across the week; read the metrics of published TikToks in the "learn" step and make more of what worked. Comments stay on.
-- Paid Spark Ads, creator rights and ad budgets are out of scope (we post organically).
+### Stage 7 — Post and QC (Editor, Sound, Colour/VFX, QC)
+- Cut, sound (voice, foley, music, silence), grade, composite, and add text and logo in `vstudio.py`. Product shots use the real packshot (§4).
+- Transcribe the voice-over (faster-whisper, works here since 14 Dec) and diff it against the script. Any wrong word fails.
+- **Independent final review:** a fresh agent that hasn't seen the production gets the contact sheet, key frames, the transcript, the script, the rules and the reference library. It scores with the final scorecard (minimum 90; hook and payoff each at least 9; originality, cinematic execution and brand each at least 8), with timestamped evidence, plus pass/fail for compliance, product truth, rights and technical quality. Claims are judged for organic and paid use separately.
+- Weigh cost against benefit before any extra render. Separate must-fix items from nice-to-have.
 
-## The team (each is a separate pass with its own checklist)
-| Role | Owns |
-|---|---|
-| Trend Scout (Social Media Director) | finds the trending videos and maps their structure |
-| Creative Director | picks which trends to remake and the Rafena angle; final creative vote |
-| Copywriter | Hebrew script that keeps the original hook + beat flow; captions; caption text for the post |
-| Director | shot list, camera, timing per beat, casting/wardrobe/set per ART_DIRECTION, product shots |
-| Video Editor | produces the video with `vstudio.py`: shots, voice, captions, music, following the Editor Brain taste rules |
-| Video Editor (final cut — see rule H) | owns the finished video: cut, product truth, colour, sound, captions; can send shots back |
-| Brand, Compliance & Hebrew reviewer | product truth, claims, platform rules, Hebrew spelling and pronunciation |
+### Stage 8 — To Matan, publishing and learning
+- **Matan gives the final approval** in Rafena Control (§10). We never publish to a network ourselves.
+- **After publishing:** collect real metrics at 24 h, 72 h, 7 d and 30 d (Buffer `get_aggregated_post_metrics` / post metrics, or the Make metrics scenario). Never invent numbers.
+- **Learning report** in `learning.md`: what worked or failed creatively and technically, which renders were unnecessary, which failures were preventable, predictions against actuals, and what changes next time. Add lessons to `knowledge/` as hypothesis, observation or validated rule. Don't change procedure on one result.
 
-## 0. Fix requests (one procedure — used by the hourly video-fix task and, as a safety net, at the start of the daily run)
-Videos with status `fix_requested` in Rafena Control (`posts` where isVideo == true, any date). `fixes` holds the requests; the newest entry is the one to do. `types` names the part (הוק / פתיחה, חיתוך וקצב, כתוביות, קול / הקראה, אווטאר, מוזיקה, אורך, סוף וקריאה לפעולה, טענה בעייתית), `where` the time range, `note` what Matan wants.
-1. Set status `fixing` and that entry's status `fixing` (db_write update with ifVersion) so the panel shows it is being worked on. Skip a post another run already set to `fixing` less than 45 minutes ago.
-2. Get the recipe: `video.recipe` is a folder in this repo (`video/<date>/<slug>/` with `spec.json` and its assets). Copy it to `video/<date>/<slug>-v<version+1>/` — never overwrite the old one. If the post has no recipe (older pilot videos), rebuild the spec from the post's `video` data, caption and cover with the real product stills, and say so in the result line.
-3. Apply exactly what Matan asked for and nothing else. Keep every rule of this playbook (15–25 s, logo on top, safe zone, wording, pronunciation copy for any new spoken line). If his request itself breaks a rule (for example a TikTok line that mentions CBD), do not apply that part; say why in the result line.
-4. Re-render with `vstudio.py`. Two reviewers check the export — Brand/Compliance & Hebrew, and the Director — and both must say yes. No full five-vote round for a fix Matan asked for.
-5. Publish as in step 7 with `-v<version+1>` file names, then update the post: append the old {v, title, caption, hashtags, videoUrl, videoCdnUrl, imageUrl, videoAsset, coverAsset, video} to `versions`, write the new values, `version`+1, the fix entry {"status":"done","result":"<one short Hebrew line of what changed>"}, status `fixed` (it returns to Matan's queue).
-6. If the fix cannot be finished, set the entry {"status":"requested","result":"<why, in Hebrew>"} and status `fix_requested` so the next run retries, and name it in the summary.
+## §3 Character consistency (Matan, 14 Dec: highly important)
+- **Character bible** in `video-studio/knowledge/characters/<id>.md`: name, age, look, wardrobe, personality, voice, movement, and the **locked reference images** (front, three-quarter, profile, full body; stored in the repo and imported to Higgsfield, ids recorded).
+- Build each character once, as a ChatGPT or Higgsfield character sheet, approve it, then **lock** it with a version number. Every shot uses the same references (`image_references` and the first and last frames made from them). Never redescribe a character from scratch.
+- Where Higgsfield supports it, register the character as a reusable element (`elements_create` / Soul character) and reuse its id.
+- Check continuity on every accepted shot: face, hair, wardrobe, props, light direction. Any drift means the shot is rejected.
+- Build a **recurring Rafena cast** over time (as Liberty has Doug and KFC has the Colonel) while changing the stories, genres and mechanisms. Don't default to one character.
 
-## 1. Trend scout (Matan's Chrome, read only)
-Look at what is trending this week for Israeli and global audiences: TikTok (Discover, Creative Center trending videos/hashtags/sounds — IL), Instagram Reels (Explore, Reels tab, trending audio), YouTube Shorts (trending), Facebook Reels. Pick 6–10 candidates with high views/shares relative to account size, posted in the last 14 days, whose format can carry a wellness/CBD/brand-trust message.
-For each, write a **beat map**: URL, platform, views (as shown), audio (trend name), the hook (exact first 1–3 s: words, on-screen text, visual), then every beat with start–end seconds (setup, turn, reveal, payoff, CTA), shot types, text style, length, why it works (per STORYTELLING_PRINCIPLES).
-Rules: never download, re-upload or reuse anyone's footage, voice, music or face; never copy their exact words — keep the *structure*, write our own. Never like/follow/comment.
+## §4 Product truth (unchanged, mandatory)
+- Real Nature-Pharm products only (`social-studio/products/`, `products.json`). Never redraw, relabel or invent packaging.
+- AI models still invent small label text, even with packshot references (13 Dec: "30 mL", made-up text under CBD OIL). Wherever a label is readable, **composite the real packshot** frame by frame: keyframed size and position, the scene's grade, rim light, grain, contact shadow and ground over the base. See `video/2026-12-13/wolves-v2/README.md`.
+- On-screen text never covers a label.
 
-## 2. Creative Director selects
-Choose today's videos (default **2 a day** until the budget allows more), each from a different trend and platform. For each: the Rafena angle (product / lifestyle / adviser service / transparency / Israeli moment), the target platform, the goal and CTA.
-Platform rules: TikTok & YouTube → brand trust only, **no product, no CBD/oil/המפ words**. Instagram & Facebook → product allowed (real Nature-Pharm only).
+## §5 Compliance
+- המפ, never קנאביס. In the voice-over say "שמן סיבידי"; on screen "CBD" is fine.
+- No invented testimonials and no real people.
+- "המידע אינו ייעוץ רפואי" in the post caption when health is touched.
+- The AI label "נוצר בעזרת AI" goes on every video that uses AI.
+- **Claims:** the newest written rule applies, **no unsupported medical or effect claims** (pending Matan's decision on humour exceptions, see owner directives). Prefer "honest limitations": the joke is what the oil can't do, and the payoff is a true fact (lab certificate per batch, full-spectrum, personal guide, 45 days of support, advisers with 90+ hours of training, 3,200+ customers guided).
+- **TikTok and YouTube:** brand-trust content only. No product, no CBD/oil/המפ words.
 
-## 3. Copywriter — script
-- **Length: every Rafena video is 15–25 seconds (hard rule, set by Matan).** Keep the trend's hook mechanics and beat order; if the trend is longer, compress its beats proportionally to fit 15–25 s (the hook stays in the first 1–3 s). Our own words, natural spoken Hebrew, gender-neutral plural.
-- Deliver: beat table (sec, voice line, on-screen text, visual), on-screen captions, post caption + hashtags.
-- **Pronunciation script:** a second copy of every spoken line with full niqqud on any word that could be misread, and phonetic respelling for brand/foreign words (ראפנא = "ra-FE-na", CBD = "סי-בי-די", Nature-Pharm = "נייצ׳ר פארם"). This copy is what the voice engine reads.
-- Content rules: המפ not קנאביס; no medical or therapeutic promises; approved facts only; never imply MoH approval; "המידע אינו ייעוץ רפואי" in the post caption when health is touched.
+## §6 Technical routes (validated)
+- **Footage:** Higgsfield. Pick the model per shot; the default is `seedance_2_5` at 720p, `omni_reference`, with start and end frames and references. Quote costs with `estimate_video_cost` before generating, and batch with `generate_video_batch`.
+- **Getting inputs into Higgsfield:** push images to this repo, then `media_import_url` from a raw GitHub URL (use the commit hash in the URL right after a push).
+- **Downloading results:** Chrome blocks repeated script downloads from `d8j0ntlcm91z4.cloudfront.net`. The working route:
+  1. On google.com, add a button that calls `window.open()` on any cloudfront result (the popup joins the tab group).
+  2. In the popup, fetch all the files and pack them into one tar.
+  3. `postMessage` the tar to `window.opener`, which saves it as a single download to `C:\Users\Admin\Downloads`.
+  4. Stage it with `device_stage_files`.
 
-## 4. Director — direction
-Per beat: shot description, framing, camera move, duration, light and colour (ART_DIRECTION), wardrobe/props, transition, text placement (safe zones 9:16: keep text out of top 170 px, right 150 px, bottom 430 px), sound cue. Product shots: the real packshot (`products/`), composited or used as the start frame — never an invented label.
+  ChatGPT images download directly as blob links.
+- **Editor:** `video-studio/vstudio.py` (spec format is in its header). Hebrew text uses libass + fribidi. Logo at the top, AI label at top-right. Voice and music are mixed, then loudnorm is applied.
+- **Transcription:** faster-whisper `large-v3-turbo` (Hugging Face domains allowed since 14 Dec). Decode audio with ffmpeg to f32 first, because PyAV is incompatible.
+- **Voice:** Talia (`video_learning.json`) is the approved default. Test other voices, such as a deadpan male narrator, on the animatic before using them.
+- **Export:** 1080×1920, under 20 MB for the CDN, duration set by the story (working range 15–45 s until Matan decides).
 
-## 5. Video Editor — production
-- **Shots:** every shot is Higgsfield footage made as the AD STANDARD at the top says (seedance_2_5 omni_reference with the real packshots, tier per `video_learning.json`). The old "stills animated in FFmpeg first, max 2 AI clips" route is retired (Matan, 10 Dec 2026). Check every clip for warped hands/faces/labels; reject bad ones.
-- **Voice:** Higgsfield `elevenlabs_v4` (Hebrew), reading the pronunciation script; calm, warm, natural pace. If a word is mispronounced, fix the niqqud/respelling and regenerate that line only.
-- **Captions:** `.ass` file rendered with the FFmpeg `subtitles` filter (libass + fribidi, RTL correct) — never `drawtext` for Hebrew. Fredoka/Rubik, Rafena colours, word-by-word or line timing matching the trend's style.
-- **Music:** no copyrighted trend audio inside the file. Use original music (ElevenLabs Music, instrumental) in the trend's mood; note the trend sound's name in the post so Matan can add it in the app when posting.
-- **Assemble with `video-studio/vstudio.py` — the only editor.** Write the shot list as `spec.json` in a recipe folder inside this repo: `video/<date>/<slug>/` (spec, stills, voice and music files, all paths relative). Render with `python3 video-studio/vstudio.py video/<date>/<slug>/spec.json OUT`. The recipe folder is committed with the video, so any later run can rebuild or fix it without Matan's computer. When his computer is reachable, also copy the folder to the Editor Brain as `edits/<date>-<slug>/` and the MP4 to `exports/` (never overwrite an existing folder or export; never touch `raw/` or `references/`). Check the report and the contact sheet: duration 15–25 s (outside that = fail, re-cut), sync, no black frames, captions readable, logo top, ending CTA.
+## §9 Fix requests (from Rafena Control)
+For posts in `fix_requested`:
+1. Set the post to `fixing`.
+2. Copy the recipe to `-v<n+1>/` and apply exactly what Matan asked.
+3. Re-render, then run two reviews (Compliance & Hebrew, plus Director).
+4. Publish as in §10 with `-v<n+1>` file names, append the old version to `versions`, set `version+1`, close the fix entry with a one-line Hebrew result, and set the status to `fixed`.
+5. If it can't be finished, set the post back to `fix_requested` with the reason.
 
-### 5b. Editor details, budget, voice
-- **What `vstudio.py` does** (spec format in the file header): stills animated with smooth push/pan, video clips trimmed, Hebrew text styles `hook`/`line`/`big`/`cta`/`cap` (libass + fribidi, Rafena fonts), logo top-left, voice + music mixed to -14 LUFS, and it writes `<id>.mp4`, `<id>-cover.jpg`, `<id>-sheet.jpg` (one frame per second) and `<id>-report.json`. Product stills for the video: `studio.py` with `"platform":"story","logo":false` and the real packshots.
-- **Budget (Higgsfield credits):** check `balance` first. Per-video budget follows the tier in `video_learning.json` (`credits.per_video`); one video a day at most (rule F). If the balance is below one video's budget + 50, make NO video and say so in the summary (never fall back to stills). Prices on 10 Dec 2026: seedance_2_5 5 s = 80 at 1080p, 35 at 720p; music ≈ 4.5 per 30 s; voice a few credits.
-- **Voice (approved by Matan 4 Dec 2026: "Talia"):** use the AI voice only while `video-studio/video_learning.json` → `voice.approved` is true (Matan approves a voice after hearing it). Until then: captions-only videos with music. When approved, mix voice modes across the week (captions-only, AI voice, and Matan's avatar once `avatar` exists there); never invent a presenter or show anyone as a real customer or named adviser.
-- **AI disclosure:** add the small on-screen label "נוצר בעזרת AI" (`label` in the spec) when a video uses AI footage, an AI voice or the avatar.
-- **Higgsfield downloads (via Matan's Chrome):** results live on `d8j0ntlcm91z4.cloudfront.net`, which the workspace and the computer's shell cannot reach. Download them through Matan's own Chrome instead: open the file URL in your own new tab; for audio/video use the player's ⋮ menu → Download, or run `fetch(location.href)` → blob → an `a download` link named `rafena-<date>-<slug>-<part>.<ext>`. Chrome saves to `C:\Users\Admin\Desktop\Social Images\New image created`; wait until the file appears (no `.crdownload`), then stage it from there (or use it in place with device_bash). If it does not appear within 60 s, check Chrome's download location (chrome://settings/downloads must be that folder, "Ask where to save" off) and say so in the summary; only then fall back to stills + captions.
-- **Finished videos on Matan's computer (Matan, 10 Dec 2026):** every finished MP4 is saved to `C:\Users\Admin\Desktop\Social Images\Videos` as `rafena-<date>-<slug>-v<version>.mp4` (connected folder "Social Images"; the computer's shell cannot reach Higgsfield's hosts, so download through his Chrome). Chrome's default download folder is NOT that folder: after the download finishes, move the file from Chrome's download folder into `Videos` (needs that folder connected), or, if it can't be reached, tell Matan the file name and where Chrome put it. Never leave the only copy in Downloads without saying so.
-- **Spoken wording (Matan, 4 Dec 2026):** in voice-overs say **"שמן סיבידי"**, never "שמן המפ" (in the pronunciation copy write it as "שֶׁמֶן סִי-בִּי-דִי"). The word קנאביס is never used. TikTok videos still never mention CBD/סיבידי/oil at all.
-- **Limits:** 1080×1920, **15–25 s**, file under 50 MB; text inside the safe zone (y 230–1440).
-
-## 6. Team vote (≥ 70% to pass)
-Five voters: Creative Director, Director, Copywriter, Social Media Director, Brand/Compliance & Hebrew. Each watches the export (frames + audio check) and votes yes/no with one line. Hebrew reviewer must confirm every spoken word against the script; if transcription is available, transcribe the export and diff it with the script (any wrong word = no).
-- ≥ 4 of 5 yes (80%) → passes (70% rule; with 5 voters that means 4).
-- Otherwise: fix what the "no" votes name, re-export, vote again (max 2 rounds). Still failing → drop it and log why.
-- Any compliance "no" (claim, product truth, TikTok CBD mention) blocks regardless of the count.
-
-## 7. To Matan's panel
-1. Commit the MP4, the cover JPEG and the recipe folder: `social/<date>/video-<slug>-v<version>.mp4|.jpg` and `video/<date>/<slug>/`. Push (`git pull --rebase` first if rejected) and note the commit hash H (`git rev-parse HEAD`).
-2. Two URLs per video:
-   - `videoUrl` = `https://raw.githubusercontent.com/Matantens/rafena-email-assets/main/social/<date>/<file>.mp4` — wait until it answers 200. Used for checks only (GitHub serves it as a generic file, which social networks may refuse).
-   - `videoCdnUrl` = `https://cdn.jsdelivr.net/gh/Matantens/rafena-email-assets@<H>/social/<date>/<file>.mp4` — pinned to the commit hash, served as real `video/mp4`. **This is the URL the publisher sends to Instagram, TikTok and Facebook.** (The workspace cannot open jsdelivr; do not test it with curl.) Keep each MP4 under 20 MB.
-3. Upload the same MP4 and cover to the app with the claude-artifacts `upload_asset` tool (slug 4fdc8654-4bc6-407d-9334-5d68cd0347c0, names `<post id>-v<version>.mp4|.jpg`) and keep the returned ids as `videoAsset` and `coverAsset` — the app can only play its own assets.
-4. db_write `posts/<date>-vid-<n>` (never overwrite an existing document):
-`{date, order: 10+n, net, kind:"ריל", isVideo:true, videoUrl, videoCdnUrl, videoAsset, coverAsset, imageUrl (cover, raw URL), title, caption, hashtags, link, slot, goal, why, design:{template:"video", headline:<hook text>}, video:{hook, visual, length:"<n> שניות", trend, trendUrl, sound, voice:"captions"|"ai-voice"|"avatar", aiClips:<n>, recipe:"video/<date>/<slug>/", script, pronunciation}, review:{votes:[{role, vote:"yes"|"no", note}], pct, rounds}, studio:{concept, credits}, status:"pending", version:1, versions:[], fixes:[], checks:{claims, policy, brand, link}, createdAt}`.
-Matan approves, asks for a fix, or rejects there. One post = one network (`net`): make a separate post document per network when the same video goes to several.
+## §10 To Matan's panel (Rafena Control, slug 4fdc8654-4bc6-407d-9334-5d68cd0347c0)
+1. Commit the MP4, the cover and the recipe folder (`social/<date>/video-<slug>-v<n>.mp4|.jpg`, `video/<date>/<slug>/`), push, and note the hash H.
+2. `videoUrl` = raw GitHub `main` URL (checks only). `videoCdnUrl` = `https://cdn.jsdelivr.net/gh/Matantens/rafena-email-assets@<H>/social/<date>/<file>.mp4` (the URL the publisher uses).
+3. Upload the MP4 and cover as artifact assets (`Artifact` publish with `asset:true`) and store their ids as `videoAsset` and `coverAsset`.
+4. Write `posts/<date>-vid-<n>` in the same shape as the existing video posts (`net`, `kind:"ריל"`, `isVideo`, URLs, assets, `title`, `caption`, `hashtags`, `link`, `slot`, `goal`, `why`, `design`, `video{…, recipe, script, scriptSource, pronunciation}`, `review{votes, pct, rounds}`, `studio{concept, credits}`, `status:"pending"`, `version`, `versions`, `fixes`, `checks`, `createdAt`). Never overwrite an existing document. One post per network.

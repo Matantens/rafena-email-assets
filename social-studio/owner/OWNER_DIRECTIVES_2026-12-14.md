@@ -1,0 +1,91 @@
+# Owner directives — Matan, 13–14 Dec 2026 (source documents for VIDEO_STUDIO.md v4)
+
+Matan supplied two documents: "Rafena Creative Constitution v4.0" and "Rafena AI Advertising Studio — Mandatory Video Creation Instructions" (a 36-step flow), plus the notes below. On 14 Dec he agreed to run the flow in compressed form (see VIDEO_STUDIO.md). This file records what they require.
+
+## The five pillars (Matan, 14 Dec), all equally important
+1. **Creativity:** an idea nobody expects.
+2. **Relatability:** a human experience everybody recognises.
+3. **Cinematic realism:** an extraordinary story that feels believable.
+4. **Unpredictability:** an ending the audience can't anticipate.
+5. **Production intelligence:** maximum impact with minimum unnecessary rendering.
+
+> "Do not try to become better at generating AI videos. Become better at creating exceptional advertisements, and learn how to use AI to produce them as efficiently as possible."
+
+**Character consistency** across the videos is highly important (Matan, 14 Dec).
+
+## Creative Constitution v4.0 — key rules
+- **Identity:** intelligent absurdity, cinematic realism, unexpected conclusions, honest commercial communication. Ads people would watch and share even if they don't care about CBD.
+- **Central insight territory** (one territory, not a formula): everyday problems feel far more dramatic than they are. A family dinner feels like an interrogation; a traffic jam feels like prison; a sleepless night feels like psychological warfare.
+- **Mechanisms:**
+  - A: cinematic brand storytelling
+  - B: serious absurdity
+  - C: expectation vs reality
+  - D: honest limitations ("never imply unsupported product benefits")
+  - E: extraordinary imagination
+  - F: escalating absurd consequences
+  - G: unclassified innovation (invent new ones)
+- **Unpredictability:** don't always use the same hook, Danny, dark humour, product-at-the-end, narrator, rhythm, genre, joke structure or duration. The mechanism decides the format.
+- **Concepts:**
+  - Build at least 5 genuinely different concepts, each with the 17 fields (premise, insight, audience, mechanism, opening visual, initial assumption, withheld info, escalation, reveal, payoff, Rafena connection, duration, complexity, render needs, ways to simplify, predicted response, commercial relevance).
+  - A Creative Challenger attacks each one.
+- **Director:** the camera is a mechanism. Track what the audience knows and believes, and when that changes. Every shot must earn its place.
+- **Production engineer:** works inside creative development and finds the most efficient way to reach the creative result. Never rejects an idea just because it's hard.
+- **Render only what the audience needs to see:** reactions, sound, close-ups, edits, compositing and reused assets come before generation.
+- **Concept scorecard** (minimum 85/100; originality, hook, payoff and brand relevance each at least 8/10):
+
+  | Criterion | Weight |
+  |---|---|
+  | Originality | 20 |
+  | Insight | 15 |
+  | Hook | 15 |
+  | Expectation play | 10 |
+  | Payoff | 15 |
+  | Brand relevance | 15 |
+  | Sharing | 5 |
+  | Feasibility | 5 |
+
+- **Final-ad scorecard** (minimum 90/100; compliance, product accuracy, rights and technical quality are pass/fail):
+
+  | Criterion | Weight |
+  |---|---|
+  | Originality | 15 |
+  | Hook | 12 |
+  | Insight | 10 |
+  | Narrative progression | 10 |
+  | Payoff | 15 |
+  | Direction | 10 |
+  | Performances | 5 |
+  | Editing | 8 |
+  | Sound | 5 |
+  | Brand | 10 |
+
+  Reviewers also answer: would I watch it again, would I send it to someone, did the ending surprise me, did I remember Rafena, does it meet the reference standard? Every significant criticism needs timestamped evidence.
+- **Learning loops:** creative, production, commercial, evaluation and creative efficiency. Predict before producing, then compare. Never repeat a known preventable failure.
+- **Success** = better ads through a smarter and more efficient process, not more videos.
+
+## Production flow (36 steps) — what it requires
+- **Phases:** creative development → pre-production → AI production → post → QC and publishing → performance and learning.
+- **Approval gates:**
+  - 1: concept and script
+  - 2: treatment, characters, environments, storyboard, animatic, budget
+  - 3: all footage accepted
+  - 4: final approval before publishing
+- **Character bible:** locked identity and reference version per character, never reinvented between shots.
+- **Environment bible:** consistent locations; only approved Nature-Pharm product assets.
+- **Animatic:** the complete timed ad (stills, temp voice, sound) before any motion render. "If it doesn't work as an animatic, fix the idea."
+- **Retry protocol:**
+  - Attempt 1: best validated setup.
+  - Attempt 2: fix the specific defect.
+  - Attempt 3: rethink the approach.
+  - After that: stop and escalate.
+- **Render log:** every attempt recorded (model, prompt version, settings, refs, cost, outcome, failure reason, fix).
+- **Post:** fix minor defects in post when cheaper than re-rendering; never invent or modify packaging.
+- **Duration:** "Do not impose arbitrary video duration restrictions; the story decides." (Pending owner confirmation: replaces the old 15–25 s rule.)
+- **Compliance:** "No unsupported medical claims." Organic and paid distribution are evaluated separately.
+- **Performance:** collect real data at 24 h, 72 h, 7 d and 30 d. Never invent metrics.
+- **Rules 1–12:** creativity before technology; solve problems at the earliest stage; render only what's necessary; never repeat a preventable failure; protect accepted work; diagnose before retrying; quality before quantity; optimise creative impact; learn from real evidence; keep institutional memory; respect authorisation; be transparent about capabilities.
+
+## Open decisions (asked 14 Dec, not yet answered)
+1. **Duration:** drop the 15–25 s rule (story decides) or set a new range (proposed 15–45 s)? Until answered, 15–45 s is used as a working range, and anything over 25 s is flagged to Matan.
+2. **Claims:** the flow says "no unsupported medical claims", while on 13 Dec Matan allowed "יכול להרגיע" in humour videos. Until answered, the newer written rule applies (no effect claims), and any exception is shown to Matan at Gate A.
+3. **Budget:** set per ad at Gate B (proposed default ceiling 250 credits including the animatic).
