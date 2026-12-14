@@ -82,6 +82,17 @@ Send the animatic MP4, the shot plan, the credit budget for this ad (default cei
 - **After publishing:** collect real metrics at 24 h, 72 h, 7 d and 30 d (Buffer `get_aggregated_post_metrics` / post metrics, or the Make metrics scenario). Never invent numbers.
 - **Learning report** in `learning.md`: what worked or failed creatively and technically, which renders were unnecessary, which failures were preventable, predictions against actuals, and what changes next time. Add lessons to `knowledge/` as hypothesis, observation or validated rule. Don't change procedure on one result.
 
+## §2 Production cost optimisation (Matan, 14 Dec)
+Aim for the highest ad quality at the lowest justified cost. Never trade away originality, cinematic quality, acting, comedic timing or brand integrity to save money. The stack, the measured prices and the decision engine are in `TECH_STACK.md`.
+- **Classify every shot** at Stage 4:
+  - **A, hero:** hook, reveal, payoff, product.
+  - **B, story.**
+  - **C, support.**
+- **Before authorising any render,** check whether existing footage, a still with camera motion, compositing, an edit or ellipsis, a reaction, sound, motion transfer or a reusable asset gives the same result. Record that comparison in `plan.json`.
+- **Use premium models only where they make a real difference** (tier A: Seedance 2.5 / Veo 3.1). Use lower-cost models for tiers B and C (Kling, Veo Lite, Wan, MiniMax, Seedance Flash or the 480p draft) whenever they meet the same acceptance criteria. Validate each model on our own shot types before relying on it.
+- **Metric:** cost per accepted second, not cost per generation. Log credits, attempts, acceptance and quality per shot in `render_log.jsonl`, and per ad in `video-studio/knowledge/costs.jsonl`.
+- **Baseline:** the first 10 ads. **Target to investigate:** a mature variable cost of about $20–30 for a standard 30 s ad, and under $10 for simpler ones (≈ 400–600 and ≈ 200 credits on Higgsfield Plus at ≈ $0.049 per credit). These are optimisation targets, not spending limits. A flagship ad can get more when its potential justifies it, approved at Gate B.
+
 ## §3 Character consistency (Matan, 14 Dec: highly important)
 - **Character bible** in `video-studio/knowledge/characters/<id>.md`: name, age, look, wardrobe, personality, voice, movement, and the **locked reference images** (front, three-quarter, profile, full body; stored in the repo and imported to Higgsfield, ids recorded).
 - Build each character once, as a ChatGPT or Higgsfield character sheet, approve it, then **lock** it with a version number. Every shot uses the same references (`image_references` and the first and last frames made from them). Never redescribe a character from scratch.

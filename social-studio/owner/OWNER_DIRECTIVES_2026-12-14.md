@@ -89,3 +89,16 @@ Matan supplied two documents: "Rafena Creative Constitution v4.0" and "Rafena AI
 1. ~~Duration~~ — decided 14 Dec: maximum 40 s (range 15–40 s).
 2. **Claims:** the flow says "no unsupported medical claims", while on 13 Dec Matan allowed "יכול להרגיע" in humour videos. Until answered, the newer written rule applies (no effect claims), and any exception is shown to Matan at Gate A.
 3. **Budget:** set per ad at Gate B (proposed default ceiling 250 credits including the animatic).
+
+## Production Cost Optimization Directive (Matan, 14 Dec)
+Highest quality at the lowest justified cost:
+- Hybrid production: multiple models, reusable assets, conventional processing and post-production.
+- Classify every shot by creative importance, complexity and required quality. Premium models only where they add real value.
+- Check the alternatives (existing footage, image animation, compositing, editing, sound, motion transfer, reusable assets) before any render.
+- Keep a permanent cost, attempts, acceptance and quality database, and optimise cost per accepted second.
+- Set a baseline over the first 10 ads, then reduce avoidable spend.
+- Investigate a mature variable cost of $20–30 for a standard 30 s ad and under $10 for simpler ones. These are targets, not limits; flagship ads may get more.
+- Never sacrifice originality, cinematic quality, acting, timing or brand integrity to save money.
+
+## Technology stack proposal (Matan, 14 Dec)
+Evaluated in `social-studio/TECH_STACK.md`: Higgsfield as the hub, fal.ai as backup only, no n8n, Supabase or Resolve automation for now; model tests during the pilot.
