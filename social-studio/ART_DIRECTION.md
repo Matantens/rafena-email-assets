@@ -3,6 +3,17 @@
 Owner: Matan Shamir. Every social image is directed by this file. Three roles sign off on every image, in order.
 No image reaches Matan's panel unless all three have passed it.
 
+## STORY DIRECTION — Facebook & Instagram (Matan, 14 Dec 2026) — OVERRIDES the still-life rules below for fb/ig
+Matan: the fb/ig posts were "too monotonic, nothing exciting on the screen, too generic". He approved the scene-based samples (Friday-dinner interrogation, dog at 3 a.m., the 4-hour meeting) as "much better".
+1. **The image is the hook.** Every fb/ig image is a scene: characters + a recognisable (Israeli) place + a situation with comic tension. Understood in 1 second with no text. Examples of the formula: chaos around one calm person; a pet doing something absurd at the worst time; an everyday Israeli ordeal (Friday dinner, Ayalon traffic, WhatsApp parents' group, high-tech meetings, the post office queue, reserve duty laundry, holiday shopping) frozen at its peak.
+2. **Characters:** real-looking Israelis 20–70, big readable expressions (deadpan, wide-eyed, smug-calm), comic timing, correct hands. Pets mid-mischief. Never presented as real customers or advisers.
+3. **Product is optional and natural:** at most one real packshot composited where it would really be (table, nightstand, bag, desk) — small to medium, never a podium. About half the posts carry no product at all. Still no generated labels or bottles.
+4. **Brand stays visible through:** Rafena colours in wardrobe/props (lavender, lime, coral, ink, ivory), warm real light, logo on top. The petal mark and "bottle = hero" rules do NOT apply to fb/ig any more.
+5. **Text on image:** one punchline of ≤ 8 words, or none. Never a list, never a fact.
+6. **Banned for fb/ig:** product still-life, podiums/colour-block sets with only a bottle, infographic layouts, abstract mood images, any image that would work for any other brand.
+7. **Copy = creative, funny, black humour.** Israeli cynical, self-deprecating humour aimed at situations (family, work, traffic, bureaucracy, pets, life). Shape: killer first line → escalating detail (a timeline, a menu, a count) → a twist → a soft bridge to Rafena (evening ritual, routine, guidance, the product as part of the calm person's life) → a question that invites comments/tags. Never joke about illness, disability, pain, death of real people, suicide, war/terror, politics or religion; no medical promises; המפ never קנאביס.
+8. **Review test (adds to the board score):** "Would someone tag a friend on this?" and "Is it actually funny out loud?" — both must be yes, otherwise redo the concept, not just the words.
+
 ## CREATIVE DIRECTION CARD
 - **ONE ACTION:** stop the scroll → want it → tap through (follow / link / quiz).
 - **AUDIENCE MOMENT:** Israelis 25–65 scrolling fast; curious about natural wellness, tired of clinical or cheap-looking CBD.
