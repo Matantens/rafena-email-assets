@@ -115,7 +115,7 @@ Send the animatic MP4, the shot plan, the credit budget for this ad (default cei
 - **Editor:** `video-studio/vstudio.py` (spec format is in its header). Hebrew text uses libass + fribidi. Logo at the top, AI label at top-right. Voice and music are mixed, then loudnorm is applied.
 - **Transcription:** faster-whisper `large-v3-turbo` (Hugging Face domains allowed since 14 Dec). Decode audio with ffmpeg to f32 first, because PyAV is incompatible.
 - **Voice:** Talia (`video_learning.json`) is the approved default. Test other voices, such as a deadpan male narrator, on the animatic before using them.
-- **Export:** 1080×1920, under 20 MB for the CDN, duration set by the story (working range 15–45 s until Matan decides).
+- **Export:** 1080×1920, under 20 MB for the CDN, **15–40 s** (Matan, 14 Dec 2026); the story decides the length inside that range.
 
 ## §9 Fix requests (from Rafena Control) — also referred to as "section 0"
 For posts in `fix_requested`:

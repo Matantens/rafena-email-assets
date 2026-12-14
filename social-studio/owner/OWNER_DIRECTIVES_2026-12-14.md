@@ -80,12 +80,12 @@ Matan supplied two documents: "Rafena Creative Constitution v4.0" and "Rafena AI
   - After that: stop and escalate.
 - **Render log:** every attempt recorded (model, prompt version, settings, refs, cost, outcome, failure reason, fix).
 - **Post:** fix minor defects in post when cheaper than re-rendering; never invent or modify packaging.
-- **Duration:** "Do not impose arbitrary video duration restrictions; the story decides." (Pending owner confirmation: replaces the old 15–25 s rule.)
+- **Duration:** the story decides, within **15–40 s** (Matan, 14 Dec 2026; replaces the old 15–25 s rule).
 - **Compliance:** "No unsupported medical claims." Organic and paid distribution are evaluated separately.
 - **Performance:** collect real data at 24 h, 72 h, 7 d and 30 d. Never invent metrics.
 - **Rules 1–12:** creativity before technology; solve problems at the earliest stage; render only what's necessary; never repeat a preventable failure; protect accepted work; diagnose before retrying; quality before quantity; optimise creative impact; learn from real evidence; keep institutional memory; respect authorisation; be transparent about capabilities.
 
 ## Open decisions (asked 14 Dec, not yet answered)
-1. **Duration:** drop the 15–25 s rule (story decides) or set a new range (proposed 15–45 s)? Until answered, 15–45 s is used as a working range, and anything over 25 s is flagged to Matan.
+1. ~~Duration~~ — decided 14 Dec: maximum 40 s (range 15–40 s).
 2. **Claims:** the flow says "no unsupported medical claims", while on 13 Dec Matan allowed "יכול להרגיע" in humour videos. Until answered, the newer written rule applies (no effect claims), and any exception is shown to Matan at Gate A.
 3. **Budget:** set per ad at Gate B (proposed default ceiling 250 credits including the animatic).
