@@ -1,4 +1,4 @@
-# Ruti from the 7th floor (רותי מקומה 7), v1, pending Matan's lock (14 Dec 2026)
+# Ruti from the 7th floor (רותי מקומה 7), v1, LOCKED by Matan 14 Dec 2026 (14 Dec 2026)
 - Warm, unstoppable Israeli neighbour, about 63. Short dyed auburn hair, reading glasses on a beaded chain, small gold earrings.
 - Wardrobe: floral sleeveless blouse, beige linen trousers, sandals, a white supermarket bag with leeks.
 - Personality: kind, curious, knows everything about the building committee. She never notices anything unusual (like a lion).

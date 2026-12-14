@@ -1,4 +1,4 @@
-# Eli (אלי), v1, pending Matan's lock (14 Dec 2026)
+# Eli (אלי), v1, LOCKED by Matan 14 Dec 2026 (14 Dec 2026)
 - Ordinary Israeli man, about 38. Receding dark hair, short beard with some grey, olive skin, tired kind eyes.
 - Wardrobe: light-blue button-down shirt with sleeves rolled once, navy lanyard with a blank badge, dark trousers, brown shoes, a takeaway coffee cup.
 - Personality: polite, conflict-avoidant, late for everything. He handles danger stoically and social situations badly.

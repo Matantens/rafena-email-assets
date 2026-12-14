@@ -6,3 +6,5 @@
 {"ad":"2026-12-13-wolves-v2","shot":"s2","attempt":1,"model":"seedance_2_5","settings":"omni_reference 720p 5s start frame","credits":35,"outcome":"accepted","job":"4d63bdc2"}
 {"ad":"2026-12-13-wolves-v2","shot":"s3","attempt":1,"model":"seedance_2_5","settings":"omni_reference 720p 5s start+end frames","credits":35,"outcome":"accepted","job":"80c60b1d"}
 {"ad":"2026-12-13-wolves-v2","shot":"s4","attempt":1,"model":"seedance_2_5","settings":"omni_reference 720p 7s location ref + bottle ref","credits":49,"outcome":"accepted_with_post_fix","failure":"garbled small label text","fix":"real packshot composited per frame","job":"03a73d31"}
+{"date":"2026-12-14","ad":"ad01-elevator","item":"animatic-v1","route":"stills gpt_image_2_6 + vstudio","credits":25,"accepted":false,"review":"74/100 fix-first: character drift k5/k8, end plate, end line format, alarm beat"}
+{"date":"2026-12-14","ad":"ad01-elevator","item":"animatic-v2","route":"re-stills k5b,k7b,k10 from locked refs + real bottle composite + new VO (Gideon)","credits":5,"accepted":"pending Gate B"}

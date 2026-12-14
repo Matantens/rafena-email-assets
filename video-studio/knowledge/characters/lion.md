@@ -1,4 +1,4 @@
-# The Lion (האריה), v1, pending Matan's lock; candidate recurring "calm witness" of the series (14 Dec 2026)
+# The Lion (האריה), v1, LOCKED by Matan 14 Dec 2026; candidate recurring "calm witness" of the series (14 Dec 2026)
 - An adult male African lion with a full golden-brown mane darker at the chest.
 - Calm, dignified, slightly bored, never threatening. Sits upright like a patient person.
 - Signature beat: the long, slow, sympathetic look.

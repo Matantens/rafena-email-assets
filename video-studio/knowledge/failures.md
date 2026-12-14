@@ -13,3 +13,7 @@
 | 2026-12-13 | ChatGPT | Pending "which image do you prefer" card blocks the composer | ChatGPT A/B test | Click a choice or start a new chat |
 | 2026-12-13 | TikTok | Video pages stopped loading after ~12 quick visits | rate limiting | Space out visits; read stats from `__UNIVERSAL_DATA_FOR_REHYDRATION__` |
 | 2026-12-14 | transcription | faster-whisper + PyAV `metadata_errors` error | version mismatch | Decode with ffmpeg to 16 kHz f32 and pass the array |
+
+| 2026-12-14 | Ad01 animatic v1 | Close-up stills made without the portrait ref drifted (different man, different lion) | Always pass the locked portrait + one earlier accepted frame as image_references, even for inserts |
+| 2026-12-14 | Ad01 animatic v2 | "מקומה 7?" rendered as "?7" under RTL (libass/fribidi) | Spell numbers as words or keep digits away from end punctuation in Hebrew on-screen text |
+| 2026-12-14 | vstudio logo | Overlaying a single PNG with enable= showed nothing | Use `-loop 1` on the logo input with `shortest=1` |
