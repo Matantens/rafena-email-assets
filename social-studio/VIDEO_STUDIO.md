@@ -117,7 +117,7 @@ Send the animatic MP4, the shot plan, the credit budget for this ad (default cei
 - **Voice:** Talia (`video_learning.json`) is the approved default. Test other voices, such as a deadpan male narrator, on the animatic before using them.
 - **Export:** 1080×1920, under 20 MB for the CDN, duration set by the story (working range 15–45 s until Matan decides).
 
-## §9 Fix requests (from Rafena Control)
+## §9 Fix requests (from Rafena Control) — also referred to as "section 0"
 For posts in `fix_requested`:
 1. Set the post to `fixing`.
 2. Copy the recipe to `-v<n+1>/` and apply exactly what Matan asked.
@@ -125,7 +125,7 @@ For posts in `fix_requested`:
 4. Publish as in §10 with `-v<n+1>` file names, append the old version to `versions`, set `version+1`, close the fix entry with a one-line Hebrew result, and set the status to `fixed`.
 5. If it can't be finished, set the post back to `fix_requested` with the reason.
 
-## §10 To Matan's panel (Rafena Control, slug 4fdc8654-4bc6-407d-9334-5d68cd0347c0)
+## §10 To Matan's panel — also referred to as "section 7" — (Rafena Control, slug 4fdc8654-4bc6-407d-9334-5d68cd0347c0)
 1. Commit the MP4, the cover and the recipe folder (`social/<date>/video-<slug>-v<n>.mp4|.jpg`, `video/<date>/<slug>/`), push, and note the hash H.
 2. `videoUrl` = raw GitHub `main` URL (checks only). `videoCdnUrl` = `https://cdn.jsdelivr.net/gh/Matantens/rafena-email-assets@<H>/social/<date>/<file>.mp4` (the URL the publisher uses).
 3. Upload the MP4 and cover as artifact assets (`Artifact` publish with `asset:true`) and store their ids as `videoAsset` and `coverAsset`.
