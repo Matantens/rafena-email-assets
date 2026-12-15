@@ -82,6 +82,8 @@ Send the animatic MP4, the shot plan, the credit budget for this ad (default cei
 - **After publishing:** collect real metrics at 24 h, 72 h, 7 d and 30 d (Buffer `get_aggregated_post_metrics` / post metrics, or the Make metrics scenario). Never invent numbers.
 - **Learning report** in `learning.md`: what worked or failed creatively and technically, which renders were unnecessary, which failures were preventable, predictions against actuals, and what changes next time. Add lessons to `knowledge/` as hypothesis, observation or validated rule. Don't change procedure on one result.
 
+> **Rule added 15 Dec 2026 (Matan):** what Matan reviews is always moving footage. A still-image animatic is an internal tool only and is never shown or sent as a version of the ad. Gate B shows real motion test shots (hero shots rendered at full quality, with in-sync sound and the proposed type treatment), plus the budget for the rest.
+
 ## §2 Production cost optimisation (Matan, 14 Dec)
 Aim for the highest ad quality at the lowest justified cost. Never trade away originality, cinematic quality, acting, comedic timing or brand integrity to save money. The stack, the measured prices and the decision engine are in `TECH_STACK.md`.
 - **Classify every shot** at Stage 4:

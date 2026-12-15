@@ -17,3 +17,11 @@
 | 2026-12-14 | Ad01 animatic v1 | Close-up stills made without the portrait ref drifted (different man, different lion) | Always pass the locked portrait + one earlier accepted frame as image_references, even for inserts |
 | 2026-12-14 | Ad01 animatic v2 | "מקומה 7?" rendered as "?7" under RTL (libass/fribidi) | Spell numbers as words or keep digits away from end punctuation in Hebrew on-screen text |
 | 2026-12-14 | vstudio logo | Overlaying a single PNG with enable= showed nothing | Use `-loop 1` on the logo input with `shortest=1` |
+
+## Matan's verdict on Ad01 animatic v2 (15 Dec 2026): "the opposite of what we need"
+| Issue | Rule from now on |
+|---|---|
+| Showed a slideshow of stills | Never show Matan stills as a video. Stills are only references and start frames. Everything he sees moves: real image-to-video shots. |
+| Sound not connected to the picture | Sound is made per shot and in sync with the picture: native model audio (Veo 3.1) or foley timed to the action. No generic SFX/music bed laid over stills. |
+| Hebrew pronunciation wrong (ElevenLabs + niqqud) | No Hebrew TTS goes to Matan unless it passes a native listen. Prefer a real human voice (Matan's recording, optionally voice-changed) or a cloned voice. Check with whisper large-v3-turbo, never "small". |
+| Text looks cheap and monotonous | No subtitle boxes. Designed, animated typography in the brand style, built as part of the shot (kinetic type, timing to the voice). |
