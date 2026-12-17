@@ -17,6 +17,8 @@
 | 2026-12-14 | Ad01 animatic v1 | Close-up stills made without the portrait ref drifted (different man, different lion) | Always pass the locked portrait + one earlier accepted frame as image_references, even for inserts |
 | 2026-12-14 | Ad01 animatic v2 | "מקומה 7?" rendered as "?7" under RTL (libass/fribidi) | Spell numbers as words or keep digits away from end punctuation in Hebrew on-screen text |
 | 2026-12-14 | vstudio logo | Overlaying a single PNG with enable= showed nothing | Use `-loop 1` on the logo input with `shortest=1` |
+| 2026-12-17 | savanna scene 2 mix | Narrator inaudible under the music | Voice was about 14 dB below the music | Transcribe the final mix, not only the voice file |
+| 2026-12-17 | savanna scene 2 | Subtitle covered the prop that carries the joke | Fixed subtitle height | Check each subtitle against the key prop and move it per line |
 
 ## Matan's verdict on Ad01 animatic v2 (15 Dec 2026): "the opposite of what we need"
 | Issue | Rule from now on |

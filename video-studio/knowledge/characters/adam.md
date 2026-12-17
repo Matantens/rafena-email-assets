@@ -1,4 +1,4 @@
-# Adam (v1, 16 Dec 2026) - pending Matan's approval of scene 1
+# Adam (v1, 16 Dec 2026) - LOCKED: scene 1 approved by Matan 17 Dec 2026
 - 34, wavy sun-touched light-brown hair, trimmed beard, light eyes, big laugh. Sincere optimist.
 - Wardrobe: coral short-sleeve linen shirt open over a white undershirt, leather cord necklace with a small metal pendant, sand chino shorts, brown leather boots.
 - Voice: the American-English voice Seedance gave him in scene 1 (job 5c8e1511). Use that clip as audio reference.
