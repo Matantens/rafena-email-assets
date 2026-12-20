@@ -1,0 +1,91 @@
+<title>Rafena style book</title>
+<meta name="claude:search" content="A style book of eight social image styles for the Rafena brand, each shown as a finished sample post with a Hebrew headline and the real product bottle. Visitors scroll through the styles and read what each one is, which reference it comes from and what to watch out for. It looks like a bright gallery of Instagram posts on lavender and lime.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Rubik:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#FFF8F0,#1b1930);--ink:light-dark(#24223C,#FFF8F0);--soft:light-dark(#4a4766,#cfc9e6);--lav:light-dark(#E9E2F6,#2c2848);--lavd:#CDBFEA;--lime:#DDF29A;--coral:#FF684F;--card:light-dark(#ffffff,#25223d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Rubik,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Fredoka,Rubik,sans-serif;line-height:1.05;margin:0}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.in{max-width:1240px;margin:0 auto}
+.hero{background:var(--lavd);color:#24223C;margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 2.5rem)}
+.hero .top{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(34px,5vw,52px);font-weight:700}
+.hero p{font-size:17px;max-width:62ch;margin:14px 0 0}
+.logo{height:34px;margin-bottom:22px}
+.mosaic{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.mosaic img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:10px;display:block;box-shadow:0 8px 22px rgba(36,34,60,.18)}
+.mosaic a:nth-child(even){transform:translateY(18px)}
+.rules{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:34px}
+.rules div{background:#FFF8F0;border-radius:14px;padding:16px 18px}
+.rules b{font-family:Fredoka,sans-serif;font-size:19px;display:block;margin-bottom:4px}
+.styles{display:grid;gap:clamp(28px,4vw,48px)}
+.st{display:grid;grid-template-columns:minmax(0,420px) minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:start;padding-bottom:clamp(28px,4vw,48px);border-bottom:2px solid var(--lav)}
+.st:last-child{border-bottom:0}
+.st img{width:100%;border-radius:14px;display:block;box-shadow:0 10px 30px rgba(36,34,60,.16)}
+.id{display:inline-block;background:var(--lime);color:#24223C;font-family:Fredoka,sans-serif;font-weight:600;border-radius:99px;padding:3px 12px;font-size:15px}
+.st h2{font-size:clamp(28px,3.4vw,40px);margin:10px 0 12px}
+.st .idea{font-size:18px;margin:0 0 18px}
+dl{display:grid;grid-template-columns:9.5em minmax(0,1fr);gap:8px 16px;margin:0}
+dt{color:var(--soft);font-size:14px;padding-top:2px}
+dd{margin:0}
+.watch{margin-top:18px;background:var(--lav);border-radius:12px;padding:12px 16px}
+.watch b{color:var(--coral)}
+.verdict{background:var(--ink);color:var(--bg)}
+.verdict h2{font-size:clamp(28px,3.4vw,40px);margin-bottom:12px}
+.verdict ol{margin:0;padding-inline-start:1.2em;max-width:75ch}
+.verdict li{margin-bottom:8px}
+@media(max-width:820px){.hero .top,.st{grid-template-columns:minmax(0,1fr)}.rules{grid-template-columns:minmax(0,1fr)}.st img{max-width:420px}}
+@media(max-width:420px){dl{grid-template-columns:minmax(0,1fr)}dt{padding-top:6px}}
+</style>
+
+<section class="band hero"><div class="in">
+ <div class="top">
+  <div>
+   <img class="logo" src="img/logo-ink.svg" alt="Rafena">
+   <h1>Eight styles from your references, made Rafena</h1>
+   <p>Each style takes one principle from the ads in your Social Images folder and turns it into a Rafena idea with the real bottle. One finished sample per style below. Say which to keep and which to drop.</p>
+  </div>
+  <div class="mosaic" id="mosaic"></div>
+ </div>
+ <div class="rules">
+  <div><b>Rotates with stories</b>Facebook and Instagram alternate these styles with the people-and-story scenes. Never the same style on one platform twice in a week.</div>
+  <div><b>The product is the idea</b>Swap the logo for another brand and the picture breaks. If it still works, it isn't a Rafena image.</div>
+  <div><b>Real bottle, always</b>Scenes come from ChatGPT with an empty spot; the real packshot is composited in. Hebrew is typeset, never generated.</div>
+ </div>
+</div></section>
+
+<section class="band"><div class="in styles" id="styles"></div></section>
+
+<section class="band verdict"><div class="in">
+ <h2>What I need from you</h2>
+ <ol>
+  <li>Keep or drop each style (S1–S8). A dropped style leaves the rotation; the rest go into the daily run from tomorrow.</li>
+  <li>Headlines on these samples were written by the team, not ChatGPT, so judge the look and the idea first. Daily posts still get their copy from ChatGPT.</li>
+ </ol>
+</div></section>
+
+<script>
+{
+const S=[
+ {id:'S1',f:'S1-giant',name:'Giant bottle in a real Israeli place',idea:'A three-storey Rafena bottle stands in the middle of Rothschild Boulevard. Tel Avivians stop, film it and point.',ref:'Snickers bar taped to a skyscraper; the giant serum bottle',head:'קשה לפספס אותו.',prod:'CBD 10%',watch:'Weakest composite of the eight. The bottle sits in front of the scene and needs a real contact shadow on the path and people overlapping its base to feel huge. Next time, ask for people standing in front of the empty spot.'},
+ {id:'S2',f:'S2-sand-angel',name:'The bottle plays a familiar object',idea:'The bottle has made a "sand angel" on a Tel Aviv beach. Winter in Israel, seen from above.',ref:'Can making a snow angel; claw machine; holiday ribbons; the sugar dial',head:'שבת. ים. אפס תוכניות.',prod:'CBD 10%, lying flat',watch:'The wing shape came out more like a "U" than wings. A clearer angel print would make the joke instant.'},
+ {id:'S3',f:'S3-lunge',name:'A hand breaks the frame',idea:'A woman lunges at the camera for the last bottle: forced-perspective hand, comic urgency.',ref:'Medicube lunge; woman reaching out of a phone',head:'תשאירו לי טיפה!',prod:'Relief',watch:'Strongest energy. Check the hand at full size on every new generation.'},
+ {id:'S4',f:'S4-word',name:'Giant word with the bottle',idea:'One huge Hebrew word over the real bottle on a juicy lime set.',ref:'FRESH; FUEL YOUR NATURE',head:'רגע.',prod:'CBD 10%',watch:'In the first render the bottle hid the middle letter, and "רגע" read "רע". Rule now: the bottle never covers a letter.'},
+ {id:'S5',f:'S5-tear',name:'Tear-through reveal',idea:'Dark paper (the loaded day) tears open onto a lavender sky. The bottle stands in the opening.',ref:'Can bursting through torn coral paper',head:'הצד השני של היום.',prod:'Dream',watch:'Looks premium. Fits evening and sleep topics best; avoid repeating it weekly.'},
+ {id:'S6',f:'S6-basket',name:'An Israeli ritual carries the product',idea:'The Tel Aviv "basket on a rope" between neighbours\u2019 balconies brings the bottle down.',ref:'Two Instagram posts handing a product from one to the other',head:'שכנים טובים משתפים.',prod:'CBD 10%, inside the basket',watch:'Most Israeli and most shareable. The basket\u2019s front wall is pasted back over the bottle so it sits inside.'},
+ {id:'S7',f:'S7-boxer',name:'Pet and a giant bottle, from above',idea:'The old boxer from the Old Dog reel sleeps curled up next to a giant Pawsitive bottle.',ref:'Woman lying beside a giant bottle, top-down',head:'הוא בחר צד.',prod:'Pawsitive',watch:'The dog is beside the bottle rather than hugging it. A second generation could curl him around it.'},
+ {id:'S8',f:'S8-anatomy',name:'What\u2019s inside (call-outs)',idea:'The bottle on a lavender plinth under an olive-branch shadow, with thin call-outs to approved facts only.',ref:'k89 bottle with ingredient call-outs',head:'מה יש בפנים?',prod:'CBD 10%',watch:'Best for LinkedIn and Pinterest. Only approved facts: full spectrum, 1,000 mg in 10 ml, lab certificate per batch, personal adviser.'}
+];
+const e=s=>String(s).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+document.getElementById('mosaic').innerHTML=S.map(s=>`<a href="#${s.id}"><img src="img/${s.f}.jpg" alt="${e(s.id)} sample"></a>`).join('');
+document.getElementById('styles').innerHTML=S.map(s=>`<article class="st" id="${s.id}">
+ <img src="img/${s.f}.jpg" alt="${e(s.name)} sample post" loading="lazy">
+ <div><span class="id">${s.id}</span><h2>${e(s.name)}</h2><p class="idea">${e(s.idea)}</p>
+ <dl><dt>From the reference</dt><dd>${e(s.ref)}</dd><dt>Headline</dt><dd dir="rtl" lang="he">${e(s.head)}</dd><dt>Product</dt><dd>${e(s.prod)}</dd></dl>
+ <div class="watch"><b>Watch out:</b> ${e(s.watch)}</div></div></article>`).join('');
+}
+</script>
