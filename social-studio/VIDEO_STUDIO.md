@@ -84,6 +84,13 @@ Send the animatic MP4, the shot plan, the credit budget for this ad (default cei
 
 > **Rule added 15 Dec 2026 (Matan):** what Matan reviews is always moving footage. A still-image animatic is an internal tool only and is never shown or sent as a version of the ad. Gate B shows real motion test shots (hero shots rendered at full quality, with in-sync sound and the proposed type treatment), plus the budget for the rest.
 
+## §1b AI UGC craft (from Maxximalist's "Ultra-Realistic AI Videos" workflow, 20 Dec 2026)
+- The first frame decides most of the result: make it look like a real phone photo (slightly soft, imperfect light, real skin, ordinary room), not a polished render.
+- Sound must match the room: bathroom echo, street wind and cars, kitchen hum. Native model audio or foley recorded to the space, never a clean studio voice over a noisy scene.
+- Use a real phone video as a **motion/framing reference only** (Seedance 2.5 video reference on Higgsfield), never its person, face, voice or exact performance.
+- Hebrew to-camera speech needs a lip-sync test that passes Matan's native listen before it ships; until then prefer English with Hebrew subtitles, voice-over, or reaction-led UGC.
+- A recurring Rafena UGC character (§3, locked references) is better than a new face every time.
+
 ## §2 Production cost optimisation (Matan, 14 Dec)
 Aim for the highest ad quality at the lowest justified cost. Never trade away originality, cinematic quality, acting, comedic timing or brand integrity to save money. The stack, the measured prices and the decision engine are in `TECH_STACK.md`.
 - **Classify every shot** at Stage 4:
@@ -109,7 +116,8 @@ Aim for the highest ad quality at the lowest justified cost. Never trade away or
 
 ## §5 Compliance
 - המפ, never קנאביס. In the voice-over say "שמן סיבידי"; on screen "CBD" is fine.
-- No invented testimonials and no real people.
+- No real people: no face swaps, no cloned voices, no likeness of a real creator or public figure.
+- **AI UGC videos are allowed (Matan, 20 Dec 2026).** A realistic AI person may talk to camera about a Rafena product in a UGC style. Guardrails: the AI label stays on the video (Meta/TikTok also require it for realistic AI people); no star ratings, "verified buyer" or review-site framing; no named "real customer" claims; effect claims only within the 14 Dec claims rule (calming, relaxation, everyday stress; never cure/treat/disease); note the paid-ads risk in `why`. Outside video UGC, invented written testimonials and reviews stay banned.
 - "המידע אינו ייעוץ רפואי" in the post caption when health is touched.
 - The AI label "נוצר בעזרת AI" goes on every video that uses AI.
 - **Claims (Matan, 14 Dec 2026):** effect claims (e.g. calming, relaxation, everyday stress) are **allowed in any video**. Note the platform risk (Meta/TikTok restrictions on CBD health claims, especially in paid ads) in the post's `why`. "Honest limitations" stays a strong creative route, and a true fact (lab certificate per batch, full-spectrum, personal guide, 45 days of support, advisers with 90+ hours of training, 3,200+ customers guided) still makes the best payoff.

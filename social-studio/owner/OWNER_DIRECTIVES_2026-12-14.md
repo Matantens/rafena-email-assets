@@ -105,3 +105,6 @@ Evaluated in `social-studio/TECH_STACK.md`: Higgsfield as the hub, fal.ai as bac
 
 ## Claims decision (Matan, 14 Dec 2026)
 "No problem with giving an effect claim on any of the videos." Effect claims (calming, relaxation, everyday stress) are allowed in all videos. The team still notes the platform risk (Meta/TikTok may restrict CBD posts with health claims, especially paid) in the post's `why`, so Matan can choose organic or paid, and the TikTok/YouTube rule (no product, no CBD words) is unchanged.
+
+## AI UGC videos (Matan, 20 Dec 2026)
+"On videos, there is no problem creating UGC AI videos." AI-generated UGC-style videos (a realistic AI person talking to camera, phone-shot look, recommending or reacting to a Rafena product) are allowed. This overrides the "no invented testimonials" line in VIDEO_STUDIO.md §5 for video UGC, with the guardrails written there.
