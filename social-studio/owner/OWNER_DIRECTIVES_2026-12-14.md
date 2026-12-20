@@ -108,3 +108,6 @@ Evaluated in `social-studio/TECH_STACK.md`: Higgsfield as the hub, fal.ai as bac
 
 ## AI UGC videos (Matan, 20 Dec 2026)
 "On videos, there is no problem creating UGC AI videos." AI-generated UGC-style videos (a realistic AI person talking to camera, phone-shot look, recommending or reacting to a Rafena product) are allowed. This overrides the "no invented testimonials" line in VIDEO_STUDIO.md §5 for video UGC, with the guardrails written there.
+
+## Every third video is a UGC (Matan, 20 Dec 2026)
+"This is the best flow to create AI UGC's, I would like you to use the same methods on our videos, each 3 video should be a UGC referring to Rafena products, make a product review, service review." Rule in VIDEO_STUDIO.md §1c.

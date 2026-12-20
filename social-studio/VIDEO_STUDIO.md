@@ -92,6 +92,13 @@ Full breakdown, prompt template structure and transcript: `video-studio/knowledg
 - Hebrew to-camera speech needs a lip-sync test that passes Matan's native listen before it ships; until then prefer English with Hebrew subtitles, voice-over, or reaction-led UGC.
 - A recurring Rafena UGC character (§3, locked references) is better than a new face every time.
 
+## §1c Every third video is an AI UGC (Matan, 20 Dec 2026)
+Matan: "This is the best flow to create AI UGC's, I would like you to use the same methods on our videos, each 3 video should be a UGC referring to Rafena products, make a product review, service review."
+- **Cadence:** of every three finished videos, one is an AI UGC (videos 3, 6, 9…; count finished videos in `videoPipeline`). Alternate the two types: **product review** (a person reviewing a specific Rafena product, a different product each time) and **service review** (the personal adviser, 45 days of support, guidance, delivery, lab certificate).
+- **Method = §1b in full:** a real TikTok UGC clip as the motion/performance reference (new invented person, never the creator's face or voice); first frame built with a JSON-style prompt in Nano Banana Pro or a Seedance 2.5 frame, made to look like an older phone photo; the six-part prompt (format & references, body language, exact dialogue, voice & emotion, product interaction, timing/camera/restrictions); Seedance 2.5 references mode, 9:16, 720p; sound that matches the room. Breakdown: `video-studio/knowledge/references/ugc_workflow_maxximalist.md`.
+- **Script shape:** an honest, funny confession or a suspicious-then-won-over story, not a sales pitch. The product or the service must be the reason the story exists. Facts in speech only from the approved list; specs (45 days, mg) go in the end caption, not the dialogue.
+- Gates A and B still apply. The AI label stays. Hebrew dialogue needs the lip-sync test at Gate B.
+
 ## §2 Production cost optimisation (Matan, 14 Dec)
 Aim for the highest ad quality at the lowest justified cost. Never trade away originality, cinematic quality, acting, comedic timing or brand integrity to save money. The stack, the measured prices and the decision engine are in `TECH_STACK.md`.
 - **Classify every shot** at Stage 4:
