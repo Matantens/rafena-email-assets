@@ -1,0 +1,129 @@
+[
+ {
+  "id": "S5-tear",
+  "platform": "ig",
+  "layout": "hero-top",
+  "scene": "stylebook/scenes/rafena-style-S5-tear.png",
+  "logoPos": "tl",
+  "textTone": "ivory",
+  "products": [
+   {
+    "id": "dream-10-8cbn",
+    "part": "bottle",
+    "cx": 0.42,
+    "bottom": 0.9,
+    "h": 0.48,
+    "shadow": "float",
+    "dropX": -20,
+    "dropY": 16,
+    "dropBlur": 30,
+    "dropA": 0.25
+   }
+  ],
+  "headline": "הצד השני\nשל היום.",
+  "textW": 0.55,
+  "headSize": 0.09
+ },
+ {
+  "id": "S6-basket",
+  "platform": "ig",
+  "layout": "hero-top",
+  "scene": "stylebook/scenes/rafena-style-S6-basket.png",
+  "logoPos": "tl",
+  "products": [
+   {
+    "id": "cbd-10",
+    "part": "bottle",
+    "cx": 0.545,
+    "bottom": 0.64,
+    "h": 0.27,
+    "shadow": "none",
+    "dropX": -10,
+    "dropY": 6,
+    "dropBlur": 10,
+    "dropA": 0.3
+   }
+  ],
+  "headline": "שכנים טובים\nמשתפים.",
+  "textW": 0.45,
+  "headSize": 0.068
+ },
+ {
+  "id": "S7-boxer",
+  "platform": "ig",
+  "layout": "hero-top",
+  "scene": "stylebook/scenes/rafena-style-S7-boxer.png",
+  "logoPos": "tr",
+  "textTone": "ink",
+  "products": [
+   {
+    "id": "pawsitive-10",
+    "part": "bottle",
+    "cx": 0.3,
+    "bottom": 0.92,
+    "h": 0.62,
+    "shadow": "none",
+    "dropX": -22,
+    "dropY": 14,
+    "dropBlur": 16,
+    "dropA": 0.38
+   }
+  ],
+  "headline": "הוא בחר\nצד.",
+  "textW": 0.3,
+  "headSize": 0.075,
+  "textPos": "left"
+ },
+ {
+  "id": "S8-anatomy",
+  "platform": "ig",
+  "layout": "callouts",
+  "scene": "stylebook/scenes/rafena-style-S8-anatomy.png",
+  "logoPos": "tl",
+  "products": [
+   {
+    "id": "cbd-10",
+    "part": "bottle",
+    "cx": 0.5,
+    "bottom": 0.855,
+    "h": 0.5,
+    "shadow": "floor",
+    "dropX": -24,
+    "dropY": 10,
+    "dropBlur": 20,
+    "dropA": 0.3
+   }
+  ],
+  "headline": "מה יש בפנים?",
+  "callouts": [
+   {
+    "title": "פול ספקטרום",
+    "text": "כל רכיבי הצמח",
+    "y": 0.36,
+    "side": "right",
+    "len": 0.12
+   },
+   {
+    "title": "1,000 מ״ג CBD",
+    "text": "בבקבוק של 10 מ״ל",
+    "y": 0.48,
+    "side": "right",
+    "len": 0.12
+   },
+   {
+    "title": "תעודת מעבדה",
+    "text": "לכל אצווה",
+    "y": 0.6,
+    "side": "right",
+    "len": 0.12
+   },
+   {
+    "title": "יועץ אישי",
+    "text": "שמלווה אתכם",
+    "y": 0.72,
+    "side": "right",
+    "len": 0.12
+   }
+  ]
+ }
+]

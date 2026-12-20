@@ -91,7 +91,7 @@ window.renderStudio=(o)=>{
     (o.callouts||[]).forEach((c)=>{const col=tone==='ivory'?C('ivory'):C('ink');const d=el('div','call',{color:col,fontSize:Math.round(W*0.028)+'px',top:(c.y*H)+'px'});d.innerHTML=`<b>${esc(c.title||'')}</b>${c.text?'<br><span style="opacity:.8">'+esc(c.text)+'</span>':''}`;
       if(c.side==='left'){d.style.left=pad+'px';d.style.textAlign='left';} else {d.style.right=pad+'px';}
       cv.appendChild(d);const line=el('div','layer',{top:(c.y*H+Math.round(W*0.02))+'px',height:'2px',background:col,width:(c.len||0.12)*W+'px'});
-      if(c.side==='left')line.style.left=(pad+d.offsetWidth+12)+'px'; else line.style.right=(pad+d.offsetWidth+12)+'px';cv.appendChild(line);});
+      if(c.side==='left')line.style.left=(pad+d.offsetWidth+26)+'px'; else line.style.right=(pad+d.offsetWidth+26)+'px';cv.appendChild(line);});
   } else if(L==='tt-cover'){
     const {b,h}=textBlock(W,o,tone,W-s[1]-s[3]-pad,0,'center');Object.assign(b.style,{position:'absolute',top:(s[0]+pad*0.4)+'px',left:(s[3]+pad*0.5)+'px'});cv.appendChild(b);
     fit(h,W-s[1]-s[3]-pad,H*0.22,Math.round(W*0.12),Math.round(W*0.06));

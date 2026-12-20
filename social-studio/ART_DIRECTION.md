@@ -4,6 +4,7 @@ Owner: Matan Shamir. Every social image is directed by this file. Three roles si
 No image reaches Matan's panel unless all three have passed it.
 
 ## STORY DIRECTION — Facebook & Instagram (Matan, 14 Dec 2026) — OVERRIDES the still-life rules below for fb/ig
+> **20 Dec 2026 (Matan):** story scenes now rotate with the eight product-led reference styles in `IMAGE_STYLES.md`. Item 6's ban on product-led images does not apply to those styles; it still applies to plain packshots, podium sets without an idea and infographics outside style S8.
 Matan: the fb/ig posts were "too monotonic, nothing exciting on the screen, too generic". He approved the scene-based samples (Friday-dinner interrogation, dog at 3 a.m., the 4-hour meeting) as "much better".
 1. **The image is the hook.** Every fb/ig image is a scene: characters + a recognisable (Israeli) place + a situation with comic tension. Understood in 1 second with no text. Examples of the formula: chaos around one calm person; a pet doing something absurd at the worst time; an everyday Israeli ordeal (Friday dinner, Ayalon traffic, WhatsApp parents' group, high-tech meetings, the post office queue, reserve duty laundry, holiday shopping) frozen at its peak.
 2. **Characters:** real-looking Israelis 20–70, big readable expressions (deadpan, wide-eyed, smug-calm), comic timing, correct hands. Pets mid-mischief. Never presented as real customers or advisers.

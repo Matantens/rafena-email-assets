@@ -1,0 +1,37 @@
+# Rafena image styles (v1, Matan, 20 Dec 2026)
+
+Source: the 19 reference ads in Matan's folder `C:\Users\Admin\Desktop\Social Images` (analysed in `creative_dna.json`). Matan, 20 Dec: "use the images on the main folder as reference to the different styles you need to create for the brand". He chose:
+- **Rotation:** Facebook and Instagram rotate these product-led styles with the story scenes in ART_DIRECTION.md. The 14 Dec ban on product images for fb/ig is lifted **for these styles only**. Plain packshots on plain backgrounds and podium sets without an idea stay banned.
+- **Style book:** one finished Rafena sample per style, in `social-studio/stylebook/`, for him to approve or reject per style. Until he rules on a style, it can be used in the rotation; a rejected style comes out of the list.
+
+## What every style keeps (the Rafena signature)
+- The idea is understood in one second without text, and **the product is the idea**: swap the logo for another brand and the picture breaks. Otherwise it is not a Rafena image.
+- Rafena palette only: lavender #CDBFEA, citrus lime #DDF29A, coral #FF684F, ink #24223C, ivory #FFF8F0. One dominant field and one contrast hit.
+- Warm hard sun from the upper right, crisp shadows to the lower left, real materials, real-looking people.
+- **Real packshot only** (`products/`), composited by `studio.py`. Scenes are generated with an empty, evenly lit spot for it. No generated bottles or labels.
+- Hebrew is typeset by `studio.py` in Fredoka, at most one short line or two. Logo on top.
+- No cannabis leaves, no medical promises, המפ never קנאביס. TikTok never shows the product.
+- Learn the principle from the reference, never copy its execution or reuse its image.
+
+## The eight styles
+| # | Style | Reference ads | The Rafena idea | Product | Layout |
+|---|---|---|---|---|---|
+| S1 | **Giant bottle in a real Israeli place** | Snickers on a skyscraper, giant serum | A three-storey Rafena bottle stands in the middle of Rothschild Boulevard; Tel Avivians stop, film it and point. | cbd-10, 70% of frame height | hero-top |
+| S2 | **The bottle plays a familiar object or mechanism** | snow angel, claw machine, ribbons, sugar dial | The bottle has made a "sand angel" on a Tel Aviv beach: Israeli winter, top-down. | cbd-10, lying flat | hero-top |
+| S3 | **A hand breaks the frame** | Medicube lunge, hand out of a phone | A woman lunges at the camera for the last bottle; forced-perspective hand, comic urgency. | relief-24-3cbc | hero-top |
+| S4 | **Giant word behind the bottle** | FRESH, FUEL YOUR NATURE | One huge Hebrew word behind the real bottle on a juicy lime set. | cbd-10 | word-behind |
+| S5 | **Tear-through reveal** | can through torn coral paper | Dark ink paper (the loaded day) tears open onto a lavender sky; the bottle stands in the opening. | dream-10-8cbn | hero-top |
+| S6 | **Israeli everyday ritual carries the product** | two posts handing a product down | The Tel Aviv "basket on a rope" between neighbours' balconies, carrying the bottle down. | cbd-10 in the basket | hero-top |
+| S7 | **Pet + giant bottle, top-down** | woman beside a giant bottle, top-down | The old boxer (cast from the Old Dog reel) sleeps curled around a giant Pawsitive bottle. | pawsitive-10 | hero-top |
+| S8 | **What's inside (call-outs)** | k89 ingredient call-outs | Bottle on a lavender plinth under an olive-branch shadow; thin call-outs to approved facts only. | cbd-10 | callouts |
+
+**Series format (from the "MORE ___" grid):** any style can run as a 3–9 post series with one fixed line structure and a new visual joke each time (e.g. "עוד ___"). A series is planned for a week, not one day.
+
+## How a style is chosen each day
+- fb/ig: alternate. One day story scene, next day a style from this list (or one of each when there are two posts). Never the same style on the same platform twice in 7 days (read `posts.studio.family`).
+- li / pin: any style; S8 suits LinkedIn and Pinterest best.
+- tt: never a product, so only story scenes or S5/S2-style images without the bottle.
+- Store the style id in `posts.studio.family` (e.g. `S4-word`).
+
+## Prompt pattern (ChatGPT, new chat per image)
+"Create an image, vertical 4:5." + the scene for the style + where the EMPTY, evenly lit product spot is (in % of the frame) + the light direction + the palette + "Keep the top 22% calm for a headline. No text, no letters, no numbers, no logos, no products, no bottles, no packaging anywhere in the image." The exact prompts used for the samples are in `stylebook/prompts.json`.

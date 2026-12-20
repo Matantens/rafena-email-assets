@@ -1,0 +1,103 @@
+[
+ {
+  "id": "S1-giant",
+  "platform": "ig",
+  "layout": "hero-top",
+  "scene": "stylebook/scenes/rafena-style-S1-giant.png",
+  "logoPos": "tl",
+  "products": [
+   {
+    "id": "cbd-10",
+    "part": "bottle",
+    "cx": 0.53,
+    "bottom": 0.775,
+    "h": 0.6,
+    "shadow": "floor",
+    "dropX": -30,
+    "dropY": 10,
+    "dropBlur": 30,
+    "dropA": 0.35
+   }
+  ],
+  "headline": "קשה לפספס אותו.",
+  "textW": 0.5,
+  "headSize": 0.085
+ },
+ {
+  "id": "S2-sand-angel",
+  "platform": "ig",
+  "layout": "hero-top",
+  "scene": "stylebook/scenes/rafena-style-S2-sand-angel.png",
+  "logoPos": "tl",
+  "products": [
+   {
+    "id": "cbd-10",
+    "part": "bottle",
+    "cx": 0.5,
+    "bottom": 0.8,
+    "h": 0.5,
+    "shadow": "none",
+    "dropX": -14,
+    "dropY": 10,
+    "dropBlur": 10,
+    "dropA": 0.4
+   }
+  ],
+  "headline": "שבת. ים.\nאפס תוכניות.",
+  "textW": 0.55,
+  "textPos": "left",
+  "textTop": 0.07,
+  "headSize": 0.08
+ },
+ {
+  "id": "S3-lunge",
+  "platform": "ig",
+  "layout": "hero-top",
+  "scene": "stylebook/scenes/rafena-style-S3-lunge.png",
+  "logoPos": "tr",
+  "products": [
+   {
+    "id": "relief-24-3cbc",
+    "part": "bottle",
+    "cx": 0.5,
+    "bottom": 0.96,
+    "h": 0.4,
+    "shadow": "floor",
+    "dropX": -26,
+    "dropY": 8,
+    "dropBlur": 18,
+    "dropA": 0.35
+   }
+  ],
+  "headline": "תשאירו לי טיפה!",
+  "textW": 0.5,
+  "headSize": 0.085,
+  "textPos": "left"
+ },
+ {
+  "id": "S4-word",
+  "platform": "ig",
+  "layout": "word-behind",
+  "scene": "stylebook/scenes/rafena-style-S4-word.png",
+  "logoPos": "tr",
+  "bigword": "רגע.",
+  "wordTop": 0.1,
+  "wordColor": "ink",
+  "products": [
+   {
+    "id": "cbd-10",
+    "part": "bottle",
+    "cx": 0.5,
+    "bottom": 0.93,
+    "h": 0.5,
+    "shadow": "floor",
+    "reflect": 0.18,
+    "dropX": -30,
+    "dropY": 12,
+    "dropBlur": 24,
+    "dropA": 0.3
+   }
+  ],
+  "wordMaxH": 0.27
+ }
+]
