@@ -6,3 +6,5 @@ One sample per style in IMAGE_STYLES.md, for Matan to approve or reject per styl
 - Lesson: ChatGPT keeps an unsent draft across tabs; when several tabs are open, clear the composer (selectAll + delete) and verify its text before sending, or prompts get merged (the first S5-S8 run came back as four lime still-lifes).
 - Lesson: in word-behind, the bottle must never hide a letter (S4 first render read "רע" instead of "רגע").
 - studio.html: call-out line gap 12 -> 26 px (lines touched the text).
+
+Matan, 20 Dec 2026: kept all eight styles.

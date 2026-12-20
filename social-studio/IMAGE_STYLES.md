@@ -2,7 +2,8 @@
 
 Source: the 19 reference ads in Matan's folder `C:\Users\Admin\Desktop\Social Images` (analysed in `creative_dna.json`). Matan, 20 Dec: "use the images on the main folder as reference to the different styles you need to create for the brand". He chose:
 - **Rotation:** Facebook and Instagram rotate these product-led styles with the story scenes in ART_DIRECTION.md. The 14 Dec ban on product images for fb/ig is lifted **for these styles only**. Plain packshots on plain backgrounds and podium sets without an idea stay banned.
-- **Style book:** one finished Rafena sample per style, in `social-studio/stylebook/`, for him to approve or reject per style. Until he rules on a style, it can be used in the rotation; a rejected style comes out of the list.
+- **Style book:** one finished Rafena sample per style, in `social-studio/stylebook/` (page: https://claude.ai/artifact/Xa58dc5QcmznKj8T7at7jz).
+- **Approved (Matan, 20 Dec 2026): "Keep all of them"** — S1 to S8 are all in the rotation. Known weak points to fix when a style is used: S1 needs people in front of the bottle's base and a real contact shadow to feel giant; S2's sand print should read clearly as wings; S7's dog should curl around the bottle.
 
 ## What every style keeps (the Rafena signature)
 - The idea is understood in one second without text, and **the product is the idea**: swap the logo for another brand and the picture breaks. Otherwise it is not a Rafena image.
