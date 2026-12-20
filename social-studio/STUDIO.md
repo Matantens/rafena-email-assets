@@ -19,6 +19,13 @@ Matan: "use the images on the main folder as reference to the different styles y
 ## FACEBOOK & INSTAGRAM = STORY SCENES + BLACK HUMOUR (Matan, 14 Dec 2026)
 For fb/ig follow "STORY DIRECTION" in ART_DIRECTION.md: a scene with characters, a place and a funny situation is the hook; product optional and natural; one punchline or no text; copy in black humour. The "Rafena signature" items 3–5 (petals, bottle hero, still-life surprise) no longer apply to fb/ig. Layouts for fb/ig: `hero-top` with a one-line punchline, or `clean`. When asking ChatGPT for fb/ig copy, ask for "very funny, black-humour, Israeli, a story with escalation and a twist" and give it the scene.
 
+## LINKS = ONLY PAGES THAT ARE LIVE ON www.rafena.com (Matan, 20 Dec 2026)
+The new Rafena site is NOT live yet. Until Matan says it has launched, almost every new-site address returns "page not found" to customers.
+1. **Never link to staging2.rafena.com**, and never treat "it exists on staging2" as proof a link works. Customers cannot reach staging2.
+2. **Check every link on the live site before using it**: fetch it on www.rafena.com and use it only when it returns 200 AND the page is not the "העמוד לא נמצא" page. A 200 that renders the not-found page is a dead link.
+3. **Today the only live pages are** `https://www.rafena.com/` and `https://www.rafena.com/information-hub/`. Everything else — /personal-cbd-guide/, /advisors/, /transparency/, /adviser-program/ and every deep information-hub article — is dead. Use `https://www.rafena.com/information-hub/` as the link for content posts until launch.
+4. Re-check after Matan says the new site is live; then the deep article links become usable again.
+
 ## IMAGES = ChatGPT (Matan, 20 Dec 2026, after a run produced plain colour cards)
 Every post image is a generated SCENE, made in ChatGPT in Matan's own Chrome. That is the route, not an option.
 1. **ChatGPT is the image generator.** New chat per image, the scene prompt as STUDIO.md describes, download through Chrome.
