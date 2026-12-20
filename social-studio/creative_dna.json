@@ -1,5 +1,5 @@
 {
- "about": "Creative DNA library for the Rafena social studio. Built from Matan's reference folder (C:\\Users\\Admin\\Desktop\\Social Images). These are other brands' ads: learn the principle, never copy the execution, never reuse their images. New files in the folder must be analysed and appended to 'references' at the start of each daily run. 20 Dec 2026: Matan made these references the basis of Rafena's image styles; see IMAGE_STYLES.md (S1-S8), which rotate with story scenes on fb/ig.",
+ "about": "Creative DNA library for the Rafena social studio. Built from Matan's reference folder (C:\\Users\\Admin\\Desktop\\Social Images). These are other brands' ads: learn the principle, never copy the execution, never reuse their images. New files in the folder must be analysed and appended to 'references' at the start of each daily run. 20 Dec 2026: Matan made these references the basis of Rafena's image styles; see IMAGE_STYLES.md (S1-S8), which rotate with story scenes on fb/ig. The subfolder 'Rafena style book' holds Rafena's own S1-S8 samples, not references: do not add them to 'references'.",
  "families": {
   "giant-product": {
    "label": "Giant product in a real world",
