@@ -15,7 +15,7 @@ spec = {
      "size": 84,                           # optional font size override for this shot's text
      "y": 300}                             # optional exact vertical centre of the text (overrides pos)
   ],
-  "captions": [{"start": 0.2, "end": 1.9, "text": "..."}],   # optional, synced to the voice
+  "captions": [{"start": 0.2, "end": 1.9, "text": "...", "x": 760, "y": 1250, "size": 52}],   # optional, synced to the voice; x/y/size optional per line
   "voice": "vo.mp3" | null,  "music": "music.mp3" | null,
   "musicVolume": 0.22,                     # music level under a voice (alone it plays at 0.8)
   "logo": "ivory|ink|none",                # small Rafena logo, top-left (default ivory)
@@ -124,7 +124,9 @@ def build_ass(spec, starts, path):
             pop = f"\\fs{int(shot['size'])}" + pop
         ev.append(f"Dialogue: 1,{ts(t0 + 0.04)},{ts(t1 - 0.02)},{st},,0,0,0,,{{\\an5\\pos({W//2 - 30},{y}){pop}}}{ass_text(shot['text'])}")
     for c in spec.get("captions") or []:
-        ev.append(f"Dialogue: 2,{ts(c['start'])},{ts(c['end'])},cap,,0,0,0,,{{\\an5\\pos({W//2 - 30},1360)}}{ass_text(c['text'])}")
+        cx, cy = int(c.get("x", W // 2 - 30)), int(c.get("y", 1360))  # optional per-caption position (keep clear of faces/products)
+        fs = f"\\fs{int(c['size'])}" if c.get("size") else ""
+        ev.append(f"Dialogue: 2,{ts(c['start'])},{ts(c['end'])},cap,,0,0,0,,{{\\an5\\pos({cx},{cy}){fs}\\fad(80,60)}}{ass_text(c['text'])}")
     if spec.get("label"):
         total = starts[-1] + spec["shots"][-1]["seconds"]
         # bottom-right corner of the safe zone, so the disclosure never sits on the product label

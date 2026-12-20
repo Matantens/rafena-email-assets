@@ -1,0 +1,7 @@
+{"id":"ugc01-G1-gateB","shots":[{"src":"takes/G1-a1.mp4","seconds":9.0,"start":0}],
+ "captions":[
+  {"start":0.0,"end":2.95,"text":"זה בוקסר. הוא בן שתים עשרה,\nוהוא שונא שני דברים:","x":740,"y":1330,"size":50},
+  {"start":3.05,"end":4.85,"text":"את השואב,\nואת השינוי.","x":740,"y":1330,"size":50},
+  {"start":4.95,"end":7.5,"text":"אז כשהתחלתי לתת לו\nSeniorSpirit של ראפנא,","x":740,"y":1330,"size":50},
+  {"start":7.55,"end":9.0,"text":"הוא הסתכל עליי\nכאילו בגדתי בו.","x":740,"y":1330,"size":50}],
+ "voice":"takes/G1-a1.wav","music":null,"logo":"ivory","label":"נוצר בעזרת AI","labelPos":"top"}
