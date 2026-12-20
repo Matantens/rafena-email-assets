@@ -1,6 +1,6 @@
 # UGC 01 — Gate A (20 Dec 2026)
 Why now: Old Dog (18 Dec) and One Screw Left (20 Dec) are videos 1-2 of the cycle, so the next video is the first AI UGC (VIDEO_STUDIO §1c).
-Method: Maxximalist flow (§1b). Each script 18-23 s, 9:16, Hebrew dialogue (lip-sync test at Gate B; fallback English + Hebrew subtitles).
+Method: Maxximalist flow (§1b). Each script 18-23 s, 9:16. Spoken in English with Hebrew subtitles (Matan, 20 Dec); the Hebrew lines in the tables are the subtitles.
 Challenger (fresh agent, v1 scripts): B 77, C 76, A 65 (A read as a sleep-aid claim). Scripts below are v2 with the Challenger's fixes.
 
 ## B — Service review: "עוקץ?" (RECOMMENDED, make first)
@@ -39,5 +39,10 @@ Character: Noa, 34, on the sofa at 23:30, phone selfie, laptop closed beside her
 | 17-20 | (phone buzzes, she looks, puts it face down) "מחר." |
 Compliance: calming / everyday stress only; no sleep claim; "CBD 10%" shown on the bottle, not said.
 
+## English dialogue (spoken), Hebrew tables above = subtitles
+**B:** "'Hey Avi, I'm your Rafena adviser, how's it going?'... What is this, a scam?" / "I ordered CBD oil. I expected a package. Not a friend." / "Three weeks she's been checking in on me. She remembered my daughter moved apartments. I didn't remember telling her." / "I don't talk like this with my wife." / Wife (outside the car): "I heard that!" / "...And ask her how she does it."
+**C:** "This is a boxer. He's twelve, and he hates two things: the vacuum, and change." / "So when I started giving him SeniorSpirit from Rafena, he looked at me like I betrayed him." / "Week two, he's waiting by the drawer. Not for me. For the drawer." / "The vacuum went past him yesterday. He opened one eye. And closed it." / "Now he hates two things: the vacuum, and when the bottle runs out."
+**A:** "I've been replying to my work group chat for three hours. In my head. I haven't typed a word." / "So, this. Rafena CBD oil. A few drops, every evening." / "Don't get excited, I still reply to everyone in my head." / "But now I reply in a calm tone." (beat) "Even to Dana." / (phone buzzes, she turns it face down) "Tomorrow."
+
 ## Budget (for Gate B)
-Higgsfield balance 0.53 credits: nothing can be rendered until topped up. Estimate per UGC: first-frame images ~4-8 credits; Hebrew lip-sync test 480p 5 s ~15; final 720p 20 s Seedance 2.5 references ~140-160. Total ~170-190 (under the 250 default ceiling).
+Higgsfield balance 0.53 credits: nothing can be rendered until topped up. Estimate per UGC: first-frame images ~4-8 credits; final 720p 20 s Seedance 2.5 references ~140-160 (no lip-sync test needed in English). Total ~150-170 (under the 250 default ceiling).

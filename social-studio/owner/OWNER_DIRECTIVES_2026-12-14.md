@@ -111,3 +111,6 @@ Evaluated in `social-studio/TECH_STACK.md`: Higgsfield as the hub, fal.ai as bac
 
 ## Every third video is a UGC (Matan, 20 Dec 2026)
 "This is the best flow to create AI UGC's, I would like you to use the same methods on our videos, each 3 video should be a UGC referring to Rafena products, make a product review, service review." Rule in VIDEO_STUDIO.md §1c.
+
+## UGC language (Matan, 20 Dec 2026)
+"The UGC can be in English with Hebrew subtitles." Default for UGC; rule in VIDEO_STUDIO.md §1c.
