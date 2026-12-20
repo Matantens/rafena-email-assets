@@ -8,3 +8,9 @@ One sample per style in IMAGE_STYLES.md, for Matan to approve or reject per styl
 - studio.html: call-out line gap 12 -> 26 px (lines touched the text).
 
 Matan, 20 Dec 2026: kept all eight styles.
+
+## v2 (20 Dec 2026, after Matan: "S8 looks very non natural", "all of them are for one product", "make them less look like AI work")
+- One product per style: S1 edge, S2 cbd-30, S3 relief, S4 guard, S5 dream, S6 cbd-20, S7 seniorspirit, S8 clarity.
+- ChatGPT drew each bottle into the scene from the attached real packshot (prompts_v2.json); find_bottle.py + label_overlay.py laid the real packshot over it with the scene's light and a film finish; studio.py added type only (specs_v2.json). Scenes in v2/, overlays in v2/comp/, finals in v2/final/.
+- S6 box set by hand (526 716 590 941, clip 716-878): the auto match was off on such a small bottle. S7 clipped below the paws (600-1145).
+- ChatGPT's page CSP blocked eval() in some tabs: inline the send code instead.

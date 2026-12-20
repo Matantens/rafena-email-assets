@@ -47,14 +47,14 @@ dd{margin:0}
   <div>
    <img class="logo" src="img/logo-ink.svg" alt="Rafena">
    <h1>Eight styles from your references, made Rafena</h1>
-   <p>Each style takes one principle from the ads in your Social Images folder and turns it into a Rafena idea with the real bottle. One finished sample per style below. All eight approved by Matan on 20 Dec 2026.</p>
+   <p>Each style takes one principle from the ads in your Social Images folder and turns it into a Rafena idea with the real bottle. Version 2: a different product in every image, real places instead of studio sets, and the bottle photographed into each scene. All eight styles approved by Matan on 20 Dec 2026.</p>
   </div>
   <div class="mosaic" id="mosaic"></div>
  </div>
  <div class="rules">
   <div><b>Rotates with stories</b>Facebook and Instagram alternate these styles with the people-and-story scenes. Never the same style on one platform twice in a week.</div>
   <div><b>The product is the idea</b>Swap the logo for another brand and the picture breaks. If it still works, it isn't a Rafena image.</div>
-  <div><b>Real bottle, always</b>Scenes come from ChatGPT with an empty spot; the real packshot is composited in. Hebrew is typeset, never generated.</div>
+  <div><b>Real bottle, real photo</b>ChatGPT draws the bottle into the scene from the real packshot, so light and shadow belong to the photo; then the real label is laid exactly over it, with film grain on top. Hebrew is typeset, never generated.</div>
  </div>
 </div></section>
 
@@ -64,7 +64,7 @@ dd{margin:0}
  <h2>All eight are in the rotation</h2>
  <ol>
   <li>Approved by Matan on 20 Dec 2026. From the next daily run, Facebook and Instagram alternate these styles with story scenes.</li>
-  <li>When S1, S2 or S7 come up, the scene is remade to fix the weak point noted on its card before it is posted.</li>
+  <li>Every image uses a different product; the daily run rotates through all twelve.</li>
   <li>Daily posts get their copy from ChatGPT; the headlines here were written for the samples.</li>
  </ol>
 </div></section>
@@ -72,14 +72,14 @@ dd{margin:0}
 <script>
 {
 const S=[
- {id:'S1',f:'S1-giant',name:'Giant bottle in a real Israeli place',idea:'A three-storey Rafena bottle stands in the middle of Rothschild Boulevard. Tel Avivians stop, film it and point.',ref:'Snickers bar taped to a skyscraper; the giant serum bottle',head:'קשה לפספס אותו.',prod:'CBD 10%',watch:'Weakest composite of the eight. The bottle sits in front of the scene and needs a real contact shadow on the path and people overlapping its base to feel huge. Next time, ask for people standing in front of the empty spot.'},
- {id:'S2',f:'S2-sand-angel',name:'The bottle plays a familiar object',idea:'The bottle has made a "sand angel" on a Tel Aviv beach. Winter in Israel, seen from above.',ref:'Can making a snow angel; claw machine; holiday ribbons; the sugar dial',head:'שבת. ים. אפס תוכניות.',prod:'CBD 10%, lying flat',watch:'The wing shape came out more like a "U" than wings. A clearer angel print would make the joke instant.'},
- {id:'S3',f:'S3-lunge',name:'A hand breaks the frame',idea:'A woman lunges at the camera for the last bottle: forced-perspective hand, comic urgency.',ref:'Medicube lunge; woman reaching out of a phone',head:'תשאירו לי טיפה!',prod:'Relief',watch:'Strongest energy. Check the hand at full size on every new generation.'},
- {id:'S4',f:'S4-word',name:'Giant word with the bottle',idea:'One huge Hebrew word over the real bottle on a juicy lime set.',ref:'FRESH; FUEL YOUR NATURE',head:'רגע.',prod:'CBD 10%',watch:'In the first render the bottle hid the middle letter, and "רגע" read "רע". Rule now: the bottle never covers a letter.'},
- {id:'S5',f:'S5-tear',name:'Tear-through reveal',idea:'Dark paper (the loaded day) tears open onto a lavender sky. The bottle stands in the opening.',ref:'Can bursting through torn coral paper',head:'הצד השני של היום.',prod:'Dream',watch:'Looks premium. Fits evening and sleep topics best; avoid repeating it weekly.'},
- {id:'S6',f:'S6-basket',name:'An Israeli ritual carries the product',idea:'The Tel Aviv "basket on a rope" between neighbours\u2019 balconies brings the bottle down.',ref:'Two Instagram posts handing a product from one to the other',head:'שכנים טובים משתפים.',prod:'CBD 10%, inside the basket',watch:'Most Israeli and most shareable. The basket\u2019s front wall is pasted back over the bottle so it sits inside.'},
- {id:'S7',f:'S7-boxer',name:'Pet and a giant bottle, from above',idea:'The old boxer from the Old Dog reel sleeps curled up next to a giant Pawsitive bottle.',ref:'Woman lying beside a giant bottle, top-down',head:'הוא בחר צד.',prod:'Pawsitive',watch:'The dog is beside the bottle rather than hugging it. A second generation could curl him around it.'},
- {id:'S8',f:'S8-anatomy',name:'What\u2019s inside (call-outs)',idea:'The bottle on a lavender plinth under an olive-branch shadow, with thin call-outs to approved facts only.',ref:'k89 bottle with ingredient call-outs',head:'מה יש בפנים?',prod:'CBD 10%',watch:'Best for LinkedIn and Pinterest. Only approved facts: full spectrum, 1,000 mg in 10 ml, lab certificate per batch, personal adviser.'}
+ {id:'S1',f:'S1-giant-v2',name:'Giant bottle in a real Israeli place',idea:'A three-storey Rafena bottle stands in the middle of Rothschild Boulevard. Tel Avivians stop, film it and point.',ref:'Snickers bar taped to a skyscraper; the giant serum bottle',head:'קשה לפספס אותו.',prod:'Edge 30% + 8% CBG',watch:'Now photographed into the street with its own shadow. Keep people in the foreground so the scale reads.'},
+ {id:'S2',f:'S2-sand-angel-v2',name:'The bottle plays a familiar object',idea:'The bottle has made a "sand angel" on a Tel Aviv beach. Winter in Israel, seen from above.',ref:'Can making a snow angel; claw machine; holiday ribbons; the sugar dial',head:'שבת. ים. אפס תוכניות.',prod:'CBD 30%, lying in the sand',watch:'The wings read clearly now. Other objects for this style: claw machine, gift ribbons, a dial from stressed to calm.'},
+ {id:'S3',f:'S3-lunge-v2',name:'A hand breaks the frame',idea:'A woman lunges at the camera for the last bottle: forced-perspective hand, comic urgency.',ref:'Medicube lunge; woman reaching out of a phone',head:'תשאירו לי טיפה!',prod:'Relief 24% + 3% CBC',watch:'Strongest energy. Check the hand at full size on every new generation.'},
+ {id:'S4',f:'S4-word-v2',name:'Giant word with the bottle',idea:'One huge Hebrew word above the real bottle on a juicy lemon-and-lime set.',ref:'FRESH; FUEL YOUR NATURE',head:'רגע.',prod:'Guard 14% + 6% CBG (yellow label, lemons)',watch:'The bottle never covers a letter: an early test read "רע" instead of "רגע".'},
+ {id:'S5',f:'S5-tear-v2',name:'Tear-through reveal',idea:'Dark paper (the loaded day) tears open onto a sunset sky. The bottle stands in the opening.',ref:'Can bursting through torn coral paper',head:'הצד השני של היום.',prod:'Dream 10% + 8% CBN',watch:'Fits evening and sleep topics best; avoid repeating it weekly.'},
+ {id:'S6',f:'S6-basket-v2',name:'An Israeli ritual carries the product',idea:'The Tel Aviv "basket on a rope" between neighbours\u2019 balconies brings the bottle down.',ref:'Two Instagram posts handing a product from one to the other',head:'שכנים טובים משתפים.',prod:'CBD 20%, inside the basket',watch:'Most Israeli and most shareable. The bottle is small here, so the label is checked at full size.'},
+ {id:'S7',f:'S7-boxer-v2',name:'Pet and a giant bottle, from above',idea:'The old boxer from the Old Dog reel sleeps hugging a giant SeniorSpirit bottle like a pillow.',ref:'Woman lying beside a giant bottle, top-down',head:'הוא בחר צד.',prod:'SeniorSpirit 18% + 3% CBGa (for older pets)',watch:'The paws cover the top of the bottle, so the real label is laid only on the part we see.'},
+ {id:'S8',f:'S8-anatomy-v2',name:'What\u2019s inside (call-outs)',idea:'The bottle on a Jerusalem-stone windowsill in morning sun, with a glass of water and thin call-outs to approved facts. Replaces the studio plinth you found unnatural.',ref:'k89 bottle with ingredient call-outs',head:'מה יש בפנים?',prod:'Clarity 18% + 6% CBGa',watch:'Best for LinkedIn and Pinterest. Facts per product from products.json only: here full spectrum, 2,400 mg, lab certificate per batch, personal adviser.'}
 ];
 const e=s=>String(s).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
 document.getElementById('mosaic').innerHTML=S.map(s=>`<a href="#${s.id}"><img src="img/${s.f}.jpg" alt="${e(s.id)} sample"></a>`).join('');

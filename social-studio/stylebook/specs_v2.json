@@ -1,0 +1,115 @@
+[
+ {
+  "id": "S1-giant",
+  "platform": "ig",
+  "layout": "hero-top",
+  "scene": "stylebook/v2/comp/S1.jpg",
+  "logoPos": "tl",
+  "headline": "קשה לפספס אותו.",
+  "textW": 0.62,
+  "headSize": 0.064,
+  "textPos": "left",
+  "textTop": 0.04
+ },
+ {
+  "id": "S2-sand-angel",
+  "platform": "ig",
+  "layout": "hero-top",
+  "scene": "stylebook/v2/comp/S2.jpg",
+  "logoPos": "tl",
+  "headline": "שבת. ים.\nאפס תוכניות.",
+  "textW": 0.55,
+  "headSize": 0.08
+ },
+ {
+  "id": "S3-lunge",
+  "platform": "ig",
+  "layout": "hero-top",
+  "scene": "stylebook/v2/comp/S3.jpg",
+  "logoPos": "tl",
+  "headline": "תשאירו לי טיפה!",
+  "textW": 0.42,
+  "headSize": 0.08
+ },
+ {
+  "id": "S4-word",
+  "platform": "ig",
+  "layout": "word-behind",
+  "scene": "stylebook/v2/comp/S4.jpg",
+  "logoPos": "tl",
+  "bigword": "רגע.",
+  "wordTop": 0.07,
+  "wordMaxH": 0.22,
+  "wordColor": "ink"
+ },
+ {
+  "id": "S5-tear",
+  "platform": "ig",
+  "layout": "hero-top",
+  "scene": "stylebook/v2/comp/S5.jpg",
+  "logoPos": "tl",
+  "textTone": "ivory",
+  "headline": "הצד השני\nשל היום.",
+  "textW": 0.5,
+  "headSize": 0.085
+ },
+ {
+  "id": "S6-basket",
+  "platform": "ig",
+  "layout": "hero-top",
+  "scene": "stylebook/v2/comp/S6.jpg",
+  "logoPos": "tl",
+  "headline": "שכנים טובים משתפים.",
+  "textW": 0.75,
+  "headSize": 0.062
+ },
+ {
+  "id": "S7-boxer",
+  "platform": "ig",
+  "layout": "hero-top",
+  "scene": "stylebook/v2/comp/S7.jpg",
+  "logoPos": "tr",
+  "textPos": "left",
+  "headline": "הוא בחר צד.",
+  "textW": 0.55,
+  "headSize": 0.065
+ },
+ {
+  "id": "S8-anatomy",
+  "platform": "ig",
+  "layout": "callouts",
+  "scene": "stylebook/v2/comp/S8.jpg",
+  "logoPos": "tl",
+  "headline": "מה יש בפנים?",
+  "callouts": [
+   {
+    "title": "פול ספקטרום",
+    "text": "כל רכיבי הצמח",
+    "y": 0.21,
+    "side": "right",
+    "len": 0.1
+   },
+   {
+    "title": "2,400 מ״ג",
+    "text": "CBD ו-CBGa בבקבוק",
+    "y": 0.29,
+    "side": "right",
+    "len": 0.1
+   },
+   {
+    "title": "תעודת מעבדה",
+    "text": "לכל אצווה",
+    "y": 0.37,
+    "side": "right",
+    "len": 0.1
+   },
+   {
+    "title": "יועץ אישי",
+    "text": "שמלווה אתכם",
+    "y": 0.45,
+    "side": "right",
+    "len": 0.1
+   }
+  ]
+ }
+]
