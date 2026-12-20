@@ -1,0 +1,7 @@
+# UGC 01 treatment
+- **Format:** a real pet-owner TikTok. One phone, propped on a kitchen chair, never moves. Jump cuts only, like a person who filmed it in two goes. The viewer must believe it was filmed at home in ten minutes.
+- **What the audience believes and when it changes:** 0-3 s "a woman complaining about her stubborn old dog" (relatable, every dog owner); 3-8 s the product appears as the cause of a betrayal (comedy, not pitch); 8-13 s the dog now wants the bottle (the turn); 13-18 s the visual proof: the vacuum, his old enemy, gets one eye (the laugh); 18-22 s callback, the bottle is the new thing he "hates" to lose (payoff = product).
+- **Camera:** fixed, slightly high, iPhone-8 look: soft, a bit noisy, auto exposure; no camera moves, no cinematic depth of field. The insert (dog by the drawer) is the only other angle, handheld, phone height of a person standing.
+- **Light and palette:** warm ceiling light + cool window spill, uneven. Lavender hoodie, beige tiles, white cabinets; the SeniorSpirit label's lime green is the one bright accent.
+- **Sound:** her voice close to the phone mic with kitchen room tone (fridge hum), a faint clock; the robot vacuum's motor rising and falling as it passes; the dog's long sigh at the end. No music. Subtitles: Rubik 600, white with a soft shadow, lower third, moved per line so they never cover the bottle, her mouth or the dog's eye.
+- **Performance reference:** a real TikTok of a pet owner talking to camera on the floor with their dog (movement and rhythm only; new person, new dog, new kitchen).

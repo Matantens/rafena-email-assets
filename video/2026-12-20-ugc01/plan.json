@@ -1,0 +1,94 @@
+{
+ "ad": "2026-12-20-ugc01",
+ "length_s": 22,
+ "references": {
+  "first_frame": "video/2026-12-20-ugc01/frames/first-frame-v1.png (ChatGPT, older-phone JSON prompt with avoid-list, real SeniorSpirit packshot attached; locked v1, 20 Dec)",
+  "motion_reference": {
+   "pick": "https://www.tiktok.com/@goldenchilidog/video/7308740389358456110",
+   "why": "woman sitting with her dog beside her, fixed phone, talking to camera with dry asides: the rhythm and framing of our script",
+   "backups": [
+    "https://www.tiktok.com/@littlebearlumi/video/7308756267537927466",
+    "https://www.tiktok.com/@whata_bout_winston/video/7241269214428859690"
+   ],
+   "use": "movement, framing and delivery rhythm only; new person, new dog, new room"
+  },
+  "product": "social-studio/products/seniorspirit-18-3cbga-bottle.png",
+  "characters": [
+   "video-studio/knowledge/characters/dana.md",
+   "video-studio/knowledge/characters/boxer.md"
+  ]
+ },
+ "shots": [
+  {
+   "id": "G1",
+   "tier": "A",
+   "t": "0.0-8.5",
+   "purpose": "hook + product enters as the 'betrayal'",
+   "method": "Seedance 2.5 references, start frame = first frame, video ref = TikTok, native English voice",
+   "res": "720p",
+   "seconds": 8.5,
+   "credits_est": 60,
+   "risks": [
+    "label drift when she lifts the bottle -> composite the real packshot on the frames where it is readable",
+    "dog face drift"
+   ],
+   "accept": [
+    "same woman and dog as first frame",
+    "every word of the line correct (whisper check)",
+    "hand holds the bottle naturally",
+    "no mobility cues from the dog"
+   ]
+  },
+  {
+   "id": "G2",
+   "tier": "A",
+   "t": "8.5-22.0",
+   "purpose": "turn + vacuum gag + callback payoff",
+   "method": "Seedance 2.5 references, start frame = a G1 frame, same refs; one continuous take (jump cut at the start)",
+   "res": "720p",
+   "seconds": 13.5,
+   "credits_est": 95,
+   "risks": [
+    "vacuum path physics",
+    "eye-open beat timing",
+    "length near the model limit -> fallback: split at 18.0"
+   ],
+   "accept": [
+    "vacuum passes behind the dog",
+    "dog opens ONE eye and closes it",
+    "last line exact",
+    "audible sigh"
+   ]
+  },
+  {
+   "id": "I1",
+   "tier": "C",
+   "t": "11.0-13.0 (over G2's audio)",
+   "purpose": "the dog waiting by the drawer",
+   "method": "Kling 3.0 image-to-video from a ChatGPT still of the same boxer, no audio",
+   "res": "720p",
+   "seconds": 3,
+   "credits_est": 10,
+   "alternatives_checked": "a still with a slow push-in would also work; try Kling first, fall back to the still"
+  }
+ ],
+ "post": [
+  "real-packshot composite where the label is readable",
+  "Hebrew subtitles (vstudio.py, libass)",
+  "logo top, AI label top-right",
+  "loudnorm",
+  "whisper transcript vs script"
+ ],
+ "budget": {
+  "ceiling": 250,
+  "estimate": 170,
+  "first_frames": 4,
+  "buffer": 40
+ },
+ "gate_b": "G1 rendered at full quality with sound and the subtitle treatment = the real motion test Matan sees; budget for G2 + I1 with it.",
+ "predictions": {
+  "attempts": "G1 1-2, G2 2, I1 1",
+  "quality": "realistic UGC; risk = dog consistency",
+  "time": "2-3 h after top-up"
+ }
+}
