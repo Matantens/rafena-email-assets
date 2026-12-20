@@ -85,6 +85,7 @@ Send the animatic MP4, the shot plan, the credit budget for this ad (default cei
 > **Rule added 15 Dec 2026 (Matan):** what Matan reviews is always moving footage. A still-image animatic is an internal tool only and is never shown or sent as a version of the ad. Gate B shows real motion test shots (hero shots rendered at full quality, with in-sync sound and the proposed type treatment), plus the budget for the rest.
 
 ## §1b AI UGC craft (from Maxximalist's "Ultra-Realistic AI Videos" workflow, 20 Dec 2026)
+Full breakdown, prompt template structure and transcript: `video-studio/knowledge/references/ugc_workflow_maxximalist.md`.
 - The first frame decides most of the result: make it look like a real phone photo (slightly soft, imperfect light, real skin, ordinary room), not a polished render.
 - Sound must match the room: bathroom echo, street wind and cars, kitchen hum. Native model audio or foley recorded to the space, never a clean studio voice over a noisy scene.
 - Use a real phone video as a **motion/framing reference only** (Seedance 2.5 video reference on Higgsfield), never its person, face, voice or exact performance.
