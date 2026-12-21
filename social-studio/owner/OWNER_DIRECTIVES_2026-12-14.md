@@ -117,3 +117,6 @@ Evaluated in `social-studio/TECH_STACK.md`: Higgsfield as the hub, fal.ai as bac
 
 ## UGC structure (Matan, 21 Dec 2026)
 Rated UGC 01 take 1 "4 out of 10": no hook, no condition named, no "what I already tried", no solution beat, no "after 4 weeks everything got better", product and company last. Kitchen was the wrong setting (use another room or outdoors). The presenter must be more attractive; handheld phone, natural. New character with a different dog breed to be approved first. Rule in VIDEO_STUDIO.md §1c.
+
+## Video text (Matan, 21 Dec 2026)
+Remove the burned-in "נוצר בעזרת AI" tag from videos; subtitles bigger and centred. Disclosure moves to the platform AI flag (VIDEO_STUDIO.md §5).

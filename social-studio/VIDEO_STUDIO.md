@@ -104,6 +104,7 @@ Matan: "This is the best flow to create AI UGC's, I would like you to use the sa
   5. **Proof over time:** "I've tried it, and after 4 weeks everything got better."
   6. **The product and the company** (name, product, Rafena) to close.
   Note the platform risk of condition/effect claims in each post's `why` (Meta paid ads likely to reject; organic is safer).
+- **Subtitles (Matan, 21 Dec 2026):** bigger (Rubik ~72 px at 1080 wide) and centred horizontally; move a line up or down per shot so it never covers a face, the dog or the bottle.
 - **Look:** she holds the phone herself (handheld selfie framing, natural arm-length movement), never a propped phone. Setting: not a kitchen; a living room, bedroom, balcony or outdoors (park, beach, street). The presenter is an attractive, likeable woman; creativity is the playground.
 - **Script tone:** an honest, funny confession or a suspicious-then-won-over story, not a sales pitch. The product or the service must be the reason the story exists. Facts in speech only from the approved list; specs (45 days, mg) go in the end caption, not the dialogue.
 - **Language (Matan, 20 Dec 2026): UGC may be spoken in English with Hebrew subtitles.** This is the default for UGC: natural American/Israeli-accented English, Seedance native voice, Hebrew subtitles timed per line (designed type, never over the product or the face). No Hebrew lip-sync test needed. In English speech "CBD oil" is fine; subtitles use "שמן סיבידי".
@@ -137,7 +138,7 @@ Aim for the highest ad quality at the lowest justified cost. Never trade away or
 - No real people: no face swaps, no cloned voices, no likeness of a real creator or public figure.
 - **AI UGC videos are allowed (Matan, 20 Dec 2026).** A realistic AI person may talk to camera about a Rafena product in a UGC style. Guardrails: the AI label stays on the video (Meta/TikTok also require it for realistic AI people); no star ratings, "verified buyer" or review-site framing; no named "real customer" claims; effect claims only within the 14 Dec claims rule (calming, relaxation, everyday stress; never cure/treat/disease); note the paid-ads risk in `why`. Outside video UGC, invented written testimonials and reviews stay banned.
 - "המידע אינו ייעוץ רפואי" in the post caption when health is touched.
-- The AI label "נוצר בעזרת AI" goes on every video that uses AI.
+- **AI label (Matan, 21 Dec 2026): no burned-in "נוצר בעזרת AI" text on the video.** Disclose through the platform instead: set the post's AI-generated flag (`isAiGenerated` / Meta "AI info", TikTok "AI-generated content") when it is published. Note it in the post's `checks`.
 - **Claims (Matan, 14 Dec 2026):** effect claims (e.g. calming, relaxation, everyday stress) are **allowed in any video**. Note the platform risk (Meta/TikTok restrictions on CBD health claims, especially in paid ads) in the post's `why`. "Honest limitations" stays a strong creative route, and a true fact (lab certificate per batch, full-spectrum, personal guide, 45 days of support, advisers with 90+ hours of training, 3,200+ customers guided) still makes the best payoff.
 - **TikTok and YouTube:** brand-trust content only. No product, no CBD/oil/המפ words.
 
