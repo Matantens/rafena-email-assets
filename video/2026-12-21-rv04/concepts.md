@@ -1,0 +1,23 @@
+# Review video 04 — concepts (21 Dec 2026, production flow v5)
+
+**Slot:** video 4 in the cycle (UGC 01 Bamba was video 3; next AI UGC is video 6, a service review). v5 makes every video a review video, so this one is a **product review** in a format other than the Noa to-camera UGC.
+**Product rotation:** UGC 01 was SeniorSpirit (pets). Today: a human product, **DREAM 10% + 8% CBN** (Nature-Pharm, 10 ml, 1800 mg) — fits today's Israeli moment.
+**Israeli moment (trends/2026-12-21):** 21 Dec is the winter solstice, "הלילה הארוך בשנה"; end-of-year summaries ("מה למדתי ב-2026"); "תראו לי תעודה" source-checking memes; sun after a rainy week.
+**Human insight:** At 3 a.m. everybody is alone with the same ritual: phone, sigh, fridge, phone. Nobody admits how many nights end like that — but the people (and pets) you live with know exactly.
+**Limits:** 20–30 s, <150 Higgsfield credits all attempts included (~18–20 s of Seedance 720p max), Fredoka subtitles with ראפנא in coral, six beats (hook, condition, tried, solution, after 4 weeks, product + company), English speech + Hebrew subtitles (Hebrew lip-sync still untested).
+
+## A. "Night Shift" — Bamba reviews Noa's DREAM (talking dog, recurring cast)
+Premise: Bamba, Noa's 11-year-old golden retriever (locked cast), reviews the oil his owner started taking — deadpan, to camera, in the dark bedroom. Hook: "Tonight is the longest night of the year. In this house, every night used to be." Condition: 3 a.m., phone, sigh, fridge, phone. Tried: chamomile, a podcast of rain sounds, "counting... me". Solution: "Then her Rafena adviser suggested DREAM. CBD with CBN, a few drops before bed." Proof: "Four weeks later she sleeps till the alarm." Twist: "Do you know what that means for me? …No more three a.m. cheese." End: real DREAM packshot, "ראפנא. לילה שלם. (לפחות לאחד מאיתנו.)"
+Mechanism: talking animal played straight (the Old Dog format Matan liked, 17 Dec) + a payoff the viewer doesn't expect (the dog is the loser of the happy ending). Product is the solution; the adviser is mentioned. Render: 3 shots (dog close in dark bedroom; nightstand with closed bottle and Noa asleep; dog by closed fridge) ≈ 18 s ≈ 126 cr.
+
+## B. "Show Me the Certificate" — the inspector
+Premise: Avi, 55, a garage owner who trusts nobody, reviews CBD oil the way he inspects a used car: holds the bottle to the light, taps the glass, sniffs, "Where's the test?" Scans the QR on the box — the batch lab certificate opens — reads it with his glasses on his forehead. Hook: "I don't trust anything. Not my mechanic — and I AM the mechanic." Condition: he can't switch off, yells at the Waze voice. Tried: "Supplements from a guy on Facebook. No paper." Solution: Rafena CBD 10%, certificate for every batch. Proof: "Four weeks. Waze and I are talking again." End: "ראפנא. תעודה לכל אצווה."
+Mechanism: expert genre transfer (used-car inspection) + the "תראו לי תעודה" trend. Product truth (lab certificate per batch) is the joke. Render: 3 shots in a garage, new character (needs a locked sheet first: extra step). ≈ 18 s ≈ 126 cr + character frames.
+
+## C. "Sleep Wrapped 2026" — year-in-review parody
+Premise: Noa, in bed at night, opens "Your 2026 Wrapped"-style story on her phone — but it's her sleep: "Top artist: the ceiling. Minutes awake at 3 a.m.: 41,760. Most visited place: the fridge. Your 2026 genre: overthinking." She reacts deadpan to camera in English. Last card: "Then, November: DREAM by Rafena" — "4 weeks: you slept through. Top artist: nobody. You were asleep." She is already asleep, phone falls on her face — soft "ouch", lights out.
+Mechanism: format parody of an end-of-year trend; the cards (made in vstudio, cheap) carry the jokes; only 2 Noa shots render. Product is the solution. Render ≈ 12 s ≈ 84 cr (cards are free). Risk: "Wrapped" look must stay generic (no Spotify branding).
+
+## D. "The Restaurant Critic" — Ruti reviews her adviser (service review)
+Premise: Ruti from the 7th floor (locked cast, 63) reviews her Rafena personal adviser in the voice of a pompous food critic: "The service: attentive. The adviser called back. Nobody calls me back. Not my son, not the building committee." Tried: three shops, "a boy with an earring and no answers." Solution: an adviser with 90+ hours of training, 45 days of follow-up. Proof: "Four weeks later, she remembered my granddaughter's name." End: "ראפנא. ליווי אישי, 45 יום."
+Mechanism: genre transfer (food critic) + painfully true insight (nobody calls back). Service review — normally reserved for UGC 6, could swap. Render: 2–3 shots in Ruti's living room, locked character exists. ≈ 18 s ≈ 126 cr.
