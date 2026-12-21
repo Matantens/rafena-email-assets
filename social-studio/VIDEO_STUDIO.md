@@ -4,6 +4,20 @@
 
 > We are not getting better at generating AI videos. We are getting better at making exceptional ads, and using AI to produce them as efficiently as possible.
 
+## §0 PRODUCTION FLOW v5 — Matan, 21 Dec 2026 (overrides anything below that differs)
+After approving the Bamba UGC (21 Dec) Matan set the standard for every video from now on: "create video like that".
+**Limits:** 20-30 s maximum (the story decides inside that range), Rafena fonts (Fredoka subtitles, `captionStyle: "capb"`, ראפנא highlighted), **under 150 Higgsfield credits per video, all attempts included.** At ~7 credits per second of Seedance 2.5 720p, plan at most ~18-20 s of generated footage with room for one retry; anything longer is cut by design, not by re-rendering.
+**The 8 steps:**
+1. **Idea** for a review video (product review or service review; product and character rotate).
+2. **Script** written (six-beat UGC structure: hook, condition, what I tried, solution, after 4 weeks, product + company) and **approved by Matan** before any image or render.
+3. **Main image in ChatGPT (free)**, Matan's Chrome, new chat per image.
+4. **Humanise it:** describe the image as a detailed JSON prompt (older-phone realism + avoid-list, `video-studio/knowledge/references/ugc_workflow_maxximalist.md`), then generate it again in ChatGPT from that JSON.
+5. **Higgsfield** gets the images: **two per shot (first frame and last frame)** of the locked characters, and makes the video with native audio (Seedance 2.5 omni_reference, start_image + end_image, character refs, real packshot ref where the bottle appears). No Higgsfield image generation unless ChatGPT can't be reached.
+6. **Subtitles** in vstudio.py: Fredoka, big, centred, ראפנא in coral, placed per shot off faces/dog/bottle; no burned-in AI tag.
+7. **Internal approval:** Art Director, Copywriter and the Creative team review (independent agents: look, Hebrew copy, script vs transcript, product truth, character continuity, the six beats). Fix before step 8.
+8. **To Rafena Control** for Matan's approval (§10: posts `pending`, FB Reel + Instagram; AI flag set in the platform).
+**Lessons from UGC 01 that apply:** never let the model perform an action the line only mentions (e.g. dripping): state "the bottle stays closed"; give every shot a start frame of the locked character in that setting (prevents hair/coat drift); keep the light the same across shots.
+
 ## The five pillars (all must hold)
 1. **Creativity:** an idea nobody expects.
 2. **Relatability:** a human experience everybody recognises.
@@ -155,7 +169,7 @@ Aim for the highest ad quality at the lowest justified cost. Never trade away or
 - **Editor:** `video-studio/vstudio.py` (spec format is in its header). Hebrew text uses libass + fribidi. Logo at the top, AI label at top-right. Voice and music are mixed, then loudnorm is applied.
 - **Transcription:** faster-whisper `large-v3-turbo` (Hugging Face domains allowed since 14 Dec). Decode audio with ffmpeg to f32 first, because PyAV is incompatible.
 - **Voice:** Talia (`video_learning.json`) is the approved default. Test other voices, such as a deadpan male narrator, on the animatic before using them.
-- **Export:** 1080×1920, under 20 MB for the CDN, **15–40 s** (Matan, 14 Dec 2026); the story decides the length inside that range.
+- **Export:** 1080×1920, under 20 MB for the CDN, **20–30 s** (Matan, 21 Dec 2026; was 15–40 s); the story decides the length inside that range.
 
 ## §9 Fix requests (from Rafena Control) — also referred to as "section 0"
 For posts in `fix_requested`:

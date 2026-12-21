@@ -120,3 +120,6 @@ Rated UGC 01 take 1 "4 out of 10": no hook, no condition named, no "what I alrea
 
 ## Video text (Matan, 21 Dec 2026)
 Remove the burned-in "נוצר בעזרת AI" tag from videos; subtitles bigger and centred. Disclosure moves to the platform AI flag (VIDEO_STUDIO.md §5).
+
+## Production flow v5 (Matan, 21 Dec 2026)
+Bamba UGC approved for FB Reel + Instagram on 21 Dec. "Your task from now on is to create video like that, when the video is 20-30 sec max length, with Rafena fonts. The video creation needs to be under 150 credits." Steps: 1 idea for a review video; 2 script written and approved by Matan; 3 main image in ChatGPT (free); 4 humanise via a JSON prompt, then ChatGPT again; 5 Higgsfield gets the images (first and last frame per character shot) and creates the video and audio; 6 subtitles; 7 Art Director, Copywriter and creative team approve; 8 to Rafena Control for approval. Written into VIDEO_STUDIO.md §0.
