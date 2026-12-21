@@ -19,12 +19,12 @@ Matan: "use the images on the main folder as reference to the different styles y
 ## FACEBOOK & INSTAGRAM = STORY SCENES + BLACK HUMOUR (Matan, 14 Dec 2026)
 For fb/ig follow "STORY DIRECTION" in ART_DIRECTION.md: a scene with characters, a place and a funny situation is the hook; product optional and natural; one punchline or no text; copy in black humour. The "Rafena signature" items 3–5 (petals, bottle hero, still-life surprise) no longer apply to fb/ig. Layouts for fb/ig: `hero-top` with a one-line punchline, or `clean`. When asking ChatGPT for fb/ig copy, ask for "very funny, black-humour, Israeli, a story with escalation and a twist" and give it the scene.
 
-## LINKS = ONLY PAGES THAT ARE LIVE ON www.rafena.com (Matan, 20 Dec 2026)
-The new Rafena site is NOT live yet. Until Matan says it has launched, almost every new-site address returns "page not found" to customers.
-1. **Never link to staging2.rafena.com**, and never treat "it exists on staging2" as proof a link works. Customers cannot reach staging2.
-2. **Check every link on the live site before using it**: fetch it on www.rafena.com and use it only when it returns 200 AND the page is not the "העמוד לא נמצא" page. A 200 that renders the not-found page is a dead link.
-3. **Today the only live pages are** `https://www.rafena.com/` and `https://www.rafena.com/information-hub/`. Everything else — /personal-cbd-guide/, /advisors/, /transparency/, /adviser-program/ and every deep information-hub article — is dead. Use `https://www.rafena.com/information-hub/` as the link for content posts until launch.
-4. Re-check after Matan says the new site is live; then the deep article links become usable again.
+## LINKS = THE NEW SITE IS LIVE (Matan, 21 Dec 2026)
+The new Rafena site launched on 21 Dec 2026 and www.rafena.com now serves it. Deep links work again: /personal-cbd-guide/, /advisors/, /transparency/, /adviser-program/, /cbd-products/humans/, /cbd-products/pets/, /faq/, /about-us/ and the information-hub articles were all checked live on 21 Dec and answer 200 with their real pages.
+1. **Link to the page that actually answers the post.** A post about sleep links to the sleep article, a pets post to the pets article, a guidance post to /adviser-program/ or /advisors/. `https://www.rafena.com/information-hub/` is the fallback when no single page fits, not the default for everything.
+2. **Never link to staging2.rafena.com**, and never treat "it exists on staging2" as proof a link works. Customers cannot reach staging2.
+3. **Still check every link before using it**: fetch it on www.rafena.com and use it only when it returns 200 AND the page is not the "העמוד לא נמצא" page. A 200 that renders the not-found page is a dead link. This check stays — it is what caught the 404s on 20 Dec.
+4. YouTube descriptions link to information-hub articles only, never to a shop or product page (YOUTUBE.md §3).
 
 ## IMAGES = ChatGPT (Matan, 20 Dec 2026, after a run produced plain colour cards)
 Every post image is a generated SCENE, made in ChatGPT in Matan's own Chrome. That is the route, not an option.
@@ -34,7 +34,7 @@ Every post image is a generated SCENE, made in ChatGPT in Matan's own Chrome. Th
 4. **If no scene can be made for fb/ig, save no fb/ig post.** Save what can be made properly, skip the rest, and say at the top of the run summary which posts were skipped and why (no Chrome / no ChatGPT / no Higgsfield credits). Matan would rather have four good posts and a clear warning than seven cards he has to reject.
 
 ## COPY = ChatGPT (Matan, 10 Dec 2026, after rating the post copy "very low quality")
-Captions and image text are written in ChatGPT, not by our team alone. In Matan's Chrome, in your own tab, start a NEW chat for the day's copy and give it: each post's platform, goal, the trend it rides, the linked article's main points, the CTA, the content rules and the approved facts. Ask for 3 caption options per post in spoken, everyday Israeli Hebrew (gender-neutral plural; a strong first line; one idea; at most one proof point — no stacked company-fact lists; no brochure words), plus the image text (headline ≤ 3 lines of < 14 chars). Pick the best, ask for one sharpening pass if needed, and use its words. Change ChatGPT's wording only where a rule forces it (המפ never קנאביס, no medical promises, approved facts only, TikTok never CBD/oil/product, "המידע אינו ייעוץ רפואי." when health is touched), and note in `why` that the copy came from ChatGPT and what was changed. If ChatGPT can't be reached, write the copy yourself to the same standard and say so in `why` and in the summary.
+Captions and image text are written in ChatGPT, not by our team alone. In Matan's Chrome, in your own tab, start a NEW chat for the day's copy and give it: each post's platform, goal, the trend it rides, the linked article's main points, the CTA, the content rules and the approved facts. Ask for 3 caption options per post in spoken, everyday Israeli Hebrew (gender-neutral plural; a strong first line; one idea; at most one proof point — no stacked company-fact lists; no brochure words), plus the image text (headline ≤ 3 lines of < 14 chars). Pick the best, ask for one sharpening pass if needed, and use its words. Change ChatGPT's wording only where a rule forces it (שמן CBD / CBD — never שמן המפ, never קנאביס, no medical promises, approved facts only, TikTok never CBD/oil/product, "המידע אינו ייעוץ רפואי." when health is touched), and note in `why` that the copy came from ChatGPT and what was changed. If ChatGPT can't be reached, write the copy yourself to the same standard and say so in `why` and in the summary.
 
 ## Sources
 - Brand: Rafena 3.0 (staging2.rafena.com + `RAFENA_BRAND_IDENTITY_MASTER.md`). Colours: ink #24223C, ivory #FFF8F0, lavender #E9E2F6 / #CDBFEA, citrus #DDF29A, coral #FF684F (surface/accent only), plum #3B2F66. Fonts: Fredoka (headlines), Rubik (text).
@@ -52,7 +52,7 @@ When two Rafena images sit side by side, people must see they come from the same
 Inspiration: search Pinterest (Matan's Chrome, read only) for trending product photography (set design, surreal product, bold colour still life) and add any strong principle to `creative_dna.json` — never copy an image.
 
 ## Concept range
-Any concept is allowed as long as it connects clearly to CBD / המפ, Rafena's products, or the lifestyle and wellness around them (sleep, calm evenings, morning routines, movement, seasons and holidays, pets' good years, self-care, trust and transparency). Product posts, lifestyle posts and pure brand-world posts should all look like the same brand.
+Any concept is allowed as long as it connects clearly to CBD, Rafena's products, or the lifestyle and wellness around them (sleep, calm evenings, morning routines, movement, seasons and holidays, pets' good years, self-care, trust and transparency). Product posts, lifestyle posts and pure brand-world posts should all look like the same brand.
 Scene prompts must say where the headline goes and keep that area free of faces and important objects; place the product where the scene left an empty, lit spot. Render options: `reflect` (0–0.4) on glossy floors, `textPos: "left"` when the right side is busy, `headSize`/`textW` to keep text off faces.
 
 ## Trends first
@@ -85,7 +85,7 @@ Every post is judged by views, likes, comments, shares and saves (PART C of the 
    - `tt-cover` — 9:16 with TikTok safe zones; NEVER a product, never CBD/oil/המפ words
    - `clean` — no text, logo only (when the picture says it all)
    Hebrew is always typeset by the renderer — never inside the generated photo.
-5. **Review board (look at every rendered JPEG):** score 0–100 — creativity 35, execution 20, brand 15, scroll-stop 15, message 10, type/layout 5. Pass = ≥ 90 overall and creativity ≥ 9/10, plus mandatory: real product untouched and correctly scaled/lit, no AI artefacts, Hebrew correct, compliance (no health claims, המפ not קנאביס, no MoH approval, no invented people/testimonials, no cannabis leaves). Fix and re-render once if it fails; if it still fails, mark the post's `checks.brand=false` and say why in `why`.
+5. **Review board (look at every rendered JPEG):** score 0–100 — creativity 35, execution 20, brand 15, scroll-stop 15, message 10, type/layout 5. Pass = ≥ 90 overall and creativity ≥ 9/10, plus mandatory: real product untouched and correctly scaled/lit, no AI artefacts, Hebrew correct, compliance (no health claims, שמן CBD / CBD — not שמן המפ and not קנאביס, no MoH approval, no invented people/testimonials, no cannabis leaves). Fix and re-render once if it fails; if it still fails, mark the post's `checks.brand=false` and say why in `why`.
 6. **Save:** commit the JPEGs to `social/<date>/<post id>-v<version>.jpg` in this repo, push, wait for the raw URL to answer 200, and store on the post: `imageUrl`, and `studio` = {family, layout, concept, scenePrompt, product, score:{total,creativity}, ref: [reference files used]}.
 
 ## Sizes and safe zones (px)

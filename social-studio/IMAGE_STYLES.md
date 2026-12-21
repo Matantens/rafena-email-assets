@@ -11,7 +11,7 @@ Source: the 19 reference ads in Matan's folder `C:\Users\Admin\Desktop\Social Im
 - Warm hard sun from the upper right, crisp shadows to the lower left, real materials, real-looking people.
 - **Real packshot only** (`products/`), composited by `studio.py`. Scenes are generated with an empty, evenly lit spot for it. No generated bottles or labels.
 - Hebrew is typeset by `studio.py` in Fredoka, at most one short line or two. Logo on top.
-- No cannabis leaves, no medical promises, המפ never קנאביס. TikTok never shows the product.
+- No cannabis leaves, no medical promises. Write שמן CBD / CBD — never שמן המפ and never קנאביס. TikTok never shows the product.
 - Learn the principle from the reference, never copy its execution or reuse its image.
 
 ## The eight styles

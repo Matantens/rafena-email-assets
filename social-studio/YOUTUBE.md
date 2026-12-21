@@ -2,7 +2,7 @@
 
 Every finished Rafena video also goes to YouTube. The YouTube Expert prepares the YouTube version of each video post before it goes to Matan's panel. Matan approves it in Rafena Control like any other post; the publisher uploads it through Buffer (YouTube channel connected in Buffer). Nothing is published without his approval.
 
-Content rules still apply in full: write המפ, never קנאביס; no medical or therapeutic promises, no disease claims, no dosing advice; never imply Ministry of Health approval; approved facts only; "המידע אינו ייעוץ רפואי." in the description when health is touched. YouTube removes content that makes unproven health claims, so these rules matter even more here.
+Content rules still apply in full: write שמן CBD / CBD — never שמן המפ, never קנאביס; no medical or therapeutic promises, no disease claims, no dosing advice; never imply Ministry of Health approval; approved facts only; "המידע אינו ייעוץ רפואי." in the description when health is touched. YouTube removes content that makes unproven health claims, so these rules matter even more here.
 
 ## 0. Format
 - Our 15–40 s vertical (9:16) videos are published as **Shorts** (`type: "short"`). A landscape or > 3 min video is a regular video (`type: "regularVideo"`).

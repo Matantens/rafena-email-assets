@@ -148,7 +148,7 @@ Aim for the highest ad quality at the lowest justified cost. Never trade away or
 - On-screen text never covers a label.
 
 ## §5 Compliance
-- המפ, never קנאביס. In the voice-over say "שמן סיבידי"; on screen "CBD" is fine.
+- Write שמן CBD / CBD. Never שמן המפ, never קנאביס. In the voice-over say "שמן סיבידי"; on screen "CBD" is fine.
 - No real people: no face swaps, no cloned voices, no likeness of a real creator or public figure.
 - **AI UGC videos are allowed (Matan, 20 Dec 2026).** A realistic AI person may talk to camera about a Rafena product in a UGC style. Guardrails: the AI label stays on the video (Meta/TikTok also require it for realistic AI people); no star ratings, "verified buyer" or review-site framing; no named "real customer" claims; effect claims only within the 14 Dec claims rule (calming, relaxation, everyday stress; never cure/treat/disease); note the paid-ads risk in `why`. Outside video UGC, invented written testimonials and reviews stay banned.
 - "המידע אינו ייעוץ רפואי" in the post caption when health is touched.
