@@ -80,16 +80,32 @@ def ts(t):
     return f"{h}:{m:02d}:{s:05.2f}"
 
 
-def ass_text(s):
-    # libass lays every line out with a left-to-right base direction, so Hebrew lines that contain
-    # Latin words (CBD) or end in punctuation come out scrambled. Wrap each line in RLE..PDF so the
-    # whole line is right-to-left, with any English kept in its correct place inside it.
+def ass_text(s, hl=None):
+    # *word* marks a highlighted word (brand colour), e.g. *ראפנא*.
+    # libass restarts bidi at every override tag and lays the pieces out left to right, so a highlighted
+    # Hebrew line is split into pieces (plain / highlighted), the pieces are emitted in reverse order,
+    # and each piece is wrapped in RLE..PDF so its own words stay right-to-left (verified 21 Dec 2026).
+    import re
     lines = str(s).replace("\\", "").replace("{", "(").replace("}", ")").split("\n")
-    return "\\N".join("\u202b" + ln + "\u202c" for ln in lines)
+    out = []
+    for ln in lines:
+        if not (hl and "*" in ln):
+            out.append("\u202b" + ln.replace("*", "") + "\u202c")
+            continue
+        pieces = [(k % 2 == 1, t) for k, t in enumerate(ln.split("*")) if t]
+        txt = ""
+        # spaces at piece edges are dropped by libass: make them no-break spaces
+        pieces = [(h, re.sub(r"^ +", "\u00a0", re.sub(r" +$", "\u00a0", t))) for h, t in pieces]
+        for is_hl, t in reversed(pieces):
+            col = hl if is_hl else IVORY
+            txt += "{\\c" + col + "}" + "\u202b" + t + "\u202c"
+        out.append(txt + "{\\c" + IVORY + "}")
+    return "\\N".join(out)
 
 
 # ASS colours are &HAABBGGRR
 INK, IVORY, CITRUS, CORAL, LAV = "&H003C2224", "&H00F0F8FF", "&H009AF2DD", "&H004F68FF", "&H00F6E2E9"
+HILITE = {"coral": CORAL, "citrus": CITRUS, "lavender": LAV}
 STYLES = {
     #        font, size, primary, outline/box colour, borderstyle, outline, shadow, default pos
     "hook": ("Fredoka", 104, INK, CITRUS, 3, 22, 0, "top"),
@@ -98,6 +114,7 @@ STYLES = {
     "cta":  ("Fredoka", 84, INK, CITRUS, 3, 24, 0, "middle"),
     "note": ("Rubik", 40, IVORY, INK, 3, 10, 0, "lower"),
     "cap":  ("Rubik", 58, IVORY, INK, 1, 6, 2, "lower"),
+    "capb": ("Fredoka", 92, IVORY, INK, 1, 7, 3, "lower"),   # brand subtitles (Matan, 21 Dec 2026): Fredoka, big, centred
 }
 POS_Y = {"top": 380, "middle": 860, "lower": 1300}
 
@@ -126,7 +143,10 @@ def build_ass(spec, starts, path):
     for c in spec.get("captions") or []:
         cx, cy = int(c.get("x", W // 2 - 30)), int(c.get("y", 1360))  # optional per-caption position (keep clear of faces/products)
         fs = f"\\fs{int(c['size'])}" if c.get("size") else ""
-        ev.append(f"Dialogue: 2,{ts(c['start'])},{ts(c['end'])},cap,,0,0,0,,{{\\an5\\pos({cx},{cy}){fs}\\fad(80,60)}}{ass_text(c['text'])}")
+        cst = spec.get("captionStyle", "cap")
+        anim = r"\fscx82\fscy82\t(0,110,\fscx104\fscy104)\t(110,190,\fscx100\fscy100)\fad(60,80)" if cst == "capb" else r"\fad(80,60)"
+        hl = HILITE.get(spec.get("highlightColor", "coral"), CORAL)
+        ev.append(f"Dialogue: 2,{ts(c['start'])},{ts(c['end'])},{cst},,0,0,0,,{{\\an5\\pos({cx},{cy}){fs}{anim}}}{ass_text(c['text'], hl)}")
     if spec.get("label"):
         total = starts[-1] + spec["shots"][-1]["seconds"]
         # bottom-right corner of the safe zone, so the disclosure never sits on the product label
