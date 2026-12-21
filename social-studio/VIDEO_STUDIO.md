@@ -96,7 +96,16 @@ Full breakdown, prompt template structure and transcript: `video-studio/knowledg
 Matan: "This is the best flow to create AI UGC's, I would like you to use the same methods on our videos, each 3 video should be a UGC referring to Rafena products, make a product review, service review."
 - **Cadence:** of every three finished videos, one is an AI UGC (videos 3, 6, 9…; count finished videos in `videoPipeline`). Alternate the two types: **product review** (a person reviewing a specific Rafena product, a different product each time) and **service review** (the personal adviser, 45 days of support, guidance, delivery, lab certificate).
 - **Method = §1b in full:** a real TikTok UGC clip as the motion/performance reference (new invented person, never the creator's face or voice); first frame built with a JSON-style prompt in Nano Banana Pro or a Seedance 2.5 frame, made to look like an older phone photo; the six-part prompt (format & references, body language, exact dialogue, voice & emotion, product interaction, timing/camera/restrictions); Seedance 2.5 references mode, 9:16, 720p; sound that matches the room. Breakdown: `video-studio/knowledge/references/ugc_workflow_maxximalist.md`.
-- **Script shape:** an honest, funny confession or a suspicious-then-won-over story, not a sales pitch. The product or the service must be the reason the story exists. Facts in speech only from the approved list; specs (45 days, mg) go in the end caption, not the dialogue.
+- **UGC structure (Matan, 21 Dec 2026, after rating UGC 01 take 1 "4 out of 10"). Every UGC follows these six beats in order:**
+  1. **Hook** in the first 1-2 s (a line or moment that stops the scroll).
+  2. **The condition:** name the problem (e.g. anxiety, pain, joints, old age, restlessness).
+  3. **What I've already tried** (and why it didn't work).
+  4. **Here is the solution:** the Rafena product enters.
+  5. **Proof over time:** "I've tried it, and after 4 weeks everything got better."
+  6. **The product and the company** (name, product, Rafena) to close.
+  Note the platform risk of condition/effect claims in each post's `why` (Meta paid ads likely to reject; organic is safer).
+- **Look:** she holds the phone herself (handheld selfie framing, natural arm-length movement), never a propped phone. Setting: not a kitchen; a living room, bedroom, balcony or outdoors (park, beach, street). The presenter is an attractive, likeable woman; creativity is the playground.
+- **Script tone:** an honest, funny confession or a suspicious-then-won-over story, not a sales pitch. The product or the service must be the reason the story exists. Facts in speech only from the approved list; specs (45 days, mg) go in the end caption, not the dialogue.
 - **Language (Matan, 20 Dec 2026): UGC may be spoken in English with Hebrew subtitles.** This is the default for UGC: natural American/Israeli-accented English, Seedance native voice, Hebrew subtitles timed per line (designed type, never over the product or the face). No Hebrew lip-sync test needed. In English speech "CBD oil" is fine; subtitles use "שמן סיבידי".
 - Gates A and B still apply. The AI label stays.
 

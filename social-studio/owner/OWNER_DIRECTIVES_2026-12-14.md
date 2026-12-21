@@ -114,3 +114,6 @@ Evaluated in `social-studio/TECH_STACK.md`: Higgsfield as the hub, fal.ai as bac
 
 ## UGC language (Matan, 20 Dec 2026)
 "The UGC can be in English with Hebrew subtitles." Default for UGC; rule in VIDEO_STUDIO.md §1c.
+
+## UGC structure (Matan, 21 Dec 2026)
+Rated UGC 01 take 1 "4 out of 10": no hook, no condition named, no "what I already tried", no solution beat, no "after 4 weeks everything got better", product and company last. Kitchen was the wrong setting (use another room or outdoors). The presenter must be more attractive; handheld phone, natural. New character with a different dog breed to be approved first. Rule in VIDEO_STUDIO.md §1c.
