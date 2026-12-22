@@ -1,0 +1,4 @@
+whisper large-v3-turbo, per shot (offsets: S2 +8.04 s, S3 +14.08 s)
+S1: I've@0.00 failed@0.78 400@1.02 cars,@1.38 two@2.28 husbands,@2.44 and@3.12 my@3.56 brother's@3.70 falaville.@4.06 3@5.24 a.m.@5.72 I@6.06 hear@6.16 knocking,@6.32 not@7.00 the@7.42 engine.@7.56
+S2: Facebook@0.00 pills?@0.30 Nobody@0.78 to@1.12 ask.@1.30 Rejected.@1.70 This@2.38 one?@2.68 An@3.12 advisor.@3.66 Answered@4.36 all@4.86 40@5.10 questions.@5.42
+S3: Four@0.00 weeks@0.72 of@0.90 dream.@1.06 No@1.54 knocking.@1.66 The@2.22 falafel?@2.28 Retest.@2.80 Rafina?@3.76 Passed.@4.44
