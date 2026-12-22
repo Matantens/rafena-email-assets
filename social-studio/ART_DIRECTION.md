@@ -31,6 +31,21 @@ spot on <surface> where a small bottle would naturally stand." Never let ChatGPT
 No text, no letters, no numbers, no logos, no brands, no readable packaging anywhere in the image.
 ```
 
+### One fresh ChatGPT chat per scene — never reuse a chat (22 Dec 2026)
+
+ChatGPT chains context. Asked for a second scene inside the same conversation, it keeps the
+previous image's room, cast and lighting and quietly ignores the new WHERE — on 22 Dec a kitchen
+prompt came back as the previous office table, and a grocery prompt came back as the same office
+again. The headline then no longer matches the frame.
+
+**Open a new chat (navigate to https://chatgpt.com/) before every single scene.** One chat, one
+image. After the image arrives, check the frame against the WHO and WHERE you asked for before
+writing the headline. If ChatGPT drifted:
+1. If the scene it produced is good on its own, write the headline to fit **what is actually in
+   the frame** — never ship a headline that describes something not visible.
+2. If the scene is unusable, open another new chat and ask again. Never retry inside the chat
+   that drifted.
+
 ### The people
 Real Israelis, ages 19–70, a different mix every day: families, couples, flatmates, colleagues,
 grandparents, people alone. Ordinary bodies, ordinary clothes, ordinary homes and streets.
