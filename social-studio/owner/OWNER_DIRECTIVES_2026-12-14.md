@@ -130,3 +130,6 @@ Approved RV04 "עבר טסט" (DREAM review) and said:
 - "No certificates needed on any of the videos." No lab certificates on screen or as the story's device.
 - "For now use English characters with Hebrew subtitles." Every video: English speech, Hebrew subtitles.
 - Answered the RV04 open questions: script and the new character Shiri approved; "רק בראפנא" approved for DREAM.
+
+## Educational videos (Matan, 22 Dec 2026)
+Supplied 10 ready-made 30 s educational videos (site features: CBD Compass, shopping by need, product page, lab reports, guidance, subscriptions, wallet, personal account, knowledge centre, search), now in `social/edu/`. "Upload them on a daily base ... each day 2 videos on each of the platforms, no need to approve." Chose Facebook + Instagram only (they show CBD and products, so TikTok/YouTube keep the brand-trust rule). Scheduled as approved posts `posts/<date>-edu1|edu2-fb|ig`, 23, 24, 27, 28, 29 Dec at 10:00 and 16:00.
