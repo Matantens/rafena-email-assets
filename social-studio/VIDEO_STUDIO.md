@@ -16,6 +16,7 @@ After approving the Bamba UGC (21 Dec) Matan set the standard for every video fr
 6. **Subtitles** in vstudio.py: Fredoka, big, centred, ראפנא in coral, placed per shot off faces/dog/bottle; no burned-in AI tag.
 7. **Internal approval:** Art Director, Copywriter and the Creative team review (independent agents: look, Hebrew copy, script vs transcript, product truth, character continuity, the six beats). Fix before step 8.
 8. **To Rafena Control** for Matan's approval (§10: posts `pending`, FB Reel + Instagram; AI flag set in the platform).
+**Update 22 Dec 2026 (Matan):** everything is automated: step 2 no longer waits for Matan (the fresh Challenger, min 85, is the gate) and the run continues through step 8 in one pass; Gates A and B below are retired. No lab certificates on any video. For now every video uses English-speaking characters with Hebrew subtitles.
 **Lessons from UGC 01 that apply:** never let the model perform an action the line only mentions (e.g. dripping): state "the bottle stays closed"; give every shot a start frame of the locked character in that setting (prevents hair/coat drift); keep the light the same across shots.
 
 ## The five pillars (all must hold)

@@ -123,3 +123,10 @@ Remove the burned-in "נוצר בעזרת AI" tag from videos; subtitles bigger 
 
 ## Production flow v5 (Matan, 21 Dec 2026)
 Bamba UGC approved for FB Reel + Instagram on 21 Dec. "Your task from now on is to create video like that, when the video is 20-30 sec max length, with Rafena fonts. The video creation needs to be under 150 credits." Steps: 1 idea for a review video; 2 script written and approved by Matan; 3 main image in ChatGPT (free); 4 humanise via a JSON prompt, then ChatGPT again; 5 Higgsfield gets the images (first and last frame per character shot) and creates the video and audio; 6 subtitles; 7 Art Director, Copywriter and creative team approve; 8 to Rafena Control for approval. Written into VIDEO_STUDIO.md §0.
+
+## Fully automated, no certificates, English characters (Matan, 22 Dec 2026)
+Approved RV04 "עבר טסט" (DREAM review) and said:
+- "Next time, do not wait for my approval, everything should be automated." No script gate: the daily run goes from idea to finished video in one pass. The independent Challenger (min 85) and the internal reviewers are the gates; Matan's only approval is the finished post in Rafena Control (`pending`). We still never publish to a network ourselves.
+- "No certificates needed on any of the videos." No lab certificates on screen or as the story's device.
+- "For now use English characters with Hebrew subtitles." Every video: English speech, Hebrew subtitles.
+- Answered the RV04 open questions: script and the new character Shiri approved; "רק בראפנא" approved for DREAM.
