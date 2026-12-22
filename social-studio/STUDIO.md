@@ -26,12 +26,14 @@ The new Rafena site launched on 21 Dec 2026 and www.rafena.com now serves it. De
 3. **Still check every link before using it**: fetch it on www.rafena.com and use it only when it returns 200 AND the page is not the "העמוד לא נמצא" page. A 200 that renders the not-found page is a dead link. This check stays — it is what caught the 404s on 20 Dec.
 4. YouTube descriptions link to information-hub articles only, never to a shop or product page (YOUTUBE.md §3).
 
-## IMAGES = ChatGPT (Matan, 20 Dec 2026, after a run produced plain colour cards)
-Every post image is a generated SCENE, made in ChatGPT in Matan's own Chrome. That is the route, not an option.
-1. **ChatGPT is the image generator.** New chat per image, the scene prompt as STUDIO.md describes, download through Chrome.
-2. **Higgsfield is the fallback only when Chrome or ChatGPT cannot be reached** (and only while credits last). Say in `why` which one made the image.
-3. **The render.py template is NOT an image route.** It makes flat colour cards with a headline — the old look Matan dropped on 14 Dec. It is allowed only for li/tt when neither generator can be reached, and NEVER for fb/ig.
-4. **If no scene can be made for fb/ig, save no fb/ig post.** Save what can be made properly, skip the rest, and say at the top of the run summary which posts were skipped and why (no Chrome / no ChatGPT / no Higgsfield credits). Matan would rather have four good posts and a clear warning than seven cards he has to reject.
+## IMAGES = A CHATGPT PHOTO OF REAL PEOPLE, EVERY NETWORK (Matan, 20 and 22 Dec 2026)
+ChatGPT is the image generator for every post on every network. Higgsfield (gpt_image_2_6) is the only fallback generator.
+
+**render.py is not an image route.** It places the logo and headline on top of a photograph; it never produces the picture. A plain colour card with text on it is not an acceptable post image on Facebook, Instagram, LinkedIn or TikTok — Matan has rejected these repeatedly, most recently on 22 Dec. There is no "last resort" exception any more.
+
+If neither generator can produce a scene, the post is NOT saved: report it in the first line of the run summary and notify Matan, so he knows the slot is empty and why.
+
+The scene prompt formula, the people, the per-network rules and the banned list are in ART_DIRECTION.md, section "EVERY POST IMAGE IS A CHATGPT PHOTO OF REAL PEOPLE". Follow that skeleton literally — fill its slots, keep its wording, and record the prompt you used in the post's `studio.scenePrompt` so a failure can be traced.
 
 ## COPY = ChatGPT (Matan, 10 Dec 2026, after rating the post copy "very low quality")
 Captions and image text are written in ChatGPT, not by our team alone. In Matan's Chrome, in your own tab, start a NEW chat for the day's copy and give it: each post's platform, goal, the trend it rides, the linked article's main points, the CTA, the content rules and the approved facts. Ask for 3 caption options per post in spoken, everyday Israeli Hebrew (gender-neutral plural; a strong first line; one idea; at most one proof point — no stacked company-fact lists; no brochure words), plus the image text (headline ≤ 3 lines of < 14 chars). Pick the best, ask for one sharpening pass if needed, and use its words. Change ChatGPT's wording only where a rule forces it (שמן CBD / CBD — never שמן המפ, never קנאביס, no medical promises, approved facts only, TikTok never CBD/oil/product, "המידע אינו ייעוץ רפואי." when health is touched), and note in `why` that the copy came from ChatGPT and what was changed. If ChatGPT can't be reached, write the copy yourself to the same standard and say so in `why` and in the summary.

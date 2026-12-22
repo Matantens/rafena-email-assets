@@ -3,6 +3,58 @@
 Owner: Matan Shamir. Every social image is directed by this file. Three roles sign off on every image, in order.
 No image reaches Matan's panel unless all three have passed it.
 
+## EVERY POST IMAGE IS A CHATGPT PHOTO OF REAL PEOPLE (Matan, 22 Dec 2026) — THIS OVERRIDES EVERYTHING BELOW
+
+Matan has rejected plain colour cards with text on them many times. The rule is now absolute and has no "last resort":
+
+**A render.py template card is NEVER an acceptable post image. Not for Facebook, not for Instagram, not for LinkedIn, not for TikTok.** render.py is only a text-layout tool for placing the logo and headline ON TOP of a photograph. If there is no photograph, there is no post. A post with no scene is not saved, and the run reports it as a failure.
+
+Every image on every network is a **photorealistic ChatGPT photograph of real-looking Israeli people in a real place**, in the Rafena 3.0 world. Not an illustration, not a 3D render, not a flat graphic, not a product still-life, not an infographic, not an abstract background, not a coloured card.
+
+### The scene prompt formula — use this exact skeleton every time
+
+```
+Create an image, <4:5 for fb/ig/li | 9:16 for tt>.
+A premium, photorealistic commercial photograph: natural skin texture and pores, real fabric
+and materials, correct hands and fingers, physically correct light and shadow, 50mm lens,
+shallow depth of field, shot on a full-frame camera.
+Scene: <WHO — 1 to 4 real-looking Israelis, give each an age and what they are doing>
+in <WHERE — a specific ordinary Israeli place>, <WHEN — time of day and season>.
+<WHAT IS FUNNY — the comic tension, stated as something visible in the frame, not as a caption>.
+Faces are expressive and readable; this is a candid documentary moment, not a posed stock photo.
+Colour world: warm ivory walls, lime-green and lavender in the furniture, clothes or props,
+small coral accents. Light: <the real light source>, warm and physically correct.
+Composition: keep the top 25 percent of the frame a calm, plain, uncluttered area with nothing
+in it, for the logo and the headline.
+<PRODUCT — either: "No products or bottles anywhere in the image." or: "Leave one empty, well-lit
+spot on <surface> where a small bottle would naturally stand." Never let ChatGPT draw the product.>
+No text, no letters, no numbers, no logos, no brands, no readable packaging anywhere in the image.
+```
+
+### The people
+Real Israelis, ages 19–70, a different mix every day: families, couples, flatmates, colleagues,
+grandparents, people alone. Ordinary bodies, ordinary clothes, ordinary homes and streets.
+Expressive faces — tired, resigned, deadpan, caught out, quietly pleased. Never models, never
+glossy, never "wellness influencer", never white coats, never a clinic.
+
+### Per network
+- **fb and ig** — the funny situation is the whole image; the punchline on top is ≤ 8 words or none.
+- **li** — the same photographic world, calmer: the team, a desk, a real working moment, a customer
+  conversation. Still people in a place, never a card with numbers on it. Figures belong in the caption.
+- **tt** — people, 9:16, and **no product and no CBD anywhere**: a face, a kitchen, a bus stop, a
+  sofa, a dog on a bed. A person looking at the camera beats any graphic.
+
+### Banned, every network
+Flat colour backgrounds with text; cards; badges; icon rows; stat chips; bubbles and callouts;
+infographics; charts; abstract shapes and gradients; cannabis leaves; stock-handshake imagery;
+anything that looks designed rather than photographed.
+
+### If the scene cannot be made
+Do not save the post. Say in the first line of the summary which posts have no image and why
+(ChatGPT unreachable, download failed, render failed), and notify Matan at once. Four strong posts
+beat seven, and zero beats a card.
+
+
 ## STORY DIRECTION — Facebook & Instagram (Matan, 14 Dec 2026) — OVERRIDES the still-life rules below for fb/ig
 > **20 Dec 2026 (Matan):** story scenes now rotate with the eight product-led reference styles in `IMAGE_STYLES.md`. Item 6's ban on product-led images does not apply to those styles; it still applies to plain packshots, podium sets without an idea and infographics outside style S8.
 Matan: the fb/ig posts were "too monotonic, nothing exciting on the screen, too generic". He approved the scene-based samples (Friday-dinner interrogation, dog at 3 a.m., the 4-hour meeting) as "much better".
