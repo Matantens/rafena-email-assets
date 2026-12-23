@@ -70,6 +70,30 @@ Do not save the post. Say in the first line of the summary which posts have no i
 beat seven, and zero beats a card.
 
 
+## STOP THE SCROLL — THE IMAGE MUST HOLD THE VIEWER 3–4 SECONDS (Matan, 23 Dec 2026)
+
+Matan: *"Make the images more crazy so they will stop the view from continuing forward. Your main
+objective is to hold the viewer for 3–4 sec so he can see the image and then read the post."*
+
+**"Crazy" means GETS NOTICED, not surreal.** Asked to choose, Matan picked *crazy = gets noticed*:
+the scene stays real and believable — a thing that could actually have been photographed in Israel —
+but the situation is pushed to its most extreme readable version, so a thumb stops on it.
+
+The formula that works: **one calm person against an overwhelming many.** Not three colleagues
+mildly annoyed — forty people pressed against the glass. Not a queue of five — a queue of thirty
+out into the rain. Not one balcony of wet laundry — a whole building buried in it. The viewer must
+read the joke in one second from the thumbnail alone, then stay to read the caption.
+
+Test every fb/ig scene before generating it:
+1. Would this stop a thumb at thumbnail size, with no text?
+2. Is there ONE calm/odd focal person the eye lands on first?
+3. Is the contrast between that person and everything else extreme enough to be funny at a glance?
+If any answer is no, make the "many" bigger or the contrast sharper — do not just reword the headline.
+
+A mild, pleasant, true-to-life scene is a failed scene. The scene still obeys every rule below:
+photoreal, real Israelis, the Rafena colour world, calm top 25 percent, no text, no product unless
+the post calls for it.
+
 ## STORY DIRECTION — Facebook & Instagram (Matan, 14 Dec 2026) — OVERRIDES the still-life rules below for fb/ig
 > **20 Dec 2026 (Matan):** story scenes now rotate with the eight product-led reference styles in `IMAGE_STYLES.md`. Item 6's ban on product-led images does not apply to those styles; it still applies to plain packshots, podium sets without an idea and infographics outside style S8.
 Matan: the fb/ig posts were "too monotonic, nothing exciting on the screen, too generic". He approved the scene-based samples (Friday-dinner interrogation, dog at 3 a.m., the 4-hour meeting) as "much better".
