@@ -1,0 +1,30 @@
+{
+ "id": "rv05-handle-time-base2",
+ "seconds": 24.12,
+ "bytes": 9774759,
+ "streams": [
+  {
+   "codec_name": "h264",
+   "codec_type": "video",
+   "width": 1080,
+   "height": 1920,
+   "r_frame_rate": "30/1"
+  },
+  {
+   "codec_name": "aac",
+   "codec_type": "audio",
+   "r_frame_rate": "0/0"
+  }
+ ],
+ "shots": 4,
+ "cuts_at": [
+  8.04,
+  13.08,
+  19.12
+ ],
+ "files": [
+  "rv05-handle-time-base2.mp4",
+  "rv05-handle-time-base2-cover.jpg",
+  "rv05-handle-time-base2-sheet.jpg"
+ ]
+}
