@@ -5,6 +5,30 @@
 The daily content run (06:40 Israel, on Matan's computer) follows this file for every image.
 It applies Matan's "RAFENA 3.0 — AI Creative Director & Social Media Image Studio" brief.
 
+## NEVER DELAY THE POSTS — PRE-FLIGHT THE IMAGE PIPELINE FIRST (Matan, 23 Dec 2026)
+
+Matan: *"please do not ever delay like this the posts."* On 23 Dec the run generated four good
+scenes and then discovered it had no way to get them out of ChatGPT, because no folder on his
+computer was connected. The posts landed hours late. That must not happen again.
+
+**Run this pre-flight at STEP 0, before writing a single prompt:**
+1. `get_device_info` → is there at least one entry in `connectedFolders`?
+2. Is Chrome's download folder one of them? Chrome on this machine saves to
+   `C:\Users\Admin\Downloads`, so **that** folder must be connected — `Desktop\Social Images`
+   alone is NOT enough.
+3. Prove it end to end: download any small image from a page, then `device_list_dir` the
+   Downloads folder and confirm the file is there.
+
+**If the pre-flight fails, notify Matan immediately** — in the first minutes of the run, not at
+the end — saying exactly which folder to add with "Add folder". Then keep working on everything
+that does not need the images (trend brief, captions, link checks) so that the moment he connects
+it, only the download, render and save remain.
+
+Known dead ends, do not spend the run rediscovering them: the run's network refuses OpenAI,
+Higgsfield, Google storage and www.rafena.com (403); transferring image bytes through the browser
+is blocked; `device_request_folder_access` for Downloads is refused by auto mode, so only Matan
+can add it. Link checking also has to go through Chrome, not curl.
+
 ## DESIGN QA GATE — nothing reaches Matan before this passes (Matan, 9 Dec 2026)
 Matan rejected the same Pinterest post three times because text overlapped the graph and the "fix" only shortened words without anyone looking at the result. From now on:
 1. Every post gets a finished image before it is saved to the panel — studio image or the template renderer (`social-tools/render.py`). No post is saved without an `imageUrl`.
