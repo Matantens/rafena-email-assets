@@ -1,0 +1,90 @@
+[
+ {
+  "id": "2026-12-24-car1-v1",
+  "platform": "ig",
+  "layout": "hero-top",
+  "scene": "social/2026-12-24-carousel/scenes/rafena-2026-12-24-car1.png",
+  "logoPos": "tl",
+  "headline": "תכירו: כלב\nהשמירה שלי.",
+  "textW": 0.55,
+  "headSize": 0.075
+ },
+ {
+  "id": "2026-12-24-car2-v1",
+  "platform": "ig",
+  "layout": "hero-top",
+  "scene": "social/2026-12-24-carousel/scenes/rafena-2026-12-24-car2.png",
+  "logoPos": "tl",
+  "headline": "רעם אחד.\nחמישים קילו\nשל פחד.",
+  "textW": 0.55,
+  "headSize": 0.075
+ },
+ {
+  "id": "2026-12-24-car3-v1",
+  "platform": "ig",
+  "layout": "hero-top",
+  "scene": "social/2026-12-24-carousel/scenes/rafena-2026-12-24-car3.png",
+  "logoPos": "tl",
+  "headline": "וסט הרגעה.\nמוזיקה מרגיעה.\nשבוע על הרצפה.",
+  "textW": 0.55,
+  "headSize": 0.075
+ },
+ {
+  "id": "2026-12-24-car4-v1",
+  "platform": "ig",
+  "layout": "hero-top",
+  "scene": "social/2026-12-24-carousel/scenes/rafena-2026-12-24-car4.png",
+  "logoPos": "tl",
+  "headline": "היועצת שאלה:\nממי הוא\nלמד את זה?",
+  "textW": 0.55,
+  "headSize": 0.075,
+  "products": [
+   {
+    "id": "happy-tails-15",
+    "part": "pack",
+    "cx": 0.75,
+    "bottom": 0.875,
+    "h": 0.2,
+    "shadow": "floor",
+    "dropX": -12,
+    "dropY": 8,
+    "dropBlur": 14,
+    "dropA": 0.35
+   }
+  ]
+ },
+ {
+  "id": "2026-12-24-car5-v1",
+  "platform": "ig",
+  "layout": "hero-top",
+  "scene": "social/2026-12-24-carousel/scenes/rafena-2026-12-24-car5.png",
+  "logoPos": "tl",
+  "headline": "ארבעה שבועות.\nהוא נוחר.",
+  "textW": 0.55,
+  "headSize": 0.075,
+  "products": [
+   {
+    "id": "happy-tails-15",
+    "part": "bottle",
+    "cx": 0.84,
+    "bottom": 0.875,
+    "h": 0.17,
+    "shadow": "floor",
+    "dropX": -10,
+    "dropY": 6,
+    "dropBlur": 10,
+    "dropA": 0.35
+   }
+  ]
+ },
+ {
+  "id": "2026-12-24-car6-v1",
+  "platform": "ig",
+  "layout": "hero-top",
+  "scene": "social/2026-12-24-carousel/scenes/rafena-2026-12-24-car6.png",
+  "logoPos": "tl",
+  "headline": "…מסתבר\nשהיא צדקה.",
+  "textW": 0.55,
+  "headSize": 0.075
+ }
+]
