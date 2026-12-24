@@ -60,6 +60,12 @@ with no Save-As dialog. Then `device_stage_files` that path.
 **Verify the raw URLs from the container, not from the browser.** `raw.githubusercontent.com` is
 reachable by `curl` in the run's container; fetching it from inside a chatgpt.com tab fails CORS.
 
+## CAROUSELS (Matan, 24 Dec 2026)
+A carousel is one post with several photo slides (first one: `social/2026-12-24-carousel/`, posts `2026-12-25-car-ig|fb`).
+- Post fields: `isCarousel: true`, `kind: "קרוסלה"`, `carousel.slides[]` = {n, imageUrl, imageCdnUrl (jsDelivr @commit), imageAsset, imageRepoPath, headline}; `imageUrl`/`coverAsset` = slide 1 (the panel shows only the cover).
+- Images: one ChatGPT chat for all slides, so the people and place stay the same; studio.py per slide; design gate on every slide.
+- Publishing: both publisher tasks have section A4c. Instagram = one Buffer post with all slide assets in order; Facebook = Make scenario 8956603 `action:"carousel"` with `photos:[{type:"url",url}]` (route "Facebook carousel", CreatePostWithPhotos, added 24 Dec, first real run untested). A missing slide fails the post; never publish a partial carousel.
+
 ## DESIGN QA GATE — nothing reaches Matan before this passes (Matan, 9 Dec 2026)
 Matan rejected the same Pinterest post three times because text overlapped the graph and the "fix" only shortened words without anyone looking at the result. From now on:
 1. Every post gets a finished image before it is saved to the panel — studio image or the template renderer (`social-tools/render.py`). No post is saved without an `imageUrl`.
