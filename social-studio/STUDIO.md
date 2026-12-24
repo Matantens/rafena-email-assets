@@ -29,6 +29,37 @@ Higgsfield, Google storage and www.rafena.com (403); transferring image bytes th
 is blocked; `device_request_folder_access` for Downloads is refused by auto mode, so only Matan
 can add it. Link checking also has to go through Chrome, not curl.
 
+## FLOW FIXES FOUND ON 24 DEC 2026 — APPLY THESE EVERY RUN
+
+The 24 Dec run proved the pipeline end to end once the Downloads folder was connected. Four
+things cost time; none of them need to cost time again.
+
+1. **Clear the ChatGPT composer before every prompt.** Matan leaves draft text in the box. On
+   24 Dec an unrelated draft ("I would like to build an SEO backlinking agent…") was sent in
+   front of a scene prompt and contaminated that chat. Always `triple_click` the composer and
+   type over the selection. Do NOT use ctrl+a — ChatGPT's box takes it as the letter "a".
+2. **Generate the scenes in parallel tabs, not one after another.** One `tabs_create_mcp` per
+   scene, each on its own fresh `https://chatgpt.com/`, all four fb/ig prompts sent before
+   downloading any of them. Seven scenes took minutes instead of an hour.
+3. **Ask for 9:16 in its own sentence.** "Create an image, 9:16." is silently ignored about half
+   the time and comes back 3:4. Write: "Create an image in a tall vertical 9:16 portrait aspect
+   ratio (1080 by 1920 pixels). This ratio is required." Check `naturalWidth/naturalHeight`
+   before downloading; regenerate if the ratio is wrong rather than letting `cover_crop` eat the
+   composition.
+4. **`tt-cover` collides with a top logo.** It centres the headline across the full width, so it
+   runs into `logoPos:"tl"`. For tt use `layout:"hero-top"` with `textW` about 0.52–0.56; the
+   headline sits right, the logo sits left, and the TikTok safe zones still apply. The same
+   collision happens on 4:5 whenever a headline line is long — split it into more, shorter lines
+   and drop `textW` rather than shrinking the type.
+
+**Download recipe that works:** read the generated image's blob src from `main img` (naturalWidth
+> 300), inject an `<a id="rafdl" download="rafena-<date>-<net>.png">` fixed at left 20 / top 120,
+then click it with a real mouse click at (67, 149). Chrome saves to `C:\Users\Admin\Downloads`
+with no Save-As dialog. Then `device_stage_files` that path.
+
+**Verify the raw URLs from the container, not from the browser.** `raw.githubusercontent.com` is
+reachable by `curl` in the run's container; fetching it from inside a chatgpt.com tab fails CORS.
+
 ## DESIGN QA GATE — nothing reaches Matan before this passes (Matan, 9 Dec 2026)
 Matan rejected the same Pinterest post three times because text overlapped the graph and the "fix" only shortened words without anyone looking at the result. From now on:
 1. Every post gets a finished image before it is saved to the panel — studio image or the template renderer (`social-tools/render.py`). No post is saved without an `imageUrl`.
