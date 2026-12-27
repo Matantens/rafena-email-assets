@@ -2,7 +2,8 @@
 
 **Read ART_DIRECTION.md first. It is the brand's art direction and it overrides anything below when they differ (energy, product size, logo on top, reference-based generation, three sign-offs).**
 
-The daily content run (06:40 Israel, on Matan's computer) follows this file for every image.
+The daily content run (05:40 Israel, Sunday-Thursday, on Matan's computer) follows this file for every image.
+It must have the morning set in the panel before 07:00, so it has about 80 minutes end to end.
 It applies Matan's "RAFENA 3.0 — AI Creative Director & Social Media Image Studio" brief.
 
 ## NEVER DELAY THE POSTS — PRE-FLIGHT THE IMAGE PIPELINE FIRST (Matan, 23 Dec 2026)
