@@ -26,3 +26,5 @@
   - "A difficult vintage. Notes of rain… and regret." (tasting-note voice, from C)
   - The idea that only Rafena's 45-day follow-up can answer the turn (Challenger 3)
 - **Next run:** do not resume v1 or v2. Start fresh once Matan answers, or with a reference or premise he chose. See failures.md, 23 Dec: "a script needs his OK or a reference he chose".
+
+- **27 Dec, later:** Matan answered the language question: English speech with Hebrew subtitles. The premise/reference question is still open; until he sends one, the next run starts a fresh concept round in English.

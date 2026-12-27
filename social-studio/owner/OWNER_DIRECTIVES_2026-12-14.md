@@ -139,3 +139,6 @@ Supplied 10 ready-made 30 s educational videos (site features: CBD Compass, shop
 - Speech is now **Hebrew** (replaces the 22 Dec "English characters with Hebrew subtitles" rule for this video and, until he says otherwise, the next ones). Pronunciation must be right: short everyday words, brand names spelled phonetically with niqqud in the prompt, whisper large-v3-turbo check word by word before anything reaches him.
 - **Characters:** natural eyes that look straight into the lens when talking to camera; reject any frame with odd, heavy-lidded or off-axis eyes.
 - **Copy:** the scripts are not good enough. The copywriter writes in native spoken Israeli Hebrew, funny enough to get a reaction (laugh, tag, comment), with a real joke structure (setup, turn, payoff), not a sales pitch. Test: "would someone tag a friend on this?"
+
+## Language settled (Matan, 27 Dec 2026)
+Asked after RV07: English speech with Hebrew subtitles, or Hebrew speech? Matan: **English + Hebrew subtitles.** This is the standing rule for every video until he says otherwise; the 23 Dec Hebrew-speech note applied to RV05 only. The rest of the 23 Dec note still holds: natural eyes to the lens, genuinely funny scripts with a real joke structure.
