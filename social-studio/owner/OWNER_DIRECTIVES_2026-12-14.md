@@ -142,3 +142,6 @@ Supplied 10 ready-made 30 s educational videos (site features: CBD Compass, shop
 
 ## Language settled (Matan, 27 Dec 2026)
 Asked after RV07: English speech with Hebrew subtitles, or Hebrew speech? Matan: **English + Hebrew subtitles.** This is the standing rule for every video until he says otherwise; the 23 Dec Hebrew-speech note applied to RV05 only. The rest of the 23 Dec note still holds: natural eyes to the lens, genuinely funny scripts with a real joke structure.
+
+## Animated-character videos coming (Matan, 27 Dec 2026)
+"You have new videos you need to create with animated characters, the admin will share with you the details." Not started: wait for the admin's brief (format, characters, topics, schedule). Likely related to `video-studio/STICKMAN_FLOW.md` (animated educational Shorts from the information hub), but don't assume: follow the brief when it arrives.
