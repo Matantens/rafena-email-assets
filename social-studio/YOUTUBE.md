@@ -2,7 +2,17 @@
 
 Every finished Rafena video also goes to YouTube. The YouTube Expert prepares the YouTube version of each video post before it goes to Matan's panel. Matan approves it in Rafena Control like any other post; the publisher uploads it through Buffer (YouTube channel connected in Buffer). Nothing is published without his approval.
 
-Content rules still apply in full: write שמן CBD / CBD — never שמן המפ, never קנאביס; no medical or therapeutic promises, no disease claims, no dosing advice; never imply Ministry of Health approval; approved facts only; "המידע אינו ייעוץ רפואי." in the description when health is touched. YouTube removes content that makes unproven health claims, so these rules matter even more here.
+## THE WORD "CBD" NEVER APPEARS IN YOUTUBE TEXT (Matan, 27 Dec 2026) — THIS OVERRIDES THE WORDING RULE BELOW
+
+Any Rafena video may be uploaded to YouTube, **including videos that show CBD products on screen**. Matan lifted the 22 Dec "no YouTube for the edu series" rule on 27 Dec. What is restricted is not the footage, it is the text we write around it.
+
+**Never write "CBD", "סיבידי", "שמן CBD", "המפ" or "קנאביס" in anything we type into YouTube**: the title, the description, the tags, the hashtags, or a playlist name. Not even in an educational explainer. This is the opposite of the rule for Facebook, Instagram and the site, where שמן CBD is the correct wording — on YouTube the same video is described without naming the substance at all.
+
+Write around it, the way the TikTok posts already do. Name the need, the routine, the question or the feature instead of the product: "שמן לשגרת ערב" → "שגרת ערב"; "כמה מ״ג בטיפה" → "איך קוראים נכון תווית של תוסף"; "מצפן CBD" → "איזה מוצר מתאים לכם". The video itself can show the bottle; the words around it do not name what is in it.
+
+If a title or description cannot be written without naming the substance, the video does not get a YouTube post — say so instead of bending the rule.
+
+Everything else in this file still applies. Content rules in full: no medical or therapeutic promises, no disease claims, no dosing advice; never imply Ministry of Health approval; approved facts only; "המידע אינו ייעוץ רפואי." in the description when health is touched. YouTube removes content that makes unproven health claims, so these rules matter even more here.
 
 ## 0. Format
 - Our 15–40 s vertical (9:16) videos are published as **Shorts** (`type: "short"`). A landscape or > 3 min video is a regular video (`type: "regularVideo"`).
@@ -14,7 +24,7 @@ Content rules still apply in full: write שמן CBD / CBD — never שמן המ�
 **Title** (`youtube.title`)
 - Hebrew, 20–50 characters, 4–7 words. It is the line people read under the video, so it carries the joke or the curiosity, not the brand.
 - One searchable phrase people actually type (from the day's SEO brief), written naturally — e.g. "שגרת ערב", "כלב לא נרדם", "לחץ בעבודה".
-- No ALL-CAPS, no clickbait that the video doesn't deliver, no emoji spam (at most one), no "CBD" or product name in the title unless the video is an educational explainer.
+- No ALL-CAPS, no clickbait that the video doesn't deliver, no emoji spam (at most one). **Never "CBD", "סיבידי", "המפ" or a product name in the title — no exception for explainers** (see the rule at the top of this file).
 - Never a medical promise ("מרפא", "נגד חרדה", "עוזר לשינה" etc.).
 
 **Description** (`youtube.description`)
@@ -49,7 +59,7 @@ Content rules still apply in full: write שמן CBD / CBD — never שמן המ�
 - **Visibility:** `privacy: "public"` when Matan approves. Never "unlisted"/"private" uploads as drafts — the approval happens in Rafena Control before upload.
 - **Notify subscribers:** yes.
 - **Timing:** YouTube posts follow the same slots as the other videos (07:30–08:30 or 13:00–14:00 Israel time) and the 3-hour spacing rule per network.
-- **Playlists** (`youtube.playlist`, created once in YouTube Studio by Matan, then added by hand until a tool supports it): "ערבים רגועים" (evening routines), "חיים עם כלבים וחתולים" (pets), "שגרה בעבודה" (work and stress humour), "מה זה המפ – הסברים" (education), "הצוות של ראפנא" (advisers and trust). Every video names its playlist.
+- **Playlists** (`youtube.playlist`, created once in YouTube Studio by Matan, then added by hand until a tool supports it): "ערבים רגועים" (evening routines), "חיים עם כלבים וחתולים" (pets), "שגרה בעבודה" (work and stress humour), "מדריכים והסברים" (education — renamed 27 Dec; the old name "מה זה המפ – הסברים" breaks the no-CBD/no-המפ text rule above and must be renamed in Studio), "הצוות של ראפנא" (advisers and trust), "מדריך לאתר" (site and service explainers — the edu series). Every video names its playlist.
 - **Series:** recurring situations (e.g. "ארוחת שישי", "03:00 עם הכלב") get a fixed title prefix so they read as a series and build returning viewers.
 - **Related video:** for Shorts, Studio can link a related video; once there are longer explainers, link the matching one (by hand in Studio).
 - **Channel basics (one-time, Matan in Studio):** channel name "Rafena ראפנא", handle close to @rafena_advisers, Hebrew channel description with the brand line and the site link, banner and profile picture from the brand kit, channel audience = Not made for kids, default upload settings: Hebrew language, category 26, comments on.
@@ -57,7 +67,8 @@ Content rules still apply in full: write שמן CBD / CBD — never שמן המ�
 ## 5. YouTube expert check (before the post goes to the panel)
 Score each line pass/fail; any fail → fix before saving:
 1. Hook visible in the first 2 s; length 15–40 s; vertical; captions and logo in the safe area.
-2. Title 20–50 chars, Hebrew, funny/curious, one natural search phrase, no claim, no product name (unless explainer).
+2. Title 20–50 chars, Hebrew, funny/curious, one natural search phrase, no claim, no product name.
+2b. **No "CBD", "סיבידי", "שמן CBD", "המפ" or "קנאביס" anywhere in the title, description, tags, hashtags or playlist name.** Search the finished text for each of those five strings before saving; one hit is a fail.
 3. Description: line 1 sentence with the phrase, article link, comment invite, disclaimer if needed, ≤ 3 hashtags incl. #Shorts.
 4. Thumbnail frame chosen and checked at phone size; thumbnailMs stored.
 5. madeForKids false; isAiGenerated correct; category set; no copyrighted music; no prices/coupons/shop links.
