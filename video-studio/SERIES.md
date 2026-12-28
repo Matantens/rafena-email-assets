@@ -13,6 +13,11 @@ wherever they conflict. Format model: FORMAT_REFERENCE.md (two hosts telling sto
 5. **Two pilots first**, to decide the setting: pilot A in a new strange planet with the
    carried object, pilot B in an ordinary world.
 
+6. **The two hosts are a man and a woman**, so the show speaks to the whole audience.
+   Sheet (awaiting approval): `social/characters/rafena-hosts.png` — he: tall, lavender,
+   the anxious exaggerator; she: lime, hair in a bun, the calm dry one who corrects him.
+   NotebookLM / Gemini Notebook is signed in on Matan's Chrome (Pro) — checked 28 Dec.
+
 ## Dropped
 The separate narrator character (concepts 1–8), the silent pair, English voice, Hebrew
 subtitles, the 30-second length.
