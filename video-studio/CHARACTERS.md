@@ -80,7 +80,7 @@ Rules that keep it Rafena:
 - **One narrator, English voice, Hebrew subtitles.** The pair never speak. TALL and SHORT act;
   the narrator talks. Lines written above as SHORT's dialogue become narration or pure acting.
 
-## The narrator — third main character (design being chosen: `social/characters/rafena-narrator-1-4.png`)
+## The narrator — third main character (concepts 1–4 not chosen; second round: `social/characters/rafena-narrator-5-8.png`)
 - Male. The voice of the whole series: fast, sarcastic, brutally honest, very funny, secretly kind.
 - Mostly off screen. **Pops into the frame** at times and joins the storytelling.
 - **The only character with a mouth**, because he is the only one who talks.
@@ -91,7 +91,7 @@ Rules that keep it Rafena:
   never illness. No medical promises from him either; "nobody knows yet" is one of his punchlines.
 
 ## The world — `WORLD.md`
-- Home world sets 1–6: `social/characters/rafena-world-home-sets.png`.
+- Home planet sets 1–6: `social/characters/rafena-home-planet.png` (the ordinary-looking first sheet is retired).
 - Strange worlds 7–12: `social/characters/rafena-world-strange.png`.
 
 ## Supporting cast — `social/characters/rafena-cast.png`
@@ -103,3 +103,8 @@ Same style rules as the pair (no mouths, eyes only, palette only):
 5. **The Dog** — old, coral collar, calm arc eyes. The wisest one in the house.
 6. **The Cat** — lavender, unimpressed by all worlds equally.
 Humour stays affectionate: the joke is the situation, never the person.
+
+## Second round, 28 Dec — see `WORLD.md`
+The narrator tells a story; the pair are characters in it and always talk back (shown, not
+spoken); he answers with facts. Topics are CBD education, not customer questions. New planet
+every episode; one object carried over from the previous episode.
