@@ -71,3 +71,35 @@ Rules that keep it Rafena:
 ## Still open
 - Narration, or captions only? The existing edu series is captions-only.
 - Do they live in illustrated rooms and streets, or on plain ivory with props only?
+
+---
+
+# UPDATE 28 Dec 2026 — Matan's decisions (these override anything above that conflicts)
+
+## Sound
+- **One narrator, English voice, Hebrew subtitles.** The pair never speak. TALL and SHORT act;
+  the narrator talks. Lines written above as SHORT's dialogue become narration or pure acting.
+
+## The narrator — third main character (design being chosen: `social/characters/rafena-narrator-1-4.png`)
+- Male. The voice of the whole series: fast, sarcastic, brutally honest, very funny, secretly kind.
+- Mostly off screen. **Pops into the frame** at times and joins the storytelling.
+- **The only character with a mouth**, because he is the only one who talks.
+- An original character. The series borrows a *premise* (a duo crossing many strange worlds,
+  hectic, absurd, punchline endings) from adventure-comedy cartoons, never another show's
+  characters, catchphrases, look or portal.
+- His sarcasm targets nonsense (forum myths, miracle claims, bad advice), never the customer,
+  never illness. No medical promises from him either; "nobody knows yet" is one of his punchlines.
+
+## The world — `WORLD.md`
+- Home world sets 1–6: `social/characters/rafena-world-home-sets.png`.
+- Strange worlds 7–12: `social/characters/rafena-world-strange.png`.
+
+## Supporting cast — `social/characters/rafena-cast.png`
+Same style rules as the pair (no mouths, eyes only, palette only):
+1. **Grandma** — tiny, coral headscarf, giant pot. Believes soup answers every question.
+2. **The Neighbour** — coral shirt, finger in the air. Confidently wrong; "my cousin's friend said".
+3. **The Teenager** — lavender hoodie, headphones, never looks up from the phone.
+4. **The Sleeper** — TALL's partner; sleeps through everything, including the apocalypse.
+5. **The Dog** — old, coral collar, calm arc eyes. The wisest one in the house.
+6. **The Cat** — lavender, unimpressed by all worlds equally.
+Humour stays affectionate: the joke is the situation, never the person.
